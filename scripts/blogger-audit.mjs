@@ -147,7 +147,7 @@ async function main() {
   const fields = 'nextPageToken,items(id,title,url,labels,content,published,updated)';
   const live = await listAll(token, `${blogBase}/posts?status=live&view=AUTHOR&fetchBodies=true&maxResults=50&fields=${encodeURIComponent(fields)}`);
   const drafts = await listAll(token, `${blogBase}/posts?status=draft&view=AUTHOR&fetchBodies=false&maxResults=50&fields=${encodeURIComponent('nextPageToken,items(id,title,updated)')}`);
-  const pages = await listAll(token, `${blogBase}/pages?status=live&view=AUTHOR&fetchBodies=false&fields=${encodeURIComponent('items(id,title,url)')}`);
+  const pages = await listAll(token, `${blogBase}/pages?status=live&view=AUTHOR&fetchBodies=false&maxResults=50&fields=${encodeURIComponent('nextPageToken,items(id,title,url)')}`);
 
   const rows = [];
   const allLinks = new Map(); // url -> [post titles linking to it]

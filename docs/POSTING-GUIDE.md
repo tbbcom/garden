@@ -2,6 +2,17 @@
 
 Every page is a file in this repo. Commit a change to `main` and **Deploy www** publishes it in about a minute.
 
+## Schedule posts (2 a day)
+A post whose `date:` is in the future stays off the live site, sitemap, feeds and hub pages. **Deploy www** rebuilds every 6 hours (00:41, 06:41, 12:41, 18:41 UTC), so each post goes live within 6 hours of its date and IndexNow is pinged automatically.
+
+1. Put finished articles in `site/drafts/articles/` (front matter as below, `date:` can be anything).
+2. Run `node scripts/site/schedule-drafts.mjs` (or name files in priority order: `node scripts/site/schedule-drafts.mjs wallpaper carpet`). It moves them to `site/content/articles/` with dates at 12:00 and 18:00 UTC (8 pm and 2 am Malaysia time; 7 am and 1 pm US Eastern), 2 per day, after the last post already queued.
+3. Run `node scripts/site/image-briefs.mjs` (adds photo slots), then commit and push. `node scripts/site/build.mjs` lists everything still scheduled.
+
+Options: `PER_DAY=1`, `SLOTS=13:00,19:00`, `START=2027-01-04`. The preview host shows scheduled posts so you can check them first.
+
+**Why 2 a day, not more:** Google has no posting-frequency rule; its risk is *scaled content abuse* (many pages made mainly to rank, with little original value). A steady cadence of genuinely useful, tool-backed posts is safe; dumping dozens of thin pages at once is what gets sites demoted and AdSense applications rejected. Add your experience paragraph and a real photo to each post when you can: that is the strongest E-E-A-T signal you control.
+
 ## Edit a post
 1. On GitHub, open `site/content/posts/YYYY/MM/slug.html` (pages: `site/content/pages/slug.html`).
 2. Click the pencil icon, edit, then **Commit changes**.
