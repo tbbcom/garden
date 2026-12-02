@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 0 uploaded · 98 to do
+**Status:** 0 uploaded · 114 to do
 
 ## Cool-Season vs Warm-Season Grass: What Grows Where
 
@@ -69,6 +69,47 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1200×800 (3:2
 - **Prompt:** Eye-level photo of a suburban lawn where one pale yellow-green area meets deep green healthy grass along a clear line, overcast even light, realistic educational lawn-care photo, no people, no text --ar 3:2
 
+## How Far Can a 2x8 Span? Joist Span Charts for Floors and Decks
+
+**Page:** https://www.homegardenlot.com/how-far-can-a-2x8-span/ · **Upload to:** `site/images/how-far-can-a-2x8-span/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `deck-joists-hangers.webp`
+- **Alt text:** Pressure-treated deck joists in metal hangers attached to a ledger board
+- **Title:** Deck joists at 16 in on center
+- **Caption:** Span is measured between supports: ledger to beam, or beam to beam.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** New pressure-treated wooden deck joists spaced 16 inches apart in galvanized joist hangers attached to a ledger board on a house, seen from above before decking, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of new pressure-treated wooden deck joists spaced 16 inches apart in galvanized joist hangers attached to a ledger board on a house, seen from above before decking, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of new pressure-treated wooden deck joists spaced 16 inches apart in galvanized joist hangers attached to a ledger board on a house, seen from above before decking, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `measuring-joist-span.webp`
+- **Alt text:** Tape measure stretched between two beams under floor joists
+- **Title:** Measuring joist span
+- **Caption:** Measure the clear distance between the faces of the supports.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** A tape measure stretched between two wooden beams under a row of 2x8 floor joists in a basement, work light illuminating the framing, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a tape measure stretched between two wooden beams under a row of 2x8 floor joists in a basement, work light illuminating the framing, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a tape measure stretched between two wooden beams under a row of 2x8 floor joists in a basement, work light illuminating the framing, muted greens, warm grays and wood tones, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-far-can-a-2x8-span-pin.jpg`
+- **Alt text:** How far can a 2x8 joist span?
+- **Title:** How far can a 2x8 joist span?
+- **Caption:** How far can a 2x8 joist span? Free calculator and chart inside.
+- **Overlay text:** How far can a 2x8 joist span?
+- **Size:** 1000×1500 (2:3
+- **Prompt A (photorealistic):** New pressure-treated wooden deck joists spaced 16 inches apart in galvanized joist hangers attached to a ledger board on a house, seen from above before decking, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 2:3 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of new pressure-treated wooden deck joists spaced 16 inches apart in galvanized joist hangers attached to a ledger board on a house, seen from above before decking, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 2:3
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of new pressure-treated wooden deck joists spaced 16 inches apart in galvanized joist hangers attached to a ledger board on a house, seen from above before decking, muted greens, warm grays and wood tones, white background, no text, no labels --ar 2:3
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
 ## How Long to Water Your Lawn: Sprinkler Run Times
 
 **Page:** https://www.homegardenlot.com/how-long-to-water-lawn/ · **Upload to:** `site/images/how-long-to-water-lawn/`
@@ -98,6 +139,47 @@ never presented as your own results (our Disclaimer promises this).
 - **Title:** The tuna can sprinkler test
 - **Size:** 1200×800 (3:2
 - **Prompt:** Eye-level photo of three shallow straight-sided metal cans placed on a green lawn at different distances from a running sprinkler, water droplets in the air, a ruler leaning in one can, morning light, realistic educational garden photo, no people, no text on the cans --ar 3:2
+
+## How Many Bricks Do I Need? Bricks per Square Foot by Size
+
+**Page:** https://www.homegardenlot.com/how-many-bricks-do-i-need/ · **Upload to:** `site/images/how-many-bricks-do-i-need/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `laying-brick-wall.webp`
+- **Alt text:** Mason laying red bricks on a mortar bed with a trowel and string line
+- **Title:** Laying a brick wall
+- **Caption:** Modular bricks with ⅜ in joints work out to 6.86 per square foot.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A mason laying red clay bricks on a fresh mortar bed with a trowel, a taut string line guiding the course on a garden wall, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a mason laying red clay bricks on a fresh mortar bed with a trowel, a taut string line guiding the course on a garden wall, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a mason laying red clay bricks on a fresh mortar bed with a trowel, a taut string line guiding the course on a garden wall, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `brick-sizes-compared.webp`
+- **Alt text:** Modular, queen, king and utility bricks lined up side by side for comparison
+- **Title:** Common brick sizes
+- **Caption:** Bigger bricks mean fewer per square foot: utility bricks need about 3.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Four different brick sizes, modular, queen, king and utility, lined up side by side on a workbench with a tape measure, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of four different brick sizes, modular, queen, king and utility, lined up side by side on a workbench with a tape measure, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of four different brick sizes, modular, queen, king and utility, lined up side by side on a workbench with a tape measure, muted greens, warm grays and wood tones, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-many-bricks-do-i-need-pin.jpg`
+- **Alt text:** How many bricks per square foot?
+- **Title:** How many bricks per square foot?
+- **Caption:** How many bricks per square foot? Free calculator and chart inside.
+- **Overlay text:** How many bricks per square foot?
+- **Size:** 1000×1500 (2:3
+- **Prompt A (photorealistic):** A mason laying red clay bricks on a fresh mortar bed with a trowel, a taut string line guiding the course on a garden wall, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 2:3 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a mason laying red clay bricks on a fresh mortar bed with a trowel, a taut string line guiding the course on a garden wall, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 2:3
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a mason laying red clay bricks on a fresh mortar bed with a trowel, a taut string line guiding the course on a garden wall, muted greens, warm grays and wood tones, white background, no text, no labels --ar 2:3
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
 ## How Many Bundles of Shingles Do I Need? Squares and Pitch
 
@@ -287,6 +369,47 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a tidy new wooden privacy fence along a green backyard, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
 
+## How Many Gallons Is My Pool? Formulas and Charts
+
+**Page:** https://www.homegardenlot.com/how-many-gallons-is-my-pool/ · **Upload to:** `site/images/how-many-gallons-is-my-pool/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `measuring-pool-depth.webp`
+- **Alt text:** Person measuring the depth of a backyard swimming pool with a long tape measure
+- **Title:** Measuring pool depth
+- **Caption:** Average depth = (shallow end + deep end) ÷ 2.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A person kneeling at the edge of a rectangular backyard swimming pool lowering a long tape measure into clear blue water to measure the depth, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a person kneeling at the edge of a rectangular backyard swimming pool lowering a long tape measure into clear blue water to measure the depth, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person kneeling at the edge of a rectangular backyard swimming pool lowering a long tape measure into clear blue water to measure the depth, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `above-ground-round-pool.webp`
+- **Alt text:** Round above-ground pool in a backyard with a ladder
+- **Title:** Round above-ground pool
+- **Caption:** Round pools: diameter × diameter × water depth × 5.9.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** A round blue above-ground swimming pool in a grassy backyard with a ladder and pool skimmer, summer afternoon light, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a round blue above-ground swimming pool in a grassy backyard with a ladder and pool skimmer, summer afternoon light, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a round blue above-ground swimming pool in a grassy backyard with a ladder and pool skimmer, summer afternoon light, muted greens, warm grays and wood tones, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-many-gallons-is-my-pool-pin.jpg`
+- **Alt text:** How many gallons is my pool?
+- **Title:** How many gallons is my pool?
+- **Caption:** How many gallons is my pool? Free calculator and chart inside.
+- **Overlay text:** How many gallons is my pool?
+- **Size:** 1000×1500 (2:3
+- **Prompt A (photorealistic):** A person kneeling at the edge of a rectangular backyard swimming pool lowering a long tape measure into clear blue water to measure the depth, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 2:3 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a person kneeling at the edge of a rectangular backyard swimming pool lowering a long tape measure into clear blue water to measure the depth, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 2:3
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person kneeling at the edge of a rectangular backyard swimming pool lowering a long tape measure into clear blue water to measure the depth, muted greens, warm grays and wood tones, white background, no text, no labels --ar 2:3
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
 ## How Many Pavers Do I Need? Pavers per Sq Ft, Base and Sand
 
 **Page:** https://www.homegardenlot.com/how-many-pavers-do-i-need/ · **Upload to:** `site/images/how-many-pavers-do-i-need/`
@@ -380,6 +503,88 @@ never presented as your own results (our Disclaimer promises this).
 - **Overlay text:** "How Many Retaining Wall Blocks? + Example"
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a neat stacked-block garden retaining wall with flowers planted on the terrace above, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
+
+## How Many Square Feet in an Acre? Lot Size Chart
+
+**Page:** https://www.homegardenlot.com/how-many-square-feet-in-an-acre/ · **Upload to:** `site/images/how-many-square-feet-in-an-acre/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `one-acre-lot-aerial.webp`
+- **Alt text:** Aerial view of a rectangular one-acre suburban lot with a house, lawn and garden
+- **Title:** A one-acre lot from above
+- **Caption:** One acre is 43,560 sq ft, about 208.7 ft on each side if square.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** An aerial drone view of a rectangular one-acre suburban property with a house, green lawn, vegetable garden and tree line at the edges, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of an aerial drone view of a rectangular one-acre suburban property with a house, green lawn, vegetable garden and tree line at the edges, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of an aerial drone view of a rectangular one-acre suburban property with a house, green lawn, vegetable garden and tree line at the edges, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `measuring-lot-wheel.webp`
+- **Alt text:** Person walking a measuring wheel along a property line next to a fence
+- **Title:** Measuring a lot
+- **Caption:** Measure each side; split odd shapes into triangles.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** A person walking a yellow measuring wheel along a property line beside a wooden fence on a sunny morning, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a person walking a yellow measuring wheel along a property line beside a wooden fence on a sunny morning, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person walking a yellow measuring wheel along a property line beside a wooden fence on a sunny morning, muted greens, warm grays and wood tones, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-many-square-feet-in-an-acre-pin.jpg`
+- **Alt text:** How big is an acre, really?
+- **Title:** How big is an acre, really?
+- **Caption:** How big is an acre, really? Free calculator and chart inside.
+- **Overlay text:** How big is an acre, really?
+- **Size:** 1000×1500 (2:3
+- **Prompt A (photorealistic):** An aerial drone view of a rectangular one-acre suburban property with a house, green lawn, vegetable garden and tree line at the edges, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 2:3 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of an aerial drone view of a rectangular one-acre suburban property with a house, green lawn, vegetable garden and tree line at the edges, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 2:3
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of an aerial drone view of a rectangular one-acre suburban property with a house, green lawn, vegetable garden and tree line at the edges, muted greens, warm grays and wood tones, white background, no text, no labels --ar 2:3
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+## How Much Carpet Do I Need? Square Yards, Seams and Roll Width
+
+**Page:** https://www.homegardenlot.com/how-much-carpet-do-i-need/ · **Upload to:** `site/images/how-much-carpet-do-i-need/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `carpet-installation-roll.webp`
+- **Alt text:** Installer unrolling a 12 foot wide roll of beige carpet across a bedroom floor
+- **Title:** Installing carpet from a 12 ft roll
+- **Caption:** Carpet is cut from a roll, so the roll width decides the waste.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A carpet installer unrolling a wide roll of soft beige carpet across a bare bedroom floor with tack strips along the walls and a knee kicker nearby, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a carpet installer unrolling a wide roll of soft beige carpet across a bare bedroom floor with tack strips along the walls and a knee kicker nearby, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a carpet installer unrolling a wide roll of soft beige carpet across a bare bedroom floor with tack strips along the walls and a knee kicker nearby, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `carpet-pad-tack-strip.webp`
+- **Alt text:** Carpet pad laid over a floor with wooden tack strip around the edges
+- **Title:** Pad and tack strip
+- **Caption:** Pad is cut to the room; tack strip runs around the walls but not across doorways.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Gray carpet padding laid over a plywood subfloor with wooden tack strips nailed around the room edges, natural light from a window, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of gray carpet padding laid over a plywood subfloor with wooden tack strips nailed around the room edges, natural light from a window, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of gray carpet padding laid over a plywood subfloor with wooden tack strips nailed around the room edges, natural light from a window, muted greens, warm grays and wood tones, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-much-carpet-do-i-need-pin.jpg`
+- **Alt text:** How much carpet do I need for my room?
+- **Title:** How much carpet do I need for my room?
+- **Caption:** How much carpet do I need for my room? Free calculator and chart inside.
+- **Overlay text:** How much carpet do I need for my room?
+- **Size:** 1000×1500 (2:3
+- **Prompt A (photorealistic):** A carpet installer unrolling a wide roll of soft beige carpet across a bare bedroom floor with tack strips along the walls and a knee kicker nearby, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 2:3 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a carpet installer unrolling a wide roll of soft beige carpet across a bare bedroom floor with tack strips along the walls and a knee kicker nearby, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 2:3
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a carpet installer unrolling a wide roll of soft beige carpet across a bare bedroom floor with tack strips along the walls and a knee kicker nearby, muted greens, warm grays and wood tones, white background, no text, no labels --ar 2:3
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
 ## How Much Concrete Do I Need? Cubic Yards, Bags and Slab Chart
 
@@ -676,6 +881,47 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a freshly painted living room in a calm color with paint cans and a roller in the corner, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
 
+## How Much Polymeric Sand Do I Need? Coverage per Bag
+
+**Page:** https://www.homegardenlot.com/how-much-polymeric-sand-do-i-need/ · **Upload to:** `site/images/how-much-polymeric-sand-do-i-need/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `sweeping-polymeric-sand.webp`
+- **Alt text:** Push broom sweeping gray polymeric sand into the joints of a brick paver patio
+- **Title:** Sweeping polymeric sand into joints
+- **Caption:** Coverage depends on paver size and joint width, not just patio area.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A push broom sweeping gray polymeric sand into the joints of a herringbone brick paver patio on a dry sunny day, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a push broom sweeping gray polymeric sand into the joints of a herringbone brick paver patio on a dry sunny day, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a push broom sweeping gray polymeric sand into the joints of a herringbone brick paver patio on a dry sunny day, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `polymeric-sand-joint-depth.webp`
+- **Alt text:** Close-up of paver joints filled with polymeric sand just below the top edge
+- **Title:** Joint depth
+- **Caption:** Fill to about ⅛ in below the paver top, at least 1½ in deep.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Macro close-up of concrete paver joints filled with gray polymeric sand to just below the chamfered edge, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of macro close-up of concrete paver joints filled with gray polymeric sand to just below the chamfered edge, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of macro close-up of concrete paver joints filled with gray polymeric sand to just below the chamfered edge, muted greens, warm grays and wood tones, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-much-polymeric-sand-do-i-need-pin.jpg`
+- **Alt text:** How far does a bag of polymeric sand go?
+- **Title:** How far does a bag of polymeric sand go?
+- **Caption:** How far does a bag of polymeric sand go? Free calculator and chart inside.
+- **Overlay text:** How far does a bag of polymeric sand go?
+- **Size:** 1000×1500 (2:3
+- **Prompt A (photorealistic):** A push broom sweeping gray polymeric sand into the joints of a herringbone brick paver patio on a dry sunny day, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 2:3 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a push broom sweeping gray polymeric sand into the joints of a herringbone brick paver patio on a dry sunny day, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 2:3
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a push broom sweeping gray polymeric sand into the joints of a herringbone brick paver patio on a dry sunny day, muted greens, warm grays and wood tones, white background, no text, no labels --ar 2:3
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
 ## How Much Salt for a Pool? Pounds by Gallons and Target PPM
 
 **Page:** https://www.homegardenlot.com/how-much-salt-for-pool/ · **Upload to:** `site/images/how-much-salt-for-pool/`
@@ -722,6 +968,47 @@ never presented as your own results (our Disclaimer promises this).
 - **Overlay text:** "How Much Salt for My Pool? + Chart"
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a sparkling backyard saltwater swimming pool with a lounge chair beside it, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
+
+## How Much Siding Do I Need? Squares, Boxes and Planks
+
+**Page:** https://www.homegardenlot.com/how-much-siding-do-i-need/ · **Upload to:** `site/images/how-much-siding-do-i-need/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `installing-lap-siding.webp`
+- **Alt text:** Installer nailing a horizontal lap siding board onto a house wall over house wrap
+- **Title:** Installing lap siding
+- **Caption:** Siding is ordered by the square: 100 sq ft of wall.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A contractor nailing a horizontal gray lap siding board onto a house wall over white house wrap, a ladder and stack of siding boards beside the house, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a contractor nailing a horizontal gray lap siding board onto a house wall over white house wrap, a ladder and stack of siding boards beside the house, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a contractor nailing a horizontal gray lap siding board onto a house wall over white house wrap, a ladder and stack of siding boards beside the house, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `siding-corner-trim.webp`
+- **Alt text:** Close-up of an outside corner post and J-channel trim around a window on vinyl siding
+- **Title:** Corners and J-channel
+- **Caption:** Corner posts and trim around openings are easy to forget in an estimate.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Close-up of white vinyl siding meeting an outside corner post and J-channel trim around a window on a suburban house, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of close-up of white vinyl siding meeting an outside corner post and J-channel trim around a window on a suburban house, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of close-up of white vinyl siding meeting an outside corner post and J-channel trim around a window on a suburban house, muted greens, warm grays and wood tones, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-much-siding-do-i-need-pin.jpg`
+- **Alt text:** How much siding do I need for my house?
+- **Title:** How much siding do I need for my house?
+- **Caption:** How much siding do I need for my house? Free calculator and chart inside.
+- **Overlay text:** How much siding do I need for my house?
+- **Size:** 1000×1500 (2:3
+- **Prompt A (photorealistic):** A contractor nailing a horizontal gray lap siding board onto a house wall over white house wrap, a ladder and stack of siding boards beside the house, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 2:3 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a contractor nailing a horizontal gray lap siding board onto a house wall over white house wrap, a ladder and stack of siding boards beside the house, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 2:3
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a contractor nailing a horizontal gray lap siding board onto a house wall over white house wrap, a ladder and stack of siding boards beside the house, muted greens, warm grays and wood tones, white background, no text, no labels --ar 2:3
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
 ## How Much Sod Do I Need? Pieces, Pallets and Rolls Calculator Guide
 
@@ -863,6 +1150,47 @@ never presented as your own results (our Disclaimer promises this).
 - **Overlay text:** "How Much Topsoil Do I Need? + Depth Chart"
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a freshly leveled dark topsoil garden bed ready for planting, rake resting on the edge, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
+
+## How Much Wallpaper Do I Need? Rolls by the Strip Method
+
+**Page:** https://www.homegardenlot.com/how-much-wallpaper-do-i-need/ · **Upload to:** `site/images/how-much-wallpaper-do-i-need/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `hanging-wallpaper-strip.webp`
+- **Alt text:** Person smoothing a strip of patterned wallpaper onto a wall with a brush
+- **Title:** Hanging a wallpaper strip
+- **Caption:** Every strip is cut to wall height plus about 4 in, matched to the pattern.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A person smoothing a fresh strip of green botanical patterned wallpaper onto a living room wall with a wallpaper brush, a ladder and a pasting table nearby, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a person smoothing a fresh strip of green botanical patterned wallpaper onto a living room wall with a wallpaper brush, a ladder and a pasting table nearby, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person smoothing a fresh strip of green botanical patterned wallpaper onto a living room wall with a wallpaper brush, a ladder and a pasting table nearby, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `wallpaper-rolls-batch-number.webp`
+- **Alt text:** Four rolls of wallpaper with matching batch number labels on a table
+- **Title:** Wallpaper rolls from one batch
+- **Caption:** Buy every roll, including a spare, from the same batch number.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Four rolls of patterned wallpaper standing on a wooden table with their paper labels showing batch numbers, a tape measure and pencil beside them, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of four rolls of patterned wallpaper standing on a wooden table with their paper labels showing batch numbers, a tape measure and pencil beside them, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of four rolls of patterned wallpaper standing on a wooden table with their paper labels showing batch numbers, a tape measure and pencil beside them, muted greens, warm grays and wood tones, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-much-wallpaper-do-i-need-pin.jpg`
+- **Alt text:** How many rolls of wallpaper do I need?
+- **Title:** How many rolls of wallpaper do I need?
+- **Caption:** How many rolls of wallpaper do I need? Free calculator and chart inside.
+- **Overlay text:** How many rolls of wallpaper do I need?
+- **Size:** 1000×1500 (2:3
+- **Prompt A (photorealistic):** A person smoothing a fresh strip of green botanical patterned wallpaper onto a living room wall with a wallpaper brush, a ladder and a pasting table nearby, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-improvement magazine style --ar 2:3 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a person smoothing a fresh strip of green botanical patterned wallpaper onto a living room wall with a wallpaper brush, a ladder and a pasting table nearby, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 2:3
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person smoothing a fresh strip of green botanical patterned wallpaper onto a living room wall with a wallpaper brush, a ladder and a pasting table nearby, muted greens, warm grays and wood tones, white background, no text, no labels --ar 2:3
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
 ## How to Calculate Board Feet (Formula, Chart and Examples)
 

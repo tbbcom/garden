@@ -8,7 +8,7 @@ on:
     branches: [main]
     paths: ['site/**', 'scripts/site/**', 'blogger/homegardenlot-theme.xml', 'package*.json', '.github/workflows/deploy-www.yml']
   schedule:
-    - cron: '41 */6 * * *' # picks up tool changes from garden-calc
+    - cron: '41 * * * *' # hourly: publishes scheduled posts and picks up tool changes from garden-calc (GitHub often runs schedules late)
   workflow_dispatch:
     inputs:
       apply_redirects:
