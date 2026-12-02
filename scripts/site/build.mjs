@@ -708,7 +708,7 @@ async function main() {
     // draft: true keeps a post off the live site; the preview shows it so you can check it first.
     if (/^(true|yes|1)$/i.test(it.draft || '') && !PREVIEW) continue;
     // Scheduled: a date in the future keeps the post off the live site (and out of sitemap, feeds and hubs)
-    // until a build runs after that time. Deploy www rebuilds every 6 hours, so posts go live within 6 hours of their date.
+    // until a build runs after that time. Deploy www is scheduled hourly (GitHub may start it late).
     if (it.date && new Date(it.date) > Date.now() && !PREVIEW) { SCHEDULED.push(`${it.date.slice(0, 16)}  ${rel}`); continue; }
     if (it.type === 'post' && !HUB[it.hub]) throw new Error(`${f}: unknown hub "${it.hub}"`);
     items.push(it);

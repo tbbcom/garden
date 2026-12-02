@@ -3,7 +3,7 @@
 Every page is a file in this repo. Commit a change to `main` and **Deploy www** publishes it in about a minute.
 
 ## Schedule posts (2 a day)
-A post whose `date:` is in the future stays off the live site, sitemap, feeds and hub pages. **Deploy www** rebuilds every 6 hours (00:41, 06:41, 12:41, 18:41 UTC), so each post goes live within 6 hours of its date and IndexNow is pinged automatically.
+A post whose `date:` is in the future stays off the live site, sitemap, feeds and hub pages. **Deploy www** is scheduled hourly, so each post goes live at the first run after its date and IndexNow is pinged automatically. GitHub often starts scheduled runs late (hours, on quiet repos), so allow up to a few hours; to publish at once, run **Deploy www** by hand (Actions → Deploy www → Run workflow).
 
 1. Put finished articles in `site/drafts/articles/` (front matter as below, `date:` can be anything).
 2. Run `node scripts/site/schedule-drafts.mjs` (or name files in priority order: `node scripts/site/schedule-drafts.mjs wallpaper carpet`). It moves them to `site/content/articles/` with dates at 12:00 and 18:00 UTC (8 pm and 2 am Malaysia time; 7 am and 1 pm US Eastern), 2 per day, after the last post already queued.

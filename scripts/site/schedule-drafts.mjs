@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Queues new articles from site/drafts/articles/ onto the live schedule: each one moves to site/content/articles/
 // with a future `date`, PER_DAY posts a day at the SLOTS times (UTC), starting after the last post already queued.
-// The build hides future-dated posts and Deploy www rebuilds every 6 hours, so each post goes live within 6 hours of its slot.
+// The build hides future-dated posts; Deploy www is scheduled hourly, so each post goes live at the first run after its slot.
 //   node scripts/site/schedule-drafts.mjs                 → queue every draft article, 2 a day
 //   node scripts/site/schedule-drafts.mjs siding brick    → only drafts whose file name contains a word, in that order
 //   PER_DAY=1 SLOTS=13:00 START=2027-01-05 node scripts/site/schedule-drafts.mjs
