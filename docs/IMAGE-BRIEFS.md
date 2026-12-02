@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 0 uploaded · 114 to do
+**Status:** 0 uploaded · 144 to do
 
 ## Cool-Season vs Warm-Season Grass: What Grows Where
 
@@ -545,6 +545,147 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of an aerial drone view of a rectangular one-acre suburban property with a house, green lawn, vegetable garden and tree line at the edges, muted greens, warm grays and wood tones, white background, no text, no labels --ar 2:3
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
+## How Many Studs Do I Need for a Wall? (16 and 24 in On Center)
+
+**Page:** https://www.homegardenlot.com/how-many-studs-do-i-need/ · **Upload to:** `site/images/how-many-studs-do-i-need/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `framing-stud-wall.webp`
+- **Alt text:** Newly framed wood stud wall with top and bottom plates in a basement
+- **Title:** A framed stud wall
+- **Caption:** At 16 in on center, a 12 ft wall needs 10 studs before openings and corners.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A newly framed interior wall of pale pine 2x4 studs with a double top plate and bottom plate in an unfinished basement, tape measure hanging, work lights, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a newly framed interior wall of pale pine 2x4 studs with a double top plate and bottom plate in an unfinished basement, tape measure hanging, work lights, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a newly framed interior wall of pale pine 2x4 studs with a double top plate and bottom plate in an unfinished basement, tape measure hanging, work lights, soft greens and earthy browns, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `door-opening-framing.webp`
+- **Alt text:** Rough door opening framed with king studs, jack studs and a header
+- **Title:** Framing a door opening
+- **Caption:** Each door or window adds jack studs and a header.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Close-up of a rough door opening in a wood stud wall showing king studs, jack studs and a doubled header above, pencil layout marks on the plate, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of close-up of a rough door opening in a wood stud wall showing king studs, jack studs and a doubled header above, pencil layout marks on the plate, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of close-up of a rough door opening in a wood stud wall showing king studs, jack studs and a doubled header above, pencil layout marks on the plate, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `marking-stud-layout.webp`
+- **Alt text:** Carpenter marking 16 inch stud layout on wall plates with a pencil
+- **Title:** Marking stud layout
+- **Caption:** Mark both plates together so the studs line up.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** A carpenter holding a speed square and carpenter pencil marking stud layout lines every 16 inches on two 2x4 plates clamped together on sawhorses, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a carpenter holding a speed square and carpenter pencil marking stud layout lines every 16 inches on two 2x4 plates clamped together on sawhorses, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a carpenter holding a speed square and carpenter pencil marking stud layout lines every 16 inches on two 2x4 plates clamped together on sawhorses, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-many-studs-do-i-need-pin.webp`
+- **Overlay text:** "How Many Studs Do I Need? + Chart"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a freshly framed wooden stud wall in a home renovation with warm work lights, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
+
+## How Many Tons in a Cubic Yard? Gravel, Sand, Soil and More
+
+**Page:** https://www.homegardenlot.com/how-many-tons-in-a-cubic-yard/ · **Upload to:** `site/images/how-many-tons-in-a-cubic-yard/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `dump-truck-gravel-load.webp`
+- **Alt text:** Dump truck unloading a load of crushed gravel onto a driveway
+- **Title:** A truckload of gravel
+- **Caption:** A yard of gravel weighs about 1.4 tons, so small trucks run out of payload fast.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A small dump truck tipping a load of gray crushed gravel onto a residential driveway, dust in the air, early morning light, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a small dump truck tipping a load of gray crushed gravel onto a residential driveway, dust in the air, early morning light, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a small dump truck tipping a load of gray crushed gravel onto a residential driveway, dust in the air, early morning light, soft greens and earthy browns, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `pickup-truck-soil-load.webp`
+- **Alt text:** Pickup truck bed loaded with a scoop of topsoil
+- **Title:** Topsoil in a pickup
+- **Caption:** A half-ton pickup can safely carry only about half a yard of gravel or a yard of mulch.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** The bed of a pickup truck loaded with a modest scoop of dark topsoil at a landscape supply yard, loader bucket lifting away, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of the bed of a pickup truck loaded with a modest scoop of dark topsoil at a landscape supply yard, loader bucket lifting away, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of the bed of a pickup truck loaded with a modest scoop of dark topsoil at a landscape supply yard, loader bucket lifting away, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `materials-side-by-side.webp`
+- **Alt text:** Small piles of gravel, sand, topsoil and mulch side by side
+- **Title:** Materials compared
+- **Caption:** The same volume can weigh four times as much depending on the material.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Four small neat piles of gravel, sand, dark topsoil and brown wood mulch side by side on concrete, overhead soft light, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of four small neat piles of gravel, sand, dark topsoil and brown wood mulch side by side on concrete, overhead soft light, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of four small neat piles of gravel, sand, dark topsoil and brown wood mulch side by side on concrete, overhead soft light, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-many-tons-in-a-cubic-yard-pin.webp`
+- **Overlay text:** "How Many Tons in a Cubic Yard? Chart"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a loader dumping gravel into a pickup truck at a landscape supply yard, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
+
+## How Much Baseboard Do I Need? Linear Feet, Pieces and Nails
+
+**Page:** https://www.homegardenlot.com/how-much-baseboard-do-i-need/ · **Upload to:** `site/images/how-much-baseboard-do-i-need/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `installing-baseboard-trim.webp`
+- **Alt text:** White baseboard being nailed along a wall with a brad nailer
+- **Title:** Installing baseboard
+- **Caption:** Buy pieces at least as long as your longest wall to avoid joints in the middle.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A person kneeling to fasten a length of white painted baseboard to a freshly painted wall with a cordless brad nailer, hardwood floor, soft window light, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a person kneeling to fasten a length of white painted baseboard to a freshly painted wall with a cordless brad nailer, hardwood floor, soft window light, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person kneeling to fasten a length of white painted baseboard to a freshly painted wall with a cordless brad nailer, hardwood floor, soft window light, soft greens and earthy browns, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `coped-inside-corner-baseboard.webp`
+- **Alt text:** Close-up of a coped inside corner joint on white baseboard
+- **Title:** A coped inside corner
+- **Caption:** Cope inside corners and miter outside corners for tight joints.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Macro close-up of a tight coped inside corner joint where two white baseboards meet on a light gray wall, clean caulk line, natural light, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of macro close-up of a tight coped inside corner joint where two white baseboards meet on a light gray wall, clean caulk line, natural light, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of macro close-up of a tight coped inside corner joint where two white baseboards meet on a light gray wall, clean caulk line, natural light, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `baseboard-profiles-samples.webp`
+- **Alt text:** Three baseboard profiles of different heights side by side
+- **Title:** Common baseboard sizes
+- **Caption:** Taller baseboard (5¼ in and up) suits rooms with 9 ft ceilings.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Three short samples of white baseboard molding of different heights and profiles standing side by side on a workbench with a tape measure, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of three short samples of white baseboard molding of different heights and profiles standing side by side on a workbench with a tape measure, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of three short samples of white baseboard molding of different heights and profiles standing side by side on a workbench with a tape measure, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-much-baseboard-do-i-need-pin.webp`
+- **Overlay text:** "How Much Baseboard Do I Need?"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a bright living room with crisp white tall baseboards and wood floors, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
+
 ## How Much Carpet Do I Need? Square Yards, Seams and Roll Width
 
 **Page:** https://www.homegardenlot.com/how-much-carpet-do-i-need/ · **Upload to:** `site/images/how-much-carpet-do-i-need/`
@@ -585,6 +726,53 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt B (editorial top-down / lifestyle):** Overhead three-quarter view of a carpet installer unrolling a wide roll of soft beige carpet across a bare bedroom floor with tack strips along the walls and a knee kicker nearby, soft overcast light, crisp detail, warm neutral palette, clean negative space on one side for text --ar 2:3
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a carpet installer unrolling a wide roll of soft beige carpet across a bare bedroom floor with tack strips along the walls and a knee kicker nearby, muted greens, warm grays and wood tones, white background, no text, no labels --ar 2:3
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+## How Much Compost Do I Need? Depth Guide for Beds, Lawns and New Gardens
+
+**Page:** https://www.homegardenlot.com/how-much-compost-do-i-need/ · **Upload to:** `site/images/how-much-compost-do-i-need/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `spreading-compost-garden-bed.webp`
+- **Alt text:** Dark compost being spread over a vegetable bed with a rake
+- **Title:** Spreading compost on a bed
+- **Caption:** One cubic yard of compost spreads 1 in deep over about 324 sq ft.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A gardener spreading dark crumbly finished compost over a vegetable bed with a rake in early spring, wheelbarrow of compost beside the bed, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a gardener spreading dark crumbly finished compost over a vegetable bed with a rake in early spring, wheelbarrow of compost beside the bed, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a gardener spreading dark crumbly finished compost over a vegetable bed with a rake in early spring, wheelbarrow of compost beside the bed, soft greens and earthy browns, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `compost-top-dressing-lawn.webp`
+- **Alt text:** Thin layer of compost raked into a lawn
+- **Title:** Top dressing a lawn with compost
+- **Caption:** A ¼ in layer on 1,000 sq ft of lawn takes about ¾ cubic yard.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Close-up of a thin layer of screened compost being raked into a green lawn after core aeration, small soil plugs visible, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of close-up of a thin layer of screened compost being raked into a green lawn after core aeration, small soil plugs visible, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of close-up of a thin layer of screened compost being raked into a green lawn after core aeration, small soil plugs visible, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `finished-compost-handful.webp`
+- **Alt text:** Hands holding dark crumbly finished compost
+- **Title:** Finished compost
+- **Caption:** Use compost that is dark, crumbly and smells like earth.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Two hands holding a generous scoop of dark, crumbly, finished compost above a compost bin, soft natural light, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of two hands holding a generous scoop of dark, crumbly, finished compost above a compost bin, soft natural light, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of two hands holding a generous scoop of dark, crumbly, finished compost above a compost bin, soft natural light, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-much-compost-do-i-need-pin.webp`
+- **Overlay text:** "How Much Compost Do I Need?"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a wooden compost bin full of dark finished compost next to a lush vegetable garden, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
 
 ## How Much Concrete Do I Need? Cubic Yards, Bags and Slab Chart
 
@@ -726,6 +914,53 @@ never presented as your own results (our Disclaimer promises this).
 - **Overlay text:** "How Much Drywall Do I Need?"
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a freshly drywalled and primed room ready for paint, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
+
+## How Much Paint to Paint a House Exterior? Gallons by House Size
+
+**Page:** https://www.homegardenlot.com/how-much-exterior-paint-do-i-need/ · **Upload to:** `site/images/how-much-exterior-paint-do-i-need/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `painting-house-siding.webp`
+- **Alt text:** Painter rolling fresh paint onto wood siding on a ladder
+- **Title:** Painting exterior siding
+- **Caption:** Most exterior paints cover 250–400 sq ft per gallon per coat on smooth siding.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A painter on a ladder applying fresh sage green paint to horizontal wood lap siding with a roller and brush, half the wall finished, blue sky, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a painter on a ladder applying fresh sage green paint to horizontal wood lap siding with a roller and brush, half the wall finished, blue sky, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a painter on a ladder applying fresh sage green paint to horizontal wood lap siding with a roller and brush, half the wall finished, blue sky, soft greens and earthy browns, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `gable-end-house-measure.webp`
+- **Alt text:** Gable end of a two-story house with ladder and paint buckets
+- **Title:** Measuring the gables
+- **Caption:** Each gable triangle adds ½ × width × height to the wall area.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** The gable end of a two-story house with fresh white siding, an extension ladder leaning against it and paint buckets on the lawn, late afternoon light, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of the gable end of a two-story house with fresh white siding, an extension ladder leaning against it and paint buckets on the lawn, late afternoon light, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of the gable end of a two-story house with fresh white siding, an extension ladder leaning against it and paint buckets on the lawn, late afternoon light, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `exterior-trim-painting.webp`
+- **Alt text:** Brush painting white trim around a window on a house
+- **Title:** Painting the trim
+- **Caption:** Plan about one gallon of trim paint for every four to five gallons of body paint.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Close-up of a brush cutting in bright white paint on window trim against dark blue siding, painter’s tape on the glass, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of close-up of a brush cutting in bright white paint on window trim against dark blue siding, painter’s tape on the glass, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of close-up of a brush cutting in bright white paint on window trim against dark blue siding, painter’s tape on the glass, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-much-exterior-paint-do-i-need-pin.webp`
+- **Overlay text:** "How Much Paint for a House Exterior?"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a freshly painted two-story house exterior with crisp white trim and a front porch, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
 
 ## How Much Fertilizer per 1,000 Sq Ft? Pounds of Nitrogen
 
@@ -922,6 +1157,53 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a push broom sweeping gray polymeric sand into the joints of a herringbone brick paver patio on a dry sunny day, muted greens, warm grays and wood tones, white background, no text, no labels --ar 2:3
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
+## How Much Potting Soil Do I Need? Chart by Pot Size
+
+**Page:** https://www.homegardenlot.com/how-much-potting-soil-do-i-need/ · **Upload to:** `site/images/how-much-potting-soil-do-i-need/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `filling-pots-potting-mix.webp`
+- **Alt text:** Gardener filling terracotta pots with potting mix from a bag
+- **Title:** Filling pots with potting mix
+- **Caption:** A 12 in pot takes about 4 gallons (16 L) of potting mix.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A gardener scooping dark fluffy potting mix from an open bag into terracotta pots of several sizes on a potting bench, seedlings waiting nearby, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a gardener scooping dark fluffy potting mix from an open bag into terracotta pots of several sizes on a potting bench, seedlings waiting nearby, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a gardener scooping dark fluffy potting mix from an open bag into terracotta pots of several sizes on a potting bench, seedlings waiting nearby, soft greens and earthy browns, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `pot-sizes-lined-up.webp`
+- **Alt text:** Plastic and terracotta pots of different sizes lined up in a row
+- **Title:** Pot sizes compared
+- **Caption:** Pot volume grows fast with diameter: a 16 in pot holds over twice as much as a 12 in pot.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** A row of empty terracotta and plastic plant pots from small to large lined up on a patio, a tape measure across the largest rim, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a row of empty terracotta and plastic plant pots from small to large lined up on a patio, a tape measure across the largest rim, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a row of empty terracotta and plastic plant pots from small to large lined up on a patio, a tape measure across the largest rim, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `fabric-grow-bags-vegetables.webp`
+- **Alt text:** Fabric grow bags filled with soil and vegetable plants on a patio
+- **Title:** Fabric grow bags
+- **Caption:** A 5 gallon grow bag holds about two-thirds of a cubic foot of mix.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Several black fabric grow bags filled with potting mix and young tomato and pepper plants on a sunny patio, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of several black fabric grow bags filled with potting mix and young tomato and pepper plants on a sunny patio, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of several black fabric grow bags filled with potting mix and young tomato and pepper plants on a sunny patio, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-much-potting-soil-do-i-need-pin.webp`
+- **Overlay text:** "How Much Potting Soil? Pot Size Chart"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of colorful potted plants of different sizes on sunny patio steps, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
+
 ## How Much Salt for a Pool? Pounds by Gallons and Target PPM
 
 **Page:** https://www.homegardenlot.com/how-much-salt-for-pool/ · **Upload to:** `site/images/how-much-salt-for-pool/`
@@ -968,6 +1250,53 @@ never presented as your own results (our Disclaimer promises this).
 - **Overlay text:** "How Much Salt for My Pool? + Chart"
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a sparkling backyard saltwater swimming pool with a lounge chair beside it, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
+
+## How Much Sand Do I Need? Sandbox, Pool Base and Pavers
+
+**Page:** https://www.homegardenlot.com/how-much-sand-do-i-need/ · **Upload to:** `site/images/how-much-sand-do-i-need/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `filling-backyard-sandbox.webp`
+- **Alt text:** Play sand being poured into a wooden backyard sandbox
+- **Title:** Filling a sandbox
+- **Caption:** A 6 × 6 ft sandbox 12 in deep holds about 1.3 cubic yards of sand.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A parent pouring a bag of clean white play sand into a square wooden sandbox in a sunny backyard, toddler toys nearby, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a parent pouring a bag of clean white play sand into a square wooden sandbox in a sunny backyard, toddler toys nearby, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a parent pouring a bag of clean white play sand into a square wooden sandbox in a sunny backyard, toddler toys nearby, soft greens and earthy browns, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `above-ground-pool-sand-base.webp`
+- **Alt text:** Leveled sand base prepared for an above-ground pool
+- **Title:** Sand base for a pool
+- **Caption:** Make the pad 2 ft wider than the pool and about 2 in deep.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** A smooth, leveled circular pad of sand inside a ring outline on a cleared backyard, ready for an above-ground pool, long screed board resting on it, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a smooth, leveled circular pad of sand inside a ring outline on a cleared backyard, ready for an above-ground pool, long screed board resting on it, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a smooth, leveled circular pad of sand inside a ring outline on a cleared backyard, ready for an above-ground pool, long screed board resting on it, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `screeding-paver-sand.webp`
+- **Alt text:** Bedding sand being screeded flat between rails before laying pavers
+- **Title:** Screeding bedding sand
+- **Caption:** Paver bedding sand is screeded 1 inch deep over the compacted base.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** A person pulling a straight aluminum screed board across a 1-inch layer of coarse sand between two pipe rails on a compacted gravel base for a patio, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a person pulling a straight aluminum screed board across a 1-inch layer of coarse sand between two pipe rails on a compacted gravel base for a patio, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person pulling a straight aluminum screed board across a 1-inch layer of coarse sand between two pipe rails on a compacted gravel base for a patio, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-much-sand-do-i-need-pin.webp`
+- **Overlay text:** "How Much Sand Do I Need? + Charts"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a wooden backyard sandbox filled with clean play sand and colorful toys, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
 
 ## How Much Siding Do I Need? Squares, Boxes and Planks
 
@@ -1239,6 +1568,53 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of rough-sawn hardwood boards stacked in a woodworking shop with warm light, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
 
+## How to Calculate Cubic Yards (Formula, Chart and Examples)
+
+**Page:** https://www.homegardenlot.com/how-to-calculate-cubic-yards/ · **Upload to:** `site/images/how-to-calculate-cubic-yards/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `cubic-yard-of-soil-delivery.webp`
+- **Alt text:** A one cubic yard pile of soil next to a wheelbarrow for scale
+- **Title:** What a cubic yard looks like
+- **Caption:** One cubic yard is 3 × 3 × 3 ft: about 9 loads of a 3 cu ft garden wheelbarrow.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A neat one-cubic-yard pile of dark soil on a tarp on a driveway with a wheelbarrow and shovel beside it for scale, suburban front yard, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a neat one-cubic-yard pile of dark soil on a tarp on a driveway with a wheelbarrow and shovel beside it for scale, suburban front yard, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a neat one-cubic-yard pile of dark soil on a tarp on a driveway with a wheelbarrow and shovel beside it for scale, suburban front yard, soft greens and earthy browns, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `measuring-bed-for-mulch.webp`
+- **Alt text:** Tape measure across a garden bed to measure length and width
+- **Title:** Measuring an area
+- **Caption:** Measure length, width and depth in the same units before you calculate.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** A homeowner stretching a yellow tape measure along the edge of a curved garden bed beside a lawn, notebook on the grass, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a homeowner stretching a yellow tape measure along the edge of a curved garden bed beside a lawn, notebook on the grass, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a homeowner stretching a yellow tape measure along the edge of a curved garden bed beside a lawn, notebook on the grass, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `bulk-material-bays.webp`
+- **Alt text:** Bulk material bays of gravel, soil and mulch at a landscape supply yard
+- **Title:** Bulk materials sold by the yard
+- **Caption:** Landscape yards sell soil, mulch and gravel by the cubic yard.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Concrete storage bays filled with mulch, topsoil and gravel at a landscape supply yard, front loader bucket in the background, overcast day, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of concrete storage bays filled with mulch, topsoil and gravel at a landscape supply yard, front loader bucket in the background, overcast day, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of concrete storage bays filled with mulch, topsoil and gravel at a landscape supply yard, front loader bucket in the background, overcast day, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-to-calculate-cubic-yards-pin.webp`
+- **Overlay text:** "How to Calculate Cubic Yards + Chart"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a dump truck delivering a pile of garden soil onto a driveway, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
+
 ## How to Calculate Square Footage (Rooms, Odd Shapes and m²)
 
 **Page:** https://www.homegardenlot.com/how-to-calculate-square-footage/ · **Upload to:** `site/images/how-to-calculate-square-footage/`
@@ -1380,6 +1756,53 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a house gable roof against a blue sky with a crisp roofline, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
 
+## How to Measure Countertops for Square Footage (L-Shape and Island)
+
+**Page:** https://www.homegardenlot.com/how-to-measure-countertops/ · **Upload to:** `site/images/how-to-measure-countertops/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `measuring-kitchen-countertop.webp`
+- **Alt text:** Tape measure along the front edge of a kitchen countertop
+- **Title:** Measuring a countertop
+- **Caption:** Measure along the wall and the front edge; use the longer number.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** A person stretching a steel tape measure along the front edge of a kitchen countertop from the wall to the end, notepad with a sketch on the counter, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of a person stretching a steel tape measure along the front edge of a kitchen countertop from the wall to the end, notepad with a sketch on the counter, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person stretching a steel tape measure along the front edge of a kitchen countertop from the wall to the end, notepad with a sketch on the counter, soft greens and earthy browns, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `l-shaped-countertop-plan.webp`
+- **Alt text:** Paper sketch of an L-shaped countertop with dimensions
+- **Title:** Sketch an L-shaped counter
+- **Caption:** Split an L into two rectangles so the corner is counted once.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Top-down view of a hand-drawn sketch of an L-shaped kitchen countertop and island on graph paper with dimensions in inches, pencil and tape measure beside it, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of top-down view of a hand-drawn sketch of an L-shaped kitchen countertop and island on graph paper with dimensions in inches, pencil and tape measure beside it, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of top-down view of a hand-drawn sketch of an L-shaped kitchen countertop and island on graph paper with dimensions in inches, pencil and tape measure beside it, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `quartz-slab-showroom.webp`
+- **Alt text:** Large quartz countertop slabs displayed in a stone yard
+- **Title:** Countertop slabs
+- **Caption:** Fabricators price by the slab or the square foot, so measure before you shop.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Tall polished white and gray quartz slabs standing on A-frame racks in a stone fabrication showroom, soft overhead light, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of tall polished white and gray quartz slabs standing on A-frame racks in a stone fabrication showroom, soft overhead light, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of tall polished white and gray quartz slabs standing on A-frame racks in a stone fabrication showroom, soft overhead light, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-to-measure-countertops-pin.webp`
+- **Overlay text:** "How to Measure Countertops (Sq Ft)"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a bright kitchen with white quartz countertops and a large island, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
+
 ## How to Measure Your Lawn's Square Footage (Any Shape)
 
 **Page:** https://www.homegardenlot.com/how-to-measure-lawn-square-footage/ · **Upload to:** `site/images/how-to-measure-lawn-square-footage/`
@@ -1439,6 +1862,53 @@ never presented as your own results (our Disclaimer promises this).
 - **Title:** Lawn core sample with thatch and roots
 - **Size:** 1200×800 (3:2
 - **Prompt:** Close-up photo of a gloved hand holding a cylindrical lawn soil plug with a thin brown thatch layer under green grass and white roots in dark soil, soft natural light, shallow depth of field, realistic educational lawn-care photo, no text --ar 3:2
+
+## What R-Value Insulation Do I Need? Attic, Walls and Floors by Zone
+
+**Page:** https://www.homegardenlot.com/what-r-value-insulation-do-i-need/ · **Upload to:** `site/images/what-r-value-insulation-do-i-need/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `blown-in-attic-insulation.webp`
+- **Alt text:** Thick layer of blown-in insulation covering attic floor joists
+- **Title:** Blown-in attic insulation
+- **Caption:** R-49 of blown cellulose is roughly 14 inches deep.
+- **Size:** 1200×675 WebP
+- **Prompt A (photorealistic):** Wide view of an attic with a deep, even layer of fluffy blown-in cellulose insulation covering the ceiling joists, a ruler stuck upright showing depth, flashlight lighting, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of wide view of an attic with a deep, even layer of fluffy blown-in cellulose insulation covering the ceiling joists, a ruler stuck upright showing depth, flashlight lighting, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of wide view of an attic with a deep, even layer of fluffy blown-in cellulose insulation covering the ceiling joists, a ruler stuck upright showing depth, flashlight lighting, soft greens and earthy browns, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `fiberglass-batts-wall.webp`
+- **Alt text:** Fiberglass batt insulation fitted between wall studs
+- **Title:** Batts in a 2×4 wall
+- **Caption:** A 2×4 wall holds R-13 to R-15 batts; a 2×6 wall R-19 to R-21.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Pink fiberglass batt insulation neatly fitted between wooden wall studs in an exterior wall under renovation, electrical box cut around carefully, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of pink fiberglass batt insulation neatly fitted between wooden wall studs in an exterior wall under renovation, electrical box cut around carefully, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of pink fiberglass batt insulation neatly fitted between wooden wall studs in an exterior wall under renovation, electrical box cut around carefully, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Inline image · ⬜ to do
+
+- **Filename:** `measuring-insulation-depth.webp`
+- **Alt text:** Ruler measuring the depth of existing attic insulation
+- **Title:** Measuring existing insulation
+- **Caption:** Measure the depth you already have before buying more.
+- **Size:** 1200×800 WebP
+- **Prompt A (photorealistic):** Close-up of a gloved hand holding a ruler pushed into old gray attic insulation between joists to measure its depth, headlamp light, natural daylight, shallow depth of field, 35mm lens, true-to-life colors, editorial home-and-garden magazine style --ar 3:2 --style raw
+- **Prompt B (editorial top-down / lifestyle):** Top-down drone-style view of close-up of a gloved hand holding a ruler pushed into old gray attic insulation between joists to measure its depth, headlamp light, soft overcast light, crisp detail, earthy palette, clean negative space on one side for text --ar 3:2
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of close-up of a gloved hand holding a ruler pushed into old gray attic insulation between joists to measure its depth, headlamp light, soft greens and earthy browns, white background, no text, no labels --ar 3:2
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `what-r-value-insulation-do-i-need-pin.webp`
+- **Overlay text:** "What R-Value Do I Need? Chart by Zone"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a deep layer of blown-in insulation in an attic with sunlight through a vent, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
 
 ## What Size Mini-Split Do I Need? BTU by Room Size
 

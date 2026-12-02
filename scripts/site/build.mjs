@@ -295,6 +295,7 @@ ${footerHtml()}
 
 let POSTS = [];
 const SCHEDULED = [];
+const SCHEDULED_URLS = new Set();
 function sidebarHtml() {
   const latest = POSTS.slice(0, 5);
   return `  <aside aria-label="Sidebar" class="hgl-sidebar">
@@ -436,7 +437,8 @@ function renderBody(item, byPath) {
   // Links: same-site absolute → relative, moved pages → new home, external → new tab, no referrer trust.
   body.querySelectorAll('a[href]').forEach((a) => {
     const h = rewriteHref(a.getAttribute('href'));
-    if (DEAD.has(h.split(/[?#]/)[0])) { a.replaceWith(...a.childNodes); return; }
+    // Dead pages, and posts still scheduled (they become links again once the post is live), turn into plain text.
+    if (DEAD.has(h.split(/[?#]/)[0]) || SCHEDULED_URLS.has(h.split(/[?#]/)[0])) { a.replaceWith(...a.childNodes); return; }
     a.setAttribute('href', h);
     if (/^https?:\/\//.test(h)) {
       a.setAttribute('target', '_blank');
@@ -709,7 +711,7 @@ async function main() {
     if (/^(true|yes|1)$/i.test(it.draft || '') && !PREVIEW) continue;
     // Scheduled: a date in the future keeps the post off the live site (and out of sitemap, feeds and hubs)
     // until a build runs after that time. Deploy www is scheduled hourly (GitHub may start it late).
-    if (it.date && new Date(it.date) > Date.now() && !PREVIEW) { SCHEDULED.push(`${it.date.slice(0, 16)}  ${rel}`); continue; }
+    if (it.date && new Date(it.date) > Date.now() && !PREVIEW) { SCHEDULED.push(`${it.date.slice(0, 16)}  ${rel}`); SCHEDULED_URLS.add(it.url); continue; }
     if (it.type === 'post' && !HUB[it.hub]) throw new Error(`${f}: unknown hub "${it.hub}"`);
     items.push(it);
   }
