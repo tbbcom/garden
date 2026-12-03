@@ -1,0 +1,12 @@
+[
+ {"slug":"how-much-baseboard-do-i-need","kicker":"TRIM","title":"How Much Baseboard Do I Need?","sub":"Linear feet, pieces<br>and nails","art":"trim"},
+ {"slug":"how-many-studs-do-i-need","kicker":"FRAMING","title":"How Many Studs Do I Need?","sub":"16 and 24 in<br>on center","art":"studs"},
+ {"slug":"what-r-value-insulation-do-i-need","kicker":"INSULATION","title":"What R-Value Do I Need?","sub":"Attic, walls and<br>floors by zone","art":"insulation"},
+ {"slug":"how-to-calculate-cubic-yards","kicker":"MEASURING","title":"How to Calculate Cubic Yards","sub":"Formula, chart<br>and examples","art":"cube"},
+ {"slug":"how-many-tons-in-a-cubic-yard","kicker":"LANDSCAPING","title":"How Many Tons in a Cubic Yard?","sub":"Gravel, sand,<br>soil and more","art":"tons"},
+ {"slug":"how-much-sand-do-i-need","kicker":"LANDSCAPING","title":"How Much Sand Do I Need?","sub":"Sandbox, pool base<br>and pavers","art":"sand"},
+ {"slug":"how-to-measure-countertops","kicker":"KITCHEN","title":"How to Measure Countertops","sub":"Square feet for L-shapes<br>and islands","art":"counter"},
+ {"slug":"how-much-exterior-paint-do-i-need","kicker":"PAINTING","title":"How Much Paint for a House?","sub":"Exterior gallons<br>by house size","art":"housepaint"},
+ {"slug":"how-much-potting-soil-do-i-need","kicker":"CONTAINERS","title":"How Much Potting Soil Do I Need?","sub":"Chart by<br>pot size","art":"pots"},
+ {"slug":"how-much-compost-do-i-need","kicker":"SOIL","title":"How Much Compost Do I Need?","sub":"Beds, lawns and<br>new gardens","art":"compost"}
+]
