@@ -63,6 +63,7 @@ jobs:
           PREVIEW: ${{ env.LIVE == 'true' && '0' || '1' }}
           GTM_ID: ${{ vars.GTM_ID || secrets.GTM_ID }}
           WEB3FORMS_KEY: ${{ vars.WEB3FORMS_KEY }}
+          ADSENSE_CLIENT: ${{ vars.ADSENSE_CLIENT }}
         run: node scripts/site/build.mjs
       - name: Check links and SEO basics
         run: node scripts/site/check.mjs

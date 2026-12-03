@@ -21,6 +21,10 @@ const TOOLS_DIR = process.env.TOOLS_DIR || '';
 const GTM_RAW = (process.env.GTM_ID || '').trim().toUpperCase();
 const GTM_ID = /^GTM-[A-Z0-9]{4,12}$/.test(GTM_RAW) ? GTM_RAW : '';
 const GA4_ID = /^G-[A-Z0-9]{6,14}$/.test(GTM_RAW) ? GTM_RAW : '';
+// AdSense: set the repo variable ADSENSE_CLIENT (ca-pub- followed by 16 digits) to load Auto ads on every page
+// (blog and merged tools, never embeds or the preview) and publish /ads.txt. Empty = no ad code anywhere.
+const ADSENSE = /^ca-pub-\d{16}$/.test((process.env.ADSENSE_CLIENT || '').trim()) && !PREVIEW ? process.env.ADSENSE_CLIENT.trim() : '';
+const ADSENSE_HEAD = ADSENSE ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE}" crossorigin="anonymous"></script>` : '';
 const WEB3FORMS_KEY = /^[a-f0-9-]{20,60}$/i.test((process.env.WEB3FORMS_KEY || '').trim()) ? process.env.WEB3FORMS_KEY.trim() : '';
 const OUT = '_site';
 const BRAND = 'Home Garden Lot';
@@ -274,7 +278,7 @@ ${SPECULATION}
 <style>${THEME_CSS}
 ${EXTRA_CSS}</style>
 ${extraHead}
-${gtmHead()}
+${gtmHead()}${ADSENSE_HEAD ? `\n${ADSENSE_HEAD}` : ''}
 ${jsonLd({ '@context': 'https://schema.org', '@graph': [...ORG_GRAPH, ...graph] })}
 </head>
 <body class="${bodyClass}">
@@ -685,7 +689,7 @@ async function mergeTools(header, footer) {
       h = h.includes('<section><h2>Related free tools</h2>') ? h.replace('<section><h2>Related free tools</h2>', `${box}<section><h2>Related free tools</h2>`) : h.replace(/(\s*<\/div>\s*<\/main>)/, `\n${box}$1`);
     }
     if (chrome) {
-      h = h.replace('</head>', `<link rel="preconnect" href="https://blogger.googleusercontent.com">\n<style>${SHELL_CSS}\nbody{margin:0}${TOOLGUIDES_CSS}</style>\n</head>`)
+      h = h.replace('</head>', `${ADSENSE_HEAD ? `${ADSENSE_HEAD}\n` : ''}<link rel="preconnect" href="https://blogger.googleusercontent.com">\n<style>${SHELL_CSS}\nbody{margin:0}${TOOLGUIDES_CSS}</style>\n</head>`)
         .replace('</body>', '<script src="/assets/hgl.js" defer></script>\n</body>');
     }
     await write(dest, h);
@@ -830,6 +834,7 @@ ${feedPosts.map((p) => `<entry><title>${esc(p.title)}</title><link href="${SITE}
 ${urls.map(([u, d]) => `<url><loc>${SITE}${u}</loc>${d ? `<lastmod>${isoDay(d)}</lastmod>` : ''}</url>`).join('\n')}
 </urlset>
 `);
+  if (ADSENSE) await write('ads.txt', `google.com, ${ADSENSE.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n`);
   await write('robots.txt', PREVIEW ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
   const toolsLlms = existsSync(path.join(OUT, '.tools-llms.txt')) ? await readFile(path.join(OUT, '.tools-llms.txt'), 'utf8') : '';
   await rm(path.join(OUT, '.tools-llms.txt'), { force: true });
