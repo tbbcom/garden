@@ -53,7 +53,7 @@ AI illustrations: say so in the caption or alt (our Disclaimer promises this), n
 
 ## Automatic AI images (free, daily)
 **AI images** (Actions) runs every day at 06:23 Malaysia time. For every post with an IMAGE BRIEF it makes each missing
-featured and inline image from **Prompt A** with Cloudflare Workers AI (FLUX.1 schnell, inside the free daily allowance),
+featured and inline image from **Prompt A** with Cloudflare Workers AI (FLUX.2 klein with FLUX.1 schnell as fallback, inside the free daily allowance),
 saves a 1200 px WebP with the exact filename, commits it and redeploys. Run it by hand any time: Actions → AI images → Run workflow.
 
 - Every AI file is listed in `site/images/<slug>/ai.json`, and the page shows **"AI illustration"** under it (our Disclaimer promises this).

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Fills missing FEATURED and INLINE images from each post's IMAGE BRIEF (Prompt A) with
-// Cloudflare Workers AI (FLUX.1 schnell, free daily allowance), saved as WebP to site/images/<slug>/.
+// Cloudflare Workers AI (FLUX.2 klein, FLUX.1 schnell fallback; free daily allowance), saved as WebP to site/images/<slug>/.
 // Every generated file is recorded in site/images/<slug>/ai.json so the build labels it "AI illustration"
 // (our Disclaimer promises this). Your own photo with the same filename replaces it: delete the name from ai.json.
 // Env: CF_ACCOUNT_ID, CF_AI_TOKEN (API token with "Workers AI: Read" + "Workers AI: Edit"), MAX (default 20), DRY=1
@@ -33,17 +33,42 @@ function parse(brief) {
 // Midjourney flags mean nothing to FLUX; FLUX has no negative prompt, so the "no text" goes in the prompt.
 const clean = (p) => `${p.replace(/--\w+(\s+[\w:.]+)?/g, '').replace(/\s+/g, ' ').trim().replace(/[,.]$/, '')}, no text, no letters, no watermark, no logo`;
 
-async function generate(prompt) {
-  const url = `https://api.cloudflare.com/client/v4/accounts/${CF_ACCOUNT_ID}/ai/run/${MODEL}`;
-  for (let attempt = 1; attempt <= 3; attempt++) {
-    const r = await fetch(url, { method: 'POST', headers: { Authorization: `Bearer ${CF_AI_TOKEN}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ prompt, steps: 8 }) });
-    if (r.ok) { const j = await r.json(); return Buffer.from(j.result.image, 'base64'); }
-    const t = await r.text();
-    if (r.status === 429 && /neuron|daily|quota/i.test(t)) throw Object.assign(new Error('Daily free Workers AI allowance used up; the next run continues.'), { quota: true });
-    if (r.status < 500 && r.status !== 429) throw new Error(`Workers AI ${r.status}: ${t.slice(0, 300)}`);
-    await new Promise((s) => setTimeout(s, 5000 * attempt));
+// FLUX.2 [klein] takes multipart input with real width/height (no square crop); FLUX.1 schnell is the fallback
+// if a model is retired or leaves the free tier. Override with CF_IMAGE_MODELS="model1,model2".
+const MODELS = (process.env.CF_IMAGE_MODELS || '@cf/black-forest-labs/flux-2-klein-4b,@cf/black-forest-labs/flux-1-schnell').split(',').map((x) => x.trim());
+const dead = new Set();
+
+async function callModel(model, prompt, w, h) {
+  const url = `${process.env.CF_API_BASE || 'https://api.cloudflare.com'}/client/v4/accounts/${CF_ACCOUNT_ID}/ai/run/${model}`;
+  let body, headers = { Authorization: `Bearer ${CF_AI_TOKEN}` };
+  if (model.includes('flux-2')) {
+    body = new FormData();
+    Object.entries({ prompt, width: w, height: h }).forEach(([k, v]) => body.append(k, String(v)));
+  } else {
+    body = JSON.stringify({ prompt, steps: 8 });
+    headers['Content-Type'] = 'application/json';
   }
-  throw new Error('Workers AI kept failing (5xx/429); try again later.');
+  const r = await fetch(url, { method: 'POST', headers, body });
+  if (!r.ok) return { status: r.status, text: await r.text() };
+  if ((r.headers.get('content-type') || '').startsWith('image/')) return { image: Buffer.from(await r.arrayBuffer()) };
+  const j = await r.json();
+  const b64 = j.result?.image || j.image;
+  return b64 ? { image: Buffer.from(b64, 'base64') } : { status: 500, text: JSON.stringify(j).slice(0, 300) };
+}
+
+async function generate(prompt, w, h) {
+  for (const model of MODELS) {
+    if (dead.has(model)) continue;
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      const r = await callModel(model, prompt, w, h);
+      if (r.image) return r.image;
+      if (r.status === 429 && /neuron|daily|quota|allocation/i.test(r.text)) throw Object.assign(new Error('Daily free Workers AI allowance used up; the next run continues.'), { quota: true });
+      if (r.status === 401 || (r.status === 403 && /auth/i.test(r.text))) throw Object.assign(new Error(`Token rejected (${r.status}): needs Workers AI permission.`), { quota: true });
+      if (r.status < 500 && r.status !== 429) { console.error(`${model}: ${r.status} ${r.text.slice(0, 200)}; trying the next model.`); dead.add(model); break; }
+      await new Promise((ok) => setTimeout(ok, 5000 * attempt));
+    }
+  }
+  throw new Error('No image model worked (see messages above).');
 }
 
 const files = [...(await walk('site/content/posts')), ...(await walk('site/content/articles'))].filter((f) => f.endsWith('.html')).sort();
@@ -62,8 +87,9 @@ outer: for (const f of files) {
     if (made >= MAX) continue;
     if (DRY) { console.log(`would make ${out}  [${it.ar.join(':')}]`); made++; continue; }
     try {
-      const raw = await generate(clean(it.prompt));
       const w = 1200, h = Math.round((w * it.ar[1]) / it.ar[0]);
+      // Model sizes must be multiples of 16; the final resize trims the last few pixels.
+      const raw = await generate(clean(it.prompt), w, Math.round(h / 16) * 16);
       const webp = await sharp(raw).resize(w, h, { fit: 'cover', position: 'attention' }).webp({ quality: 78, effort: 5 }).toBuffer();
       await mkdir(dir, { recursive: true });
       await writeFile(out, webp);
