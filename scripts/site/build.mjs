@@ -99,7 +99,7 @@ async function write(rel, content) {
 const themeXml = await readFile(THEME, 'utf8');
 const THEME_CSS = themeXml.match(/<b:skin[^>]*><!\[CDATA\[([\s\S]*?)\]\]><\/b:skin>/)[1].replace(/body#layout[^{]*\{[^}]*\}/g, '').trim();
 // Additions for static-only content (figures with captions); the rest of the design is the theme's.
-const EXTRA_CSS = '@media (min-width:901px){.hgl-nav__link{padding:8px 9px;font-size:.96rem}.hgl-header .hgl-search__input{width:130px}}@media (min-width:901px) and (max-width:1180px){.hgl-header__bar>.hgl-search{display:none}}.hgl-author{grid-template-columns:1fr;justify-items:center;text-align:center;padding:28px 24px}.hgl-author__img{width:88px;height:88px;border:3px solid var(--hgl-green-soft);background:#fff}.hgl-author__links{justify-content:center}.hgl-author__name{font-weight:700}.hgl-cf{max-width:640px;gap:16px;background:var(--hgl-surface);border:1px solid var(--hgl-line);border-top:4px solid var(--hgl-green);border-radius:var(--hgl-radius);padding:24px;box-shadow:var(--hgl-shadow)}.hgl-cf__head{margin-bottom:4px}.hgl-cf__title{margin:0;font-size:1.25rem;font-weight:700;color:var(--hgl-text)}.hgl-cf__sub{margin:.2em 0 0;color:var(--hgl-muted);font-size:.95rem}.hgl-cf__row{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media (max-width:560px){.hgl-cf__row{grid-template-columns:1fr}.hgl-cf{padding:18px}}.hgl-cf__field{display:grid;gap:6px}.hgl-cf__field label{font-weight:600;font-size:.92rem;color:var(--hgl-text-2)}.hgl-cf__field label span{color:#b42318}.hgl-cf__input{background:var(--hgl-gray)}.hgl-cf__input:focus{background:#fff;outline:2px solid var(--hgl-green);outline-offset:0}.hgl-cf textarea{resize:vertical;min-height:140px}.hgl-cf__privacy{margin:0;font-size:.85rem;color:var(--hgl-muted)}.hgl-cf .hgl-cf__btn{justify-self:stretch;padding:14px;font-size:1rem}.hgl-cf__btn[disabled]{opacity:.7;cursor:progress}.hgl-cf__status{margin:0;font-size:.92rem;min-height:1.2em}.hgl-cf__status--err{color:#b42318}.hgl-cf__done{text-align:center;padding:12px 4px}.hgl-cf__done h2{margin:.2em 0 .4em;font-size:1.3rem}.hgl-cf__done p{margin:0;color:var(--hgl-muted)}.hgl-cf__done svg{width:48px;height:48px;color:var(--hgl-green)}.hgl-figure{margin:1.6em 0}.hgl-figure img{display:block;width:100%;height:auto;border-radius:var(--hgl-radius);border:1px solid var(--hgl-line)}.hgl-figure figcaption{font-size:.88rem;color:var(--hgl-muted);margin-top:.5em}.hgl-post__body img{max-width:100%;height:auto}.hgl-post__body>img{display:block;margin:0 auto 1.4em}';
+const EXTRA_CSS = '@media (min-width:901px){.hgl-nav__link{padding:8px 9px;font-size:.96rem}.hgl-header .hgl-search__input{width:130px}}@media (min-width:901px) and (max-width:1180px){.hgl-header__bar>.hgl-search{display:none}}.hgl-author{grid-template-columns:1fr;justify-items:center;text-align:center;padding:28px 24px}.hgl-author__img{width:88px;height:88px;border:3px solid var(--hgl-green-soft);background:#fff}.hgl-author__links{justify-content:center}.hgl-author__name{font-weight:700}.hgl-cf{max-width:640px;gap:16px;background:var(--hgl-surface);border:1px solid var(--hgl-line);border-top:4px solid var(--hgl-green);border-radius:var(--hgl-radius);padding:24px;box-shadow:var(--hgl-shadow)}.hgl-cf__head{margin-bottom:4px}.hgl-cf__title{margin:0;font-size:1.25rem;font-weight:700;color:var(--hgl-text)}.hgl-cf__sub{margin:.2em 0 0;color:var(--hgl-muted);font-size:.95rem}.hgl-cf__row{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media (max-width:560px){.hgl-cf__row{grid-template-columns:1fr}.hgl-cf{padding:18px}}.hgl-cf__field{display:grid;gap:6px}.hgl-cf__field label{font-weight:600;font-size:.92rem;color:var(--hgl-text-2)}.hgl-cf__field label span{color:#b42318}.hgl-cf__input{background:var(--hgl-gray)}.hgl-cf__input:focus{background:#fff;outline:2px solid var(--hgl-green);outline-offset:0}.hgl-cf textarea{resize:vertical;min-height:140px}.hgl-cf__privacy{margin:0;font-size:.85rem;color:var(--hgl-muted)}.hgl-cf .hgl-cf__btn{justify-self:stretch;padding:14px;font-size:1rem}.hgl-cf__btn[disabled]{opacity:.7;cursor:progress}.hgl-cf__status{margin:0;font-size:.92rem;min-height:1.2em}.hgl-cf__status--err{color:#b42318}.hgl-cf__done{text-align:center;padding:12px 4px}.hgl-cf__done h2{margin:.2em 0 .4em;font-size:1.3rem}.hgl-cf__done p{margin:0;color:var(--hgl-muted)}.hgl-cf__done svg{width:48px;height:48px;color:var(--hgl-green)}.hgl-figure{margin:1.6em 0}.hgl-figure img{display:block;width:100%;height:auto;border-radius:var(--hgl-radius);border:1px solid var(--hgl-line)}.hgl-figure figcaption{font-size:.88rem;color:var(--hgl-muted);margin-top:.5em}.hgl-figure__ai{font-style:italic}.hgl-post__body img{max-width:100%;height:auto}.hgl-post__body>img{display:block;margin:0 auto 1.4em}';
 // Brand icons (site/root, from the Home Garden Lot logo) for every page, blog and tools.
 const ICON_LINKS = '<link rel="icon" href="/favicon.ico" sizes="48x48">\n<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n<link rel="manifest" href="/manifest.webmanifest">';
 // Static pages are safe to prerender: Chrome loads the next page on hover/press, so clicks feel instant.
@@ -363,12 +363,22 @@ function rewriteHref(href) {
   return h;
 }
 
+// AI-generated images are listed in site/images/<slug>/ai.json (scripts/site/ai-images.mjs) and labeled on the page.
+const AI_CACHE = {};
+function isAI(src) {
+  const m = src.match(/^\/images\/([^/]+)\/([^/]+)$/);
+  if (!m) return false;
+  const f = `site/images/${m[1]}/ai.json`;
+  AI_CACHE[f] ??= existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : [];
+  return AI_CACHE[f].includes(m[2]);
+}
+
 let LABEL_HUB = {};
 function renderBody(item, byPath) {
   // Image slots from the brief (<!--img:FILE|ALT|CAPTION-->) show once the file is uploaded to site/images/<slug>/.
   const slug = path.basename(item.url.replace(/\/$/, ''), '.html');
   const withImages = item.html.replace(/<!--img:([^|]+)\|([^|]*)\|([^>]*?)-->/g, (m, file, alt, cap) => (existsSync(`site/images/${slug}/${file.trim()}`)
-    ? `<figure class="hgl-figure"><img src="/images/${slug}/${file.trim()}" alt="${esc(alt.trim())}"><figcaption>${esc(cap.trim())}</figcaption></figure>` : ''));
+    ? `<figure class="hgl-figure"><img src="/images/${slug}/${file.trim()}" alt="${esc(alt.trim())}"><figcaption>${esc(cap.trim())}${isAI(`/images/${slug}/${file.trim()}`) ? ' <span class="hgl-figure__ai">(AI illustration)</span>' : ''}</figcaption></figure>` : ''));
   // Source comments (image briefs, editor notes) never reach the page.
   const src = withImages.replace(/<!--[\s\S]*?-->/g, '');
   const { document: d } = parseHTML(`<!doctype html><html><body><div id="b">${src}</div></body></html>`);
@@ -736,7 +746,8 @@ async function main() {
     // New posts: the featured image (front matter image + imageAlt) opens the article unless the body already shows it.
     if (it.type === 'post' && it.image?.startsWith('/images/') && !it.html.includes(it.image)) {
       if (!it.imageAlt) throw new Error(`${it.url}: add imageAlt: to the front matter (describes the featured image)`);
-      it.html = `<img src="${esc(it.image)}" alt="${esc(it.imageAlt)}">\n${it.html}`;
+      const img = `<img src="${esc(it.image)}" alt="${esc(it.imageAlt)}">`;
+      it.html = `${isAI(it.image) ? `<figure class="hgl-figure">${img}<figcaption><span class="hgl-figure__ai">AI illustration</span></figcaption></figure>` : img}\n${it.html}`;
     }
     const r = renderBody(it, byPath);
     Object.assign(it, { body: r.html, toc: r.toc, words: r.words, faqs: r.faqs });
