@@ -1,0 +1,65 @@
+name: AI images
+
+# Fills missing featured + inline images from each post's IMAGE BRIEF with Cloudflare Workers AI
+# (free daily allowance), labels them "AI illustration", commits them and redeploys www.
+# Secrets: CF_ACCOUNT_ID, CF_AI_TOKEN (API token with Workers AI Read + Edit).
+on:
+  schedule:
+    - cron: '23 22 * * *' # 06:23 Malaysia time, daily
+  workflow_dispatch:
+    inputs:
+      max:
+        description: 'Most images to make this run'
+        default: '20'
+      slugs:
+        description: 'Only these post slugs (space-separated, optional)'
+        default: ''
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: ai-images
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Check secrets
+        id: s
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
+        run: |
+          if [ -z "$CF_ACCOUNT_ID" ] || [ -z "$CF_AI_TOKEN" ]; then echo "Add CF_ACCOUNT_ID and CF_AI_TOKEN secrets first."; echo "ok=false" >> "$GITHUB_OUTPUT"; else echo "ok=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Generate
+        if: steps.s.outputs.ok == 'true'
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
+          MAX: ${{ inputs.max || '20' }}
+          SLUGS: ${{ inputs.slugs }}
+        run: |
+          npm install --no-save --no-audit --no-fund sharp
+          node scripts/site/ai-images.mjs $SLUGS
+          node scripts/site/image-briefs.mjs
+      - name: Commit and redeploy
+        if: steps.s.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add site/images docs/IMAGE-BRIEFS.md site/content
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git commit -m "AI images $(date -u +%F)"
+          git push
+          # Pushes made with GITHUB_TOKEN don't start other workflows, so start Deploy www directly.
+          gh workflow run deploy-www.yml --ref main

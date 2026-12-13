@@ -51,6 +51,17 @@ draft: true
 The build adds width/height (no layout shift) and lazy loading, and **fails** if an image is missing or has no `alt`, so a typo never reaches the live site.
 AI illustrations: say so in the caption or alt (our Disclaimer promises this), never present them as real results.
 
+## Automatic AI images (free, daily)
+**AI images** (Actions) runs every day at 06:23 Malaysia time. For every post with an IMAGE BRIEF it makes each missing
+featured and inline image from **Prompt A** with Cloudflare Workers AI (FLUX.2 klein with FLUX.1 schnell as fallback, inside the free daily allowance),
+saves a 1200 px WebP with the exact filename, commits it and redeploys. Run it by hand any time: Actions → AI images → Run workflow.
+
+- Every AI file is listed in `site/images/<slug>/ai.json`, and the page shows **"AI illustration"** under it (our Disclaimer promises this).
+- Your own photo wins: upload it with the same filename, and delete that name from `ai.json` so the label goes away.
+- Featured slots that already have the title-card illustration are left alone.
+- One-time setup: Cloudflare dashboard → **My Profile → API Tokens → Create token → Custom**: permission *Account · Workers AI · Edit* (and Read).
+  Add GitHub secrets `CF_AI_TOKEN` (that token) and `CF_ACCOUNT_ID` (Cloudflare dashboard → Workers & Pages → Account ID, right column).
+
 ## Image briefs and automatic image slots
 `docs/IMAGE-BRIEFS.md` lists every image each post still needs (filename, alt, title, caption, prompts).
 Upload a WebP with the **exact filename** to the folder shown and commit: inline images appear in their slot,
