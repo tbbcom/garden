@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 0 uploaded · 144 to do
+**Status:** 20 uploaded · 124 to do
 
 ## Cool-Season vs Warm-Season Grass: What Grows Where
 
@@ -31,7 +31,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a lush green lawn in the bottom half and a warm sunny southern-style lawn with palm trees in the top half blended softly, the top third calm sky with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `dormant-bermuda-lawn-winter-brown.webp`
 - **Alt text:** Tan dormant Bermudagrass lawn in winter next to a green evergreen shrub
@@ -61,7 +61,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a hand holding a scoop of fertilizer granules above a green lawn edge, a plain bag softly blurred in the background, the top third of the image calm soft green with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `nitrogen-deficiency-yellow-lawn-patch.webp`
 - **Alt text:** Pale yellow-green lawn patch next to deep green grass showing low nitrogen
@@ -73,7 +73,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-far-can-a-2x8-span/ · **Upload to:** `site/images/how-far-can-a-2x8-span/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `deck-joists-hangers.webp`
 - **Alt text:** Pressure-treated deck joists in metal hangers attached to a ledger board
@@ -85,7 +85,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of new pressure-treated wooden deck joists spaced 16 inches apart in galvanized joist hangers attached to a ledger board on a house, seen from above before decking, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `measuring-joist-span.webp`
 - **Alt text:** Tape measure stretched between two beams under floor joists
@@ -132,7 +132,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a sprinkler spraying a fine arc over a deep green lawn at dawn, a garden hose coiled on the grass in the foreground, the top third of the image soft blurred sky with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `tuna-can-sprinkler-test-lawn.webp`
 - **Alt text:** Straight-sided cans set out on a lawn to measure how much water a sprinkler applies
@@ -144,7 +144,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-many-bricks-do-i-need/ · **Upload to:** `site/images/how-many-bricks-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `laying-brick-wall.webp`
 - **Alt text:** Mason laying red bricks on a mortar bed with a trowel and string line
@@ -156,7 +156,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a mason laying red clay bricks on a fresh mortar bed with a trowel, a taut string line guiding the course on a garden wall, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `brick-sizes-compared.webp`
 - **Alt text:** Modular, queen, king and utility bricks lined up side by side for comparison
@@ -185,7 +185,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-many-bundles-of-shingles-do-i-need/ · **Upload to:** `site/images/how-many-bundles-of-shingles-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `roof-shingle-installation.webp`
 - **Alt text:** Roofer nailing architectural shingles on a sloped roof
@@ -197,7 +197,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a roofer in a safety harness nailing dark grey architectural asphalt shingles on a sloped residential roof under a clear sky, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `shingle-bundles-roof.webp`
 - **Alt text:** Bundles of asphalt shingles stacked on a roof
@@ -209,7 +209,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of bundles of asphalt shingles stacked on plywood decking near the ridge of a roof, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `roof-pitch-measuring.webp`
 - **Alt text:** Level and tape measuring roof pitch
@@ -232,7 +232,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-many-concrete-blocks-do-i-need/ · **Upload to:** `site/images/how-many-concrete-blocks-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `laying-concrete-block-wall.webp`
 - **Alt text:** Mason laying gray concrete blocks with mortar and a level
@@ -244,7 +244,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a mason in gloves setting a gray 8x8x16 concrete block onto a fresh mortar bed on a block wall, trowel and spirit level resting on the course, outdoor construction site, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `concrete-block-types.webp`
 - **Alt text:** Stretcher, corner and half concrete blocks lined up on a pallet
@@ -256,7 +256,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of several types of gray concrete masonry units lined up on a wooden pallet: standard stretcher block, corner block, half block and bond beam block, even daylight, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `block-wall-footing.webp`
 - **Alt text:** Concrete footing with rebar ready for the first course of blocks
@@ -279,7 +279,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-many-deck-boards-do-i-need/ · **Upload to:** `site/images/how-many-deck-boards-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `new-wood-deck-backyard.webp`
 - **Alt text:** Newly built wooden deck with evenly spaced boards behind a house
@@ -291,7 +291,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a newly built pressure-treated wood deck with evenly spaced boards attached to the back of a suburban house, late afternoon sun, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `deck-joists-16-inch.webp`
 - **Alt text:** Deck frame with joists spaced 16 inches on center
@@ -303,7 +303,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a wooden deck frame with evenly spaced joists and joist hangers before boards are installed, tape measure across two joists, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `deck-board-spacing-gap.webp`
 - **Alt text:** Close-up of deck boards with a small gap between them
@@ -326,7 +326,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-many-fence-posts-do-i-need/ · **Upload to:** `site/images/how-many-fence-posts-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `setting-fence-posts-line.webp`
 - **Alt text:** Wooden fence posts set in a straight line with a string line
@@ -338,7 +338,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a row of newly set wooden fence posts aligned with a taut string line along a backyard, post-hole digger and bag of concrete nearby, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `fence-post-hole-concrete.webp`
 - **Alt text:** Pouring concrete into a fence post hole around a post
@@ -350,7 +350,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of close-up of concrete being poured into a hole around a wooden fence post held plumb with a level, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `fence-gate-posts.webp`
 - **Alt text:** Garden gate hung between two sturdy posts
@@ -373,7 +373,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-many-gallons-is-my-pool/ · **Upload to:** `site/images/how-many-gallons-is-my-pool/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `measuring-pool-depth.webp`
 - **Alt text:** Person measuring the depth of a backyard swimming pool with a long tape measure
