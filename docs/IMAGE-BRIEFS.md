@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 20 uploaded · 124 to do
+**Status:** 40 uploaded · 104 to do
 
 ## Cool-Season vs Warm-Season Grass: What Grows Where
 
@@ -385,7 +385,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person kneeling at the edge of a rectangular backyard swimming pool lowering a long tape measure into clear blue water to measure the depth, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `above-ground-round-pool.webp`
 - **Alt text:** Round above-ground pool in a backyard with a ladder
@@ -414,7 +414,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-many-pavers-do-i-need/ · **Upload to:** `site/images/how-many-pavers-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `laying-patio-pavers.webp`
 - **Alt text:** Concrete pavers being laid in a herringbone pattern on a sand bed
@@ -426,7 +426,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person kneeling to lay rectangular gray concrete pavers in a herringbone pattern on a screeded sand bed for a backyard patio, rubber mallet nearby, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `paver-base-layers.webp`
 - **Alt text:** Paver patio cross-section with compacted gravel base and bedding sand
@@ -438,7 +438,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of an excavated backyard patio area showing a compacted crushed-stone base, a thin level layer of bedding sand and screed rails, plate compactor in the background, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `polymeric-sand-joints.webp`
 - **Alt text:** Polymeric sand being swept into the joints of a finished paver patio
@@ -461,7 +461,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-many-retaining-wall-blocks-do-i-need/ · **Upload to:** `site/images/how-many-retaining-wall-blocks-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `building-block-retaining-wall.webp`
 - **Alt text:** Concrete retaining wall blocks being stacked on a gravel base in a garden
@@ -473,7 +473,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person setting gray segmental concrete retaining wall blocks onto a level compacted gravel base in a sloped backyard, string line and level visible, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `retaining-wall-drainage-gravel.webp`
 - **Alt text:** Drainage gravel and perforated pipe behind a block retaining wall
@@ -485,7 +485,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of view from above behind a partly built block retaining wall showing clean angular drainage gravel and a black perforated drain pipe along the base, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `finished-retaining-wall-caps.webp`
 - **Alt text:** Finished curved retaining wall with cap stones and planted bed above
@@ -508,7 +508,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-many-square-feet-in-an-acre/ · **Upload to:** `site/images/how-many-square-feet-in-an-acre/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `one-acre-lot-aerial.webp`
 - **Alt text:** Aerial view of a rectangular one-acre suburban lot with a house, lawn and garden
@@ -520,7 +520,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of an aerial drone view of a rectangular one-acre suburban property with a house, green lawn, vegetable garden and tree line at the edges, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `measuring-lot-wheel.webp`
 - **Alt text:** Person walking a measuring wheel along a property line next to a fence
@@ -549,7 +549,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-many-studs-do-i-need/ · **Upload to:** `site/images/how-many-studs-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `framing-stud-wall.webp`
 - **Alt text:** Newly framed wood stud wall with top and bottom plates in a basement
@@ -561,7 +561,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a newly framed interior wall of pale pine 2x4 studs with a double top plate and bottom plate in an unfinished basement, tape measure hanging, work lights, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `door-opening-framing.webp`
 - **Alt text:** Rough door opening framed with king studs, jack studs and a header
@@ -573,7 +573,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of close-up of a rough door opening in a wood stud wall showing king studs, jack studs and a doubled header above, pencil layout marks on the plate, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `marking-stud-layout.webp`
 - **Alt text:** Carpenter marking 16 inch stud layout on wall plates with a pencil
@@ -596,7 +596,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-many-tons-in-a-cubic-yard/ · **Upload to:** `site/images/how-many-tons-in-a-cubic-yard/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `dump-truck-gravel-load.webp`
 - **Alt text:** Dump truck unloading a load of crushed gravel onto a driveway
@@ -608,7 +608,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a small dump truck tipping a load of gray crushed gravel onto a residential driveway, dust in the air, early morning light, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `pickup-truck-soil-load.webp`
 - **Alt text:** Pickup truck bed loaded with a scoop of topsoil
@@ -620,7 +620,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of the bed of a pickup truck loaded with a modest scoop of dark topsoil at a landscape supply yard, loader bucket lifting away, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `materials-side-by-side.webp`
 - **Alt text:** Small piles of gravel, sand, topsoil and mulch side by side
@@ -643,7 +643,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-baseboard-do-i-need/ · **Upload to:** `site/images/how-much-baseboard-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `installing-baseboard-trim.webp`
 - **Alt text:** White baseboard being nailed along a wall with a brad nailer
@@ -655,7 +655,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person kneeling to fasten a length of white painted baseboard to a freshly painted wall with a cordless brad nailer, hardwood floor, soft window light, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `coped-inside-corner-baseboard.webp`
 - **Alt text:** Close-up of a coped inside corner joint on white baseboard
@@ -667,7 +667,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of macro close-up of a tight coped inside corner joint where two white baseboards meet on a light gray wall, clean caulk line, natural light, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `baseboard-profiles-samples.webp`
 - **Alt text:** Three baseboard profiles of different heights side by side
@@ -690,7 +690,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-carpet-do-i-need/ · **Upload to:** `site/images/how-much-carpet-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `carpet-installation-roll.webp`
 - **Alt text:** Installer unrolling a 12 foot wide roll of beige carpet across a bedroom floor
@@ -702,7 +702,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a carpet installer unrolling a wide roll of soft beige carpet across a bare bedroom floor with tack strips along the walls and a knee kicker nearby, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `carpet-pad-tack-strip.webp`
 - **Alt text:** Carpet pad laid over a floor with wooden tack strip around the edges
