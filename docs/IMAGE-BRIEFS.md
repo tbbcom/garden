@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 40 uploaded · 104 to do
+**Status:** 60 uploaded · 84 to do
 
 ## Cool-Season vs Warm-Season Grass: What Grows Where
 
@@ -731,7 +731,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-compost-do-i-need/ · **Upload to:** `site/images/how-much-compost-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `spreading-compost-garden-bed.webp`
 - **Alt text:** Dark compost being spread over a vegetable bed with a rake
@@ -743,7 +743,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a gardener spreading dark crumbly finished compost over a vegetable bed with a rake in early spring, wheelbarrow of compost beside the bed, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `compost-top-dressing-lawn.webp`
 - **Alt text:** Thin layer of compost raked into a lawn
@@ -755,7 +755,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of close-up of a thin layer of screened compost being raked into a green lawn after core aeration, small soil plugs visible, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `finished-compost-handful.webp`
 - **Alt text:** Hands holding dark crumbly finished compost
@@ -778,7 +778,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-concrete-do-i-need/ · **Upload to:** `site/images/how-much-concrete-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `pouring-concrete-patio-slab.webp`
 - **Alt text:** Fresh concrete being poured into wooden forms for a backyard patio slab
@@ -790,7 +790,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of ready-mix concrete pouring from a chute into wooden forms for a rectangular backyard patio slab, a worker spreading it with a rake, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `concrete-bags-wheelbarrow.webp`
 - **Alt text:** Bags of concrete mix stacked next to a wheelbarrow and hoe
@@ -802,7 +802,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of stacked paper bags of concrete mix beside a wheelbarrow with a mixing hoe and a garden hose on a driveway, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `measuring-slab-forms.webp`
 - **Alt text:** Tape measure across wooden slab forms with string line
@@ -825,7 +825,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-deck-stain-do-i-need/ · **Upload to:** `site/images/how-much-deck-stain-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `staining-wood-deck.webp`
 - **Alt text:** Semi-transparent stain being applied to deck boards with a brush
@@ -837,7 +837,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person applying warm cedar-tone semi-transparent stain to clean pressure-treated deck boards with a wide brush, half-stained deck showing the contrast, sunny afternoon, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `deck-water-drop-test.webp`
 - **Alt text:** Water droplets soaking into a bare deck board during a readiness test
@@ -849,7 +849,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of macro photo of water droplets on a bare weathered wooden deck board, some beading and some soaking into the grain, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `stained-deck-railing.webp`
 - **Alt text:** Freshly stained deck railing and balusters in the sun
@@ -872,7 +872,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-drywall-do-i-need/ · **Upload to:** `site/images/how-much-drywall-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `hanging-drywall-sheet.webp`
 - **Alt text:** Two people lifting a drywall sheet onto a wall in a renovation
@@ -884,7 +884,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of two people lifting a full drywall sheet horizontally onto wall studs in a bright renovation, drill on the floor, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `drywall-taping-mud.webp`
 - **Alt text:** Applying joint compound over drywall seams with a taping knife
@@ -896,7 +896,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of close-up of a taping knife spreading joint compound over paper tape on a drywall seam, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `drywall-sheet-sizes.webp`
 - **Alt text:** Stack of 4 by 8 and 4 by 12 drywall sheets
@@ -919,7 +919,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-exterior-paint-do-i-need/ · **Upload to:** `site/images/how-much-exterior-paint-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `painting-house-siding.webp`
 - **Alt text:** Painter rolling fresh paint onto wood siding on a ladder
@@ -931,7 +931,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a painter on a ladder applying fresh sage green paint to horizontal wood lap siding with a roller and brush, half the wall finished, blue sky, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `gable-end-house-measure.webp`
 - **Alt text:** Gable end of a two-story house with ladder and paint buckets
@@ -943,7 +943,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of the gable end of a two-story house with fresh white siding, an extension ladder leaning against it and paint buckets on the lawn, late afternoon light, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `exterior-trim-painting.webp`
 - **Alt text:** Brush painting white trim around a window on a house
@@ -984,7 +984,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a freshly mowed striped lawn with a push spreader at the edge in the lower third, golden morning light, the top third of the image soft green with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `spreader-overlap-pass-on-lawn.webp`
 - **Alt text:** Push spreader making overlapping passes across a green lawn to apply fertilizer evenly
@@ -1014,7 +1014,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of fresh green grass seedlings sprouting through straw mulch on a backyard lawn, a hand spreader in the foreground, soft daylight, the top third of the image calm blurred green space with room for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `grass-seedlings-germinating-lawn.webp`
 - **Alt text:** Young grass seedlings germinating evenly on raked topsoil with light straw cover
@@ -1026,7 +1026,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-gravel-do-i-need/ · **Upload to:** `site/images/how-much-gravel-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `spreading-gravel-driveway.webp`
 - **Alt text:** Crushed gravel being spread with a rake on a new driveway
@@ -1038,7 +1038,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a homeowner raking freshly dumped crushed gray gravel evenly across a new residential driveway edged with timber, wheelbarrow nearby, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `gravel-types-comparison.webp`
 - **Alt text:** Piles of crushed stone, pea gravel and crusher run side by side
@@ -1050,7 +1050,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of three neat piles of gravel side by side on a landscape supply yard: angular crushed gray stone, rounded tan pea gravel and fine crusher run, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `gravel-path-depth.webp`
 - **Alt text:** Cross-section of a garden path showing gravel layer over landscape fabric
