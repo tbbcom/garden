@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 80 uploaded · 64 to do
+**Status:** 100 uploaded · 44 to do
 
 ## Cool-Season vs Warm-Season Grass: What Grows Where
 
@@ -1402,7 +1402,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person laying large grey porcelain tiles with spacers on a bathroom floor, notched trowel and thinset bucket nearby, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `herringbone-tile-pattern.webp`
 - **Alt text:** Herringbone tile pattern on a kitchen backsplash
@@ -1414,7 +1414,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a white herringbone tile backsplash behind a kitchen counter with a coffee maker, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `tile-boxes-same-lot.webp`
 - **Alt text:** Boxes of tile with matching lot numbers
@@ -1437,7 +1437,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-topsoil-do-i-need/ · **Upload to:** `site/images/how-much-topsoil-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `spreading-topsoil-new-lawn.webp`
 - **Alt text:** Dark screened topsoil being raked level over a bare yard before seeding
@@ -1449,7 +1449,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a gardener raking dark crumbly screened topsoil level across a bare backyard before seeding a new lawn, wheelbarrow and delivery pile behind, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `topsoil-bulk-vs-bags.webp`
 - **Alt text:** A bulk topsoil delivery pile beside a stack of bagged topsoil
@@ -1461,7 +1461,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a large mound of bulk dark topsoil on a tarp on a driveway next to a neat stack of plastic bags of topsoil, shovel leaning on the pile, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `top-dressing-lawn.webp`
 - **Alt text:** Thin layer of topsoil being spread over an existing lawn with a rake
@@ -1484,7 +1484,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-wallpaper-do-i-need/ · **Upload to:** `site/images/how-much-wallpaper-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `hanging-wallpaper-strip.webp`
 - **Alt text:** Person smoothing a strip of patterned wallpaper onto a wall with a brush
@@ -1496,7 +1496,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person smoothing a fresh strip of green botanical patterned wallpaper onto a living room wall with a wallpaper brush, a ladder and a pasting table nearby, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `wallpaper-rolls-batch-number.webp`
 - **Alt text:** Four rolls of wallpaper with matching batch number labels on a table
@@ -1525,7 +1525,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-to-calculate-board-feet/ · **Upload to:** `site/images/how-to-calculate-board-feet/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `measuring-hardwood-board-feet.webp`
 - **Alt text:** Tape measure across a rough-sawn hardwood board at a lumberyard
@@ -1537,7 +1537,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a hand stretching a tape measure across the width of a rough-sawn walnut board in a hardwood lumberyard rack, chalk numbers on the board end, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `lumber-stack-dimensions.webp`
 - **Alt text:** Stacks of dimensional lumber in different sizes on a rack
@@ -1549,7 +1549,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of neat stacks of pine dimensional lumber, 2x4, 2x6 and 2x10 boards, on a home center rack showing their end grain, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `hardwood-quarter-thickness.webp`
 - **Alt text:** Ends of 4/4, 6/4 and 8/4 hardwood boards side by side
@@ -1572,7 +1572,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-to-calculate-cubic-yards/ · **Upload to:** `site/images/how-to-calculate-cubic-yards/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `cubic-yard-of-soil-delivery.webp`
 - **Alt text:** A one cubic yard pile of soil next to a wheelbarrow for scale
@@ -1584,7 +1584,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a neat one-cubic-yard pile of dark soil on a tarp on a driveway with a wheelbarrow and shovel beside it for scale, suburban front yard, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `measuring-bed-for-mulch.webp`
 - **Alt text:** Tape measure across a garden bed to measure length and width
@@ -1596,7 +1596,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a homeowner stretching a yellow tape measure along the edge of a curved garden bed beside a lawn, notebook on the grass, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `bulk-material-bays.webp`
 - **Alt text:** Bulk material bays of gravel, soil and mulch at a landscape supply yard
@@ -1619,7 +1619,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-to-calculate-square-footage/ · **Upload to:** `site/images/how-to-calculate-square-footage/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `measuring-room-tape-measure.webp`
 - **Alt text:** Person measuring a room with a tape measure and notepad
@@ -1631,7 +1631,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person measuring the length of an empty living room with a tape measure, notepad with a hand-drawn floor sketch, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `l-shaped-room-sketch.webp`
 - **Alt text:** Sketch of an L-shaped room split into two rectangles
@@ -1643,7 +1643,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a hand-drawn sketch of an L-shaped room divided into two labelled rectangles with dimensions on graph paper, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `laser-measure-wall.webp`
 - **Alt text:** Laser distance measure pointed at a wall
@@ -1666,7 +1666,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-to-calculate-stair-rise-and-run/ · **Upload to:** `site/images/how-to-calculate-stair-rise-and-run/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `wooden-deck-stairs.webp`
 - **Alt text:** Wooden stairs leading down from a backyard deck
@@ -1678,7 +1678,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of wooden deck stairs with three stringers leading down from a backyard deck to a paver landing, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `stair-stringer-framing-square.webp`
 - **Alt text:** Framing square with stair gauges marking a stair stringer
@@ -1690,7 +1690,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a steel framing square with brass stair gauges on a 2x12 board, pencil marks showing steps, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `measuring-total-rise.webp`
 - **Alt text:** Measuring total rise from ground to deck surface
@@ -1713,7 +1713,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-to-find-roof-pitch/ · **Upload to:** `site/images/how-to-find-roof-pitch/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `measuring-roof-pitch-level.webp`
 - **Alt text:** Level and tape measure used against a rafter to measure roof pitch
