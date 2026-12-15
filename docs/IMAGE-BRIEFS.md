@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 60 uploaded · 84 to do
+**Status:** 80 uploaded · 64 to do
 
 ## Cool-Season vs Warm-Season Grass: What Grows Where
 
@@ -1073,7 +1073,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-paint-do-i-need/ · **Upload to:** `site/images/how-much-paint-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `painting-bedroom-wall-roller.webp`
 - **Alt text:** Person rolling sage green paint onto a bedroom wall with a paint tray on a drop cloth
@@ -1085,7 +1085,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person rolling sage green paint onto a bright bedroom wall, paint tray and brush on a canvas drop cloth, painter's tape on the trim, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `measuring-wall-for-paint.webp`
 - **Alt text:** Tape measure on a wall to calculate paint needed
@@ -1097,7 +1097,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a tape measure extended along an interior wall near a window, notepad with figures on a stepladder, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `paint-cans-coverage-label.webp`
 - **Alt text:** Paint cans with coverage information on the label
@@ -1120,7 +1120,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-polymeric-sand-do-i-need/ · **Upload to:** `site/images/how-much-polymeric-sand-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `sweeping-polymeric-sand.webp`
 - **Alt text:** Push broom sweeping gray polymeric sand into the joints of a brick paver patio
@@ -1132,7 +1132,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a push broom sweeping gray polymeric sand into the joints of a herringbone brick paver patio on a dry sunny day, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `polymeric-sand-joint-depth.webp`
 - **Alt text:** Close-up of paver joints filled with polymeric sand just below the top edge
@@ -1161,7 +1161,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-potting-soil-do-i-need/ · **Upload to:** `site/images/how-much-potting-soil-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `filling-pots-potting-mix.webp`
 - **Alt text:** Gardener filling terracotta pots with potting mix from a bag
@@ -1173,7 +1173,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a gardener scooping dark fluffy potting mix from an open bag into terracotta pots of several sizes on a potting bench, seedlings waiting nearby, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `pot-sizes-lined-up.webp`
 - **Alt text:** Plastic and terracotta pots of different sizes lined up in a row
@@ -1185,7 +1185,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a row of empty terracotta and plastic plant pots from small to large lined up on a patio, a tape measure across the largest rim, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `fabric-grow-bags-vegetables.webp`
 - **Alt text:** Fabric grow bags filled with soil and vegetable plants on a patio
@@ -1208,7 +1208,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-salt-for-pool/ · **Upload to:** `site/images/how-much-salt-for-pool/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `adding-salt-to-pool.webp`
 - **Alt text:** Bag of pool salt being poured into the shallow end of a swimming pool
@@ -1220,7 +1220,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person pouring a white bag of pool salt into the shallow end of a clear blue backyard swimming pool, salt dissolving in a cloudy plume, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `salt-chlorine-generator-cell.webp`
 - **Alt text:** Salt chlorine generator cell and control panel on pool plumbing
@@ -1232,7 +1232,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of close-up of a salt chlorine generator cell installed on white PVC pool plumbing next to a control box with a digital display, pool equipment pad, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `testing-pool-salt-level.webp`
 - **Alt text:** Salt test strip held up next to the color chart over pool water
@@ -1255,7 +1255,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-sand-do-i-need/ · **Upload to:** `site/images/how-much-sand-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `filling-backyard-sandbox.webp`
 - **Alt text:** Play sand being poured into a wooden backyard sandbox
@@ -1267,7 +1267,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a parent pouring a bag of clean white play sand into a square wooden sandbox in a sunny backyard, toddler toys nearby, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `above-ground-pool-sand-base.webp`
 - **Alt text:** Leveled sand base prepared for an above-ground pool
@@ -1279,7 +1279,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a smooth, leveled circular pad of sand inside a ring outline on a cleared backyard, ready for an above-ground pool, long screed board resting on it, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `screeding-paver-sand.webp`
 - **Alt text:** Bedding sand being screeded flat between rails before laying pavers
@@ -1302,7 +1302,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-siding-do-i-need/ · **Upload to:** `site/images/how-much-siding-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `installing-lap-siding.webp`
 - **Alt text:** Installer nailing a horizontal lap siding board onto a house wall over house wrap
@@ -1314,7 +1314,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a contractor nailing a horizontal gray lap siding board onto a house wall over white house wrap, a ladder and stack of siding boards beside the house, muted greens, warm grays and wood tones, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `siding-corner-trim.webp`
 - **Alt text:** Close-up of an outside corner post and J-channel trim around a window on vinyl siding
@@ -1343,7 +1343,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-sod-do-i-need/ · **Upload to:** `site/images/how-much-sod-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `laying-sod-new-lawn.webp`
 - **Alt text:** Fresh rolls of sod being laid in staggered rows on prepared soil
@@ -1355,7 +1355,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person unrolling fresh green sod pieces in staggered brick-like rows over smooth raked soil in a backyard, pallet of sod in the background, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `sod-pallet-delivery.webp`
 - **Alt text:** A pallet of stacked sod rolls delivered on a driveway
@@ -1367,7 +1367,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a wooden pallet stacked with neatly folded rolls of fresh green sod on a suburban driveway in early morning light, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `watering-new-sod.webp`
 - **Alt text:** Sprinkler watering newly laid sod in the evening light
@@ -1390,7 +1390,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-much-tile-do-i-need/ · **Upload to:** `site/images/how-much-tile-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `tiling-bathroom-floor.webp`
 - **Alt text:** Large porcelain tiles being laid on a bathroom floor with spacers
