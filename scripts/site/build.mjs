@@ -108,7 +108,9 @@ const SPECULATION = '<script type="speculationrules">{"prerender":[{"where":{"an
 const AUTHOR_PHOTO = existsSync('site/images/author.webp') ? '/images/author.webp' : '/icon-192.png';
 const SPRITE = themeXml.match(/<svg aria-hidden='true' height='0'[\s\S]*?<\/svg>/)[0];
 const SHARE_ICONS = [...themeXml.matchAll(/<button aria-label='[^']*' class='hgl-share__icon[\s\S]*?<\/button>/g)].map((m) => m[0]).join('\n');
-const HEADER_LOGO = themeXml.match(/<img class='hgl-brand__logo'[^>]*\/>/)[0].replace(/expr:alt='[^']*'/, `alt='${BRAND}'`).replace(/\/>$/, '>');
+const HEADER_LOGO = themeXml.match(/<img class='hgl-brand__logo'[^>]*\/>/)[0].replace(/expr:alt='[^']*'/, `alt='${BRAND}'`).replace(/\/>$/, '>')
+  // Blogger serves the theme logo as a JPEG with a black box; site/root/logo-header.webp is the same logo with a transparent background.
+  .replace(/src='[^']*'/, (m) => (existsSync('site/root/logo-header.webp') ? "src='/logo-header.webp'" : m));
 const FOOTER_LOGO = themeXml.match(/<img alt='' class='hgl-footer__logo'[^>]*\/>/)[0].replace(/\/>$/, '>');
 
 // Header/footer-only rules, for tool pages that keep their own body styles.
