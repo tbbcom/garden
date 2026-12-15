@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 100 uploaded · 44 to do
+**Status:** 120 uploaded · 24 to do
 
 ## Cool-Season vs Warm-Season Grass: What Grows Where
 
@@ -1725,7 +1725,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of in an attic, a 24-inch spirit level held horizontally against the underside of a wooden rafter with a tape measure hanging vertically from the 12-inch mark, flashlight lighting, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `roof-pitches-comparison.webp`
 - **Alt text:** Three houses with low, medium and steep roof pitches side by side
@@ -1737,7 +1737,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of three suburban house rooflines side by side under a clear sky showing a low-slope roof, a medium-slope roof and a steep roof, all with gray asphalt shingles, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `gable-end-roof-measure.webp`
 - **Alt text:** Gable end of a house showing rise and run of the roof
@@ -1760,7 +1760,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-to-measure-countertops/ · **Upload to:** `site/images/how-to-measure-countertops/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `measuring-kitchen-countertop.webp`
 - **Alt text:** Tape measure along the front edge of a kitchen countertop
@@ -1772,7 +1772,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person stretching a steel tape measure along the front edge of a kitchen countertop from the wall to the end, notepad with a sketch on the counter, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `l-shaped-countertop-plan.webp`
 - **Alt text:** Paper sketch of an L-shaped countertop with dimensions
@@ -1784,7 +1784,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of top-down view of a hand-drawn sketch of an L-shaped kitchen countertop and island on graph paper with dimensions in inches, pencil and tape measure beside it, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `quartz-slab-showroom.webp`
 - **Alt text:** Large quartz countertop slabs displayed in a stone yard
@@ -1825,7 +1825,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical top-down photo of a backyard lawn with a tape measure laid across it and a clipboard with a sketch in the lower third, soft daylight, the top third calm green grass with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `measuring-wheel-on-lawn-edge.webp`
 - **Alt text:** Measuring wheel rolling along the edge of a lawn to find its length
@@ -1837,7 +1837,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/lawn-aeration-guide/ · **Upload to:** `site/images/lawn-aeration-guide/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `when-to-aerate-lawn.webp`
 - **Alt text:** Core aerator leaving soil plugs across a green lawn in early fall, showing when to aerate a lawn
@@ -1855,7 +1855,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical close-up photo of soil plugs lying on green grass with fresh dark soil visible in the holes, golden light, the top third of the image soft blurred lawn with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `lawn-soil-plug-core-sample.webp`
 - **Alt text:** Hand holding a lawn soil plug showing thatch layer, roots and soil
@@ -1867,7 +1867,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/what-r-value-insulation-do-i-need/ · **Upload to:** `site/images/what-r-value-insulation-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `blown-in-attic-insulation.webp`
 - **Alt text:** Thick layer of blown-in insulation covering attic floor joists
@@ -1879,7 +1879,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of wide view of an attic with a deep, even layer of fluffy blown-in cellulose insulation covering the ceiling joists, a ruler stuck upright showing depth, flashlight lighting, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `fiberglass-batts-wall.webp`
 - **Alt text:** Fiberglass batt insulation fitted between wall studs
@@ -1891,7 +1891,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of pink fiberglass batt insulation neatly fitted between wooden wall studs in an exterior wall under renovation, electrical box cut around carefully, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `measuring-insulation-depth.webp`
 - **Alt text:** Ruler measuring the depth of existing attic insulation
@@ -1914,7 +1914,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/what-size-mini-split-do-i-need/ · **Upload to:** `site/images/what-size-mini-split-do-i-need/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `ductless-mini-split-bedroom.webp`
 - **Alt text:** Ductless mini-split air conditioner mounted high on a bedroom wall
@@ -1926,7 +1926,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a white ductless mini-split indoor unit mounted high on a bedroom wall above a neatly made bed, soft daylight, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `mini-split-outdoor-unit.webp`
 - **Alt text:** Mini-split outdoor condenser on a pad beside a house
@@ -1938,7 +1938,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a compact mini-split outdoor condenser on a small pad beside a house wall with a neat line-set cover, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `room-size-btu-chart.webp`
 - **Alt text:** Illustration of room sizes and matching BTU ratings
@@ -1979,7 +1979,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a lush green front lawn with a hand spreader in the foreground at golden hour, a stone path and flowering shrubs at the edge, the top third of the image calm blurred green lawn with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `cool-season-lawn-fall-fertilizing.webp`
 - **Alt text:** Close view of fertilizer granules on short green grass blades before watering in
@@ -2009,7 +2009,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of thick green new grass seedlings coming up through an existing lawn with fall leaves at the edge, soft golden light, the top third of the image blurred green and calm with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `overseeding-lawn-slit-seeder.webp`
 - **Alt text:** Slit seeder machine cutting grooves and dropping seed into an existing lawn
@@ -2039,7 +2039,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of rows of garlic cloves planted in dark soil with a light straw mulch and autumn leaves at the edge, soft golden light, the top third of the image calm blurred soil and leaves with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `garlic-clove-planting-depth-spacing.webp`
 - **Alt text:** Garlic cloves planted 2 inches deep and 6 inches apart in a raised bed grid
@@ -2051,7 +2051,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/2022/09/8-genius-tricks-to-get-rid-of-flies.html · **Upload to:** `site/images/8-genius-tricks-to-get-rid-of-flies/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `get-rid-of-flies-kitchen.webp`
 - **Alt text:** Clean kitchen counter with covered fruit bowl and closed trash bin to keep flies away
@@ -2063,7 +2063,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a clean bright kitchen counter with a covered fruit bowl, a lidded trash bin and an open window with an insect screen, morning light, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `apple-cider-vinegar-fruit-fly-trap.webp`
 - **Alt text:** Jar of apple cider vinegar covered with plastic wrap as a fruit fly trap
@@ -2075,7 +2075,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a small glass jar of apple cider vinegar covered with plastic wrap pierced with small holes, on a kitchen counter next to a banana, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `fan-patio-keeps-flies-away.webp`
 - **Alt text:** Fan blowing over an outdoor dining table to keep flies away
