@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 120 uploaded · 24 to do
+**Status:** 140 uploaded · 4 to do
 
 ## Cool-Season vs Warm-Season Grass: What Grows Where
 
@@ -2098,7 +2098,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/2022/09/how-to-build-raised-bed-garden.html · **Upload to:** `site/images/how-to-build-raised-bed-garden/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `how-to-build-raised-garden-bed.webp`
 - **Alt text:** New cedar raised garden bed filled with dark soil and young vegetable seedlings
@@ -2110,7 +2110,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a newly built cedar raised garden bed, 4 by 8 feet, filled with dark rich soil and rows of young lettuce and herb seedlings in a sunny backyard, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `raised-bed-cardboard-bottom.webp`
 - **Alt text:** Cardboard laid over grass inside a new raised bed frame before filling
@@ -2122,7 +2122,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a wooden raised bed frame on a lawn with plain brown cardboard sheets laid flat inside it, overlapping, before filling with soil, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `raised-bed-soil-mix.webp`
 - **Alt text:** Wheelbarrow of topsoil and compost being added to a raised garden bed
@@ -2145,7 +2145,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/2022/09/how-to-get-rid-of-lizards.html · **Upload to:** `site/images/how-to-get-rid-of-lizards/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `get-rid-of-lizards-house.webp`
 - **Alt text:** Small house gecko on a white wall near a window light at night
@@ -2157,7 +2157,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a small pale house gecko on a white interior wall near a window light at night, a few moths around the lamp, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `window-screen-seal-gaps.webp`
 - **Alt text:** Fine mesh screen fitted to an open window to keep lizards and insects out
@@ -2169,7 +2169,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a hand pressing a fine mesh insect screen into a window frame, tropical garden visible outside, bright daylight, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `catch-release-lizard-container.webp`
 - **Alt text:** Plastic container and card used to catch a lizard for release outside
@@ -2192,7 +2192,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/2022/09/how-to-grow-brussels-sprouts.html · **Upload to:** `site/images/how-to-grow-brussels-sprouts/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `brussels-sprouts-stalk-garden.webp`
 - **Alt text:** Tall Brussels sprout plant with tight green sprouts along the stalk in a fall garden
@@ -2204,7 +2204,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a tall Brussels sprout plant with tight green sprouts spiraling up the stalk and large leaves on top, light frost on the leaves in a fall vegetable garden, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `brussels-sprouts-transplanting.webp`
 - **Alt text:** Transplanting a Brussels sprout seedling into a garden bed
@@ -2216,7 +2216,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of hands setting a young Brussels sprout seedling into a prepared garden bed with compost, trowel beside it, spring morning, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `harvesting-brussels-sprouts.webp`
 - **Alt text:** Twisting a ripe Brussels sprout off the stalk
@@ -2239,7 +2239,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/2022/09/what-to-plant-in-november.html · **Upload to:** `site/images/what-to-plant-in-november/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `what-to-plant-in-november-garden.webp`
 - **Alt text:** Gardener planting spring bulbs in a garden bed in late autumn
@@ -2251,7 +2251,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a gardener kneeling in a late-autumn garden planting tulip bulbs in a prepared bed, fallen leaves, soft grey November light, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `planting-tulip-bulbs-depth.webp`
 - **Alt text:** Tulip bulbs set pointed end up in a planting hole
@@ -2263,7 +2263,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of close-up of tulip bulbs set pointed end up in a planting hole with a ruler showing the depth, dark soil, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `winter-vegetable-bed-zone-9.webp`
 - **Alt text:** Raised bed of lettuce, kale and broccoli growing in a mild-winter garden
@@ -2286,7 +2286,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/2022/10/how-to-grow-curry-leaf.html · **Upload to:** `site/images/how-to-grow-curry-leaf/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `how-to-grow-curry-leaf.webp`
 - **Alt text:** Healthy potted curry leaf plant with glossy green leaflets on a sunny windowsill
@@ -2298,7 +2298,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a healthy bushy curry leaf plant with glossy dark green pinnate leaves in a terracotta pot on a bright kitchen windowsill, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `curry-leaf-harvest-stems.webp`
 - **Alt text:** Hand snipping a stem of fresh curry leaves with scissors
@@ -2310,7 +2310,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of close-up of a hand snipping a full stem of fresh curry leaves from a potted plant with small garden scissors, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `curry-leaf-winter-indoors.webp`
 - **Alt text:** Curry leaf plant indoors near a bright window in winter
@@ -2333,7 +2333,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/2022/10/how-to-grow-dragon-fruit.html · **Upload to:** `site/images/how-to-grow-dragon-fruit/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `how-to-grow-dragon-fruit.webp`
 - **Alt text:** Dragon fruit cactus climbing a wooden post with pink fruit hanging from the stems
@@ -2345,7 +2345,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of healthy dragon fruit cactus climbing a wooden post in a sunny garden with several bright pink fruits hanging from cascading green stems, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `dragon-fruit-cutting-planting.webp`
 - **Alt text:** Dried dragon fruit stem cutting planted in a pot of cactus mix next to a support stake
@@ -2357,7 +2357,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a green dragon fruit stem cutting with a dry callused end planted upright in a terracotta pot of gritty cactus mix beside a wooden stake, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `dragon-fruit-flower-night.webp`
 - **Alt text:** Large white dragon fruit flower open at night
@@ -2380,7 +2380,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/2022/10/how-to-grow-pumpkins.html · **Upload to:** `site/images/how-to-grow-pumpkins/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `how-to-grow-pumpkins.webp`
 - **Alt text:** Orange pumpkins ripening on green vines in a sunny backyard vegetable garden in early autumn
@@ -2392,7 +2392,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of ripe orange pumpkins on sprawling green vines with large leaves in a sunny backyard vegetable garden in early autumn, straw mulch under the fruit, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `pumpkin-seed-planting-hill.webp`
 - **Alt text:** Hands planting pumpkin seeds in a compost-rich soil mound in a sunny garden
