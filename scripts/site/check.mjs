@@ -17,6 +17,8 @@ const resolve = (u) => {
 };
 const broken = new Map();
 const problems = [];
+const titles = new Map(), descs = new Map();
+let noDims = 0;
 for (const f of files.filter((x) => x.endsWith('.html'))) {
   const h = await readFile(f, 'utf8');
   const rel = '/' + path.relative(OUT, f).split(path.sep).join('/');
@@ -25,13 +27,29 @@ for (const f of files.filter((x) => x.endsWith('.html'))) {
     if (!u.startsWith('/') || u.startsWith('//')) continue;
     if (!resolve(u)) (broken.get(u) || broken.set(u, new Set()).get(u)).add(rel);
   }
+  // JSON-LD must parse, and never carry self-made ratings or reviews (Google spam policy: manual-action risk).
+  for (const m of h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    try { JSON.parse(m[1]); } catch (e) { problems.push(`${rel}: invalid JSON-LD (${e.message.slice(0, 60)})`); }
+    if (/"(AggregateRating|Review)"/.test(m[1])) problems.push(`${rel}: AggregateRating/Review in schema (remove unless backed by real, on-page reviews)`);
+  }
+  for (const m of h.matchAll(/<img\b[^>]*>/g)) {
+    if (!/\swidth=/.test(m[0])) noDims++;
+    if (!/\salt=/.test(m[0])) problems.push(`${rel}: <img> without alt`);
+  }
   if (/<meta name="robots" content="noindex, follow">|<meta name="robots" content="noindex">/.test(h) || /http-equiv="refresh"/.test(h) || rel.startsWith('/embed/')) continue;
+  const t = (h.match(/<title>([^<]*)<\/title>/) || [])[1];
+  const d = (h.match(/<meta name="description" content="([^"]*)"/) || [])[1];
+  if (t) (titles.get(t) || titles.set(t, []).get(t)).push(rel);
+  if (d) (descs.get(d) || descs.set(d, []).get(d)).push(rel);
   const h1 = (h.match(/<h1[\s>]/g) || []).length;
   if (!/<title>[^<]{10,}<\/title>/.test(h)) problems.push(`${rel}: title`);
   if (!/<meta name="description" content="[^"]{50,}"/.test(h)) problems.push(`${rel}: description`);
   if (!/<link rel="canonical"/.test(h)) problems.push(`${rel}: canonical`);
   if (h1 !== 1) problems.push(`${rel}: ${h1} H1`);
 }
+for (const [k, map] of [['title', titles], ['description', descs]]) for (const [v, list] of map) if (list.length > 1) problems.push(`duplicate ${k} "${v.slice(0, 50)}": ${list.slice(0, 3).join(', ')}`);
+for (const f of ['sitemap.xml', 'robots.txt', 'llms.txt', 'llms-full.txt', 'feed.xml']) if (!existsSync(path.join(OUT, f))) problems.push(`missing /${f}`);
+if (noDims) console.log(`Note: ${noDims} <img> without width/height (run node scripts/site/image-dims.mjs for Blogger-hosted images).`);
 const exp = JSON.parse(await readFile('migration/export/blogger.json', 'utf8'));
 const REMOVED = new Set(['/p/html-hook-builder.html']); // approved removal
 const lost = exp.items.filter((x) => x.status === 'live' && x.path && !REMOVED.has(x.path) && !resolve(x.path)).map((x) => x.path);

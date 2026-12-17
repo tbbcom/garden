@@ -6,7 +6,7 @@ name: Deploy www
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'scripts/site/**', 'blogger/homegardenlot-theme.xml', 'package*.json', '.github/workflows/deploy-www.yml']
+    paths: ['site/**', 'scripts/site/**', 'data/pseo/**', 'blogger/homegardenlot-theme.xml', 'package*.json', '.github/workflows/deploy-www.yml']
   schedule:
     - cron: '41 * * * *' # hourly: publishes scheduled posts and picks up tool changes from garden-calc (GitHub often runs schedules late)
   workflow_dispatch:
@@ -57,6 +57,8 @@ jobs:
         if: env.LIVE == 'true'
         run: curl -fsSL --retry 2 https://www.homegardenlot.com/page-hashes.json -o /tmp/old-hashes.json || echo '{}' > /tmp/old-hashes.json
       - run: npm ci
+      - name: Programmatic pages (data/pseo)
+        run: node scripts/site/build-pseo.mjs
       - name: Build site
         env:
           TOOLS_DIR: calc/_site

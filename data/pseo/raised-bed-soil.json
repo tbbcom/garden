@@ -1,0 +1,19 @@
+{
+  "type": "raised-bed",
+  "enabled": true,
+  "base": "/raised-bed-soil/",
+  "note": "Pure geometry: volume = length x width x depth. Add a size only if people search for it (check Search Console / keyword data first).",
+  "depths": [6, 8, 10, 12, 18, 24],
+  "defaultDepth": 12,
+  "sizes": [
+    { "l": 2, "w": 4, "use": "herbs, salad greens and balcony or patio corners" },
+    { "l": 2, "w": 8, "use": "a narrow bed along a fence, wall or driveway" },
+    { "l": 3, "w": 3, "use": "a single tomato, a square of strawberries or a kids' bed" },
+    { "l": 3, "w": 6, "use": "beds you can reach from one side, such as against a fence" },
+    { "l": 4, "w": 4, "use": "square-foot gardening with 16 one-foot squares" },
+    { "l": 4, "w": 6, "use": "a first vegetable bed that fits most yards" },
+    { "l": 4, "w": 8, "use": "beginners: it is the classic kit size, built from standard 8 ft boards" },
+    { "l": 4, "w": 10, "use": "longer rows of beans, onions or carrots" },
+    { "l": 4, "w": 12, "use": "a big production bed built from 12 ft boards" }
+  ]
+}
