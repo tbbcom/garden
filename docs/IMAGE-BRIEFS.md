@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 140 uploaded · 4 to do
+**Status:** 144 uploaded · 0 to do
 
 ## Cool-Season vs Warm-Season Grass: What Grows Where
 
@@ -2404,7 +2404,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of gardener hands pressing flat pumpkin seeds into a small compost-rich soil mound, seed packet beside, late spring sunlight, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `pumpkin-male-female-flower.webp`
 - **Alt text:** Female pumpkin flower with a tiny fruit at its base next to a male flower on a long stem
@@ -2427,7 +2427,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/2022/11/how-to-grow-and-care-for-banana-plant.html · **Upload to:** `site/images/how-to-grow-and-care-for-banana-plant/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `how-to-grow-banana-plant-indoors.webp`
 - **Alt text:** Dwarf banana plant with large green leaves in a pot in a bright living room
@@ -2439,7 +2439,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a lush dwarf Cavendish banana plant with broad glossy green leaves in a large ceramic pot beside a bright south-facing window in a modern living room, soft greens and earthy browns, white background, no text, no labels --ar 16:9
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `banana-plant-pups.webp`
 - **Alt text:** Banana plant in a pot with a small pup growing at its base
@@ -2451,7 +2451,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of close-up of the base of a potted banana plant with a young pup emerging from the soil, rich dark potting mix, soft greens and earthy browns, white background, no text, no labels --ar 3:2
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `banana-plant-humidity.webp`
 - **Alt text:** Indoor banana plant beside a humidifier with misted leaves
