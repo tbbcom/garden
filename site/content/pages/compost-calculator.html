@@ -1,0 +1,65 @@
+---
+title: Compost Calculator: How Much Compost Do I Need?
+description: Free compost calculator: enter your bed or lawn size and get cubic feet, cubic yards, litres and bags of compost for new beds, top dressing, lawns and raised beds.
+date: 2026-12-17T08:00:00+00:00
+updated: 2026-12-17T08:00:00+00:00
+author: Fadzilla
+path: /compost-calculator/
+---
+<p class="hgl-cc__lede"><strong>Compost needed = area × depth.</strong> A 10 × 10 ft bed amended with 2 in of compost needs 16.7 cu ft (0.62 cu yd), or about 12 bags of 1.5 cu ft. Use 2–3 in worked into new beds, ½–1 in a year on established beds, and ¼–½ in on lawns.</p>
+
+<div class="hgl-cc" id="hgl-cc">
+  <form class="hgl-cc__form" novalidate>
+    <div class="hgl-cc__grid">
+      <label class="hgl-cc__field"><span>Units</span><select name="sys"><option value="us">Feet &amp; inches (US)</option><option value="m">Metres &amp; centimetres</option></select></label>
+      <label class="hgl-cc__field"><span>What are you doing?</span><select name="use">
+        <option value="new" data-d="2">Amend a new bed (2–3 in mixed in)</option>
+        <option value="top" data-d="1">Top-dress an existing bed (½–1 in)</option>
+        <option value="lawn" data-d="0.25">Top-dress a lawn (¼–½ in)</option>
+        <option value="raised" data-d="12">Fill a raised bed (⅓ compost mix)</option>
+        <option value="tree" data-d="1">Mulch around trees and shrubs (1 in)</option>
+      </select></label>
+      <label class="hgl-cc__field"><span data-l="len">Length (ft)</span><input name="len" type="number" inputmode="decimal" min="0" step="any" value="10"></label>
+      <label class="hgl-cc__field"><span data-l="wid">Width (ft)</span><input name="wid" type="number" inputmode="decimal" min="0" step="any" value="10"></label>
+      <label class="hgl-cc__field"><span data-l="dep">Compost depth (in)</span><input name="dep" type="number" inputmode="decimal" min="0" step="any" value="2"></label>
+      <label class="hgl-cc__field"><span>Bag size</span><select name="bag"><option value="1">1 cu ft (28 L)</option><option value="1.5" selected>1.5 cu ft (42 L)</option><option value="2">2 cu ft (57 L)</option><option value="1.77">50 L bag (UK)</option></select></label>
+    </div>
+    <p class="hgl-cc__hint" data-hint>For a raised bed, enter the bed's soil depth: the calculator takes one third of that volume as compost.</p>
+  </form>
+  <div class="hgl-cc__out" id="hgl-cc-results" aria-live="polite"></div>
+</div>
+
+<h2>How much compost per square foot?</h2>
+<p>One cubic yard of compost (27 cu ft) covers 324 sq ft at 1 in deep, 162 sq ft at 2 in, and 108 sq ft at 3 in. One cubic foot covers 12 sq ft at 1 in deep. The table assumes level ground and no settling; add 10% if the compost is fluffy and fresh, because it shrinks as it settles.</p>
+<div class="hgl-table-wrap"><table>
+<thead><tr><th scope="col">Area</th><th scope="col">¼ in (lawn)</th><th scope="col">1 in (top dress)</th><th scope="col">2 in (new bed)</th><th scope="col">3 in (new bed, poor soil)</th></tr></thead>
+<tbody>
+<tr><td>50 sq ft (5 × 10 ft)</td><td>1.0 cu ft</td><td>4.2 cu ft</td><td>8.3 cu ft</td><td>12.5 cu ft</td></tr>
+<tr><td>100 sq ft (10 × 10 ft)</td><td>2.1 cu ft</td><td>8.3 cu ft</td><td>16.7 cu ft</td><td>25 cu ft (0.93 cu yd)</td></tr>
+<tr><td>200 sq ft</td><td>4.2 cu ft</td><td>16.7 cu ft</td><td>33.3 cu ft (1.23 cu yd)</td><td>50 cu ft (1.85 cu yd)</td></tr>
+<tr><td>500 sq ft</td><td>10.4 cu ft</td><td>41.7 cu ft (1.54 cu yd)</td><td>83.3 cu ft (3.09 cu yd)</td><td>125 cu ft (4.63 cu yd)</td></tr>
+<tr><td>1,000 sq ft</td><td>20.8 cu ft (0.77 cu yd)</td><td>83.3 cu ft (3.09 cu yd)</td><td>166.7 cu ft (6.17 cu yd)</td><td>250 cu ft (9.26 cu yd)</td></tr>
+</tbody></table></div>
+
+<h2>How the calculator works</h2>
+<ol>
+<li><strong>Area</strong> = length × width (sq ft or m²).</li>
+<li><strong>Volume</strong> = area × depth. Inches are divided by 12 to get feet (cm by 100 to get metres).</li>
+<li><strong>Raised beds</strong>: bed volume × ⅓, the compost share of a common 1:1:1 or 60:40 topsoil–compost mix rounded to a third.</li>
+<li><strong>Cubic yards</strong> = cubic feet ÷ 27. <strong>Litres</strong> = cubic feet × 28.32.</li>
+<li><strong>Bags</strong> = cubic feet ÷ bag size, rounded up.</li>
+</ol>
+
+<section class="hgl-faq">
+<h2>Frequently asked questions</h2>
+<details><summary>How much compost do I need for a new garden bed?</summary><p>Spread 2–3 in of compost and dig or till it into the top 6–8 in of soil. For a 10 × 10 ft bed that is 16.7–25 cu ft, or about 0.6–0.9 cu yd.</p></details>
+<details><summary>How much compost should I add each year?</summary><p>About ½–1 in a year on established vegetable and flower beds, spread on the surface in spring or fall. That is 4–8 cu ft per 100 sq ft.</p></details>
+<details><summary>How much compost do I need to top-dress a lawn?</summary><p>Use ¼–½ in, raked into the grass after aerating. A 1,000 sq ft lawn needs 21–42 cu ft, or 0.8–1.5 cu yd. Thicker layers smother the grass.</p></details>
+<details><summary>How many bags of compost make a cubic yard?</summary><p>A cubic yard is 27 cu ft: 27 bags of 1 cu ft, 18 bags of 1.5 cu ft, or 14 bags of 2 cu ft (13.5 rounded up). In litres, a cubic yard is about 765 L, or 16 bags of 50 L.</p></details>
+<details><summary>Is it cheaper to buy compost in bags or in bulk?</summary><p>Bulk is usually cheaper from about 1 cu yd (18 bags of 1.5 cu ft) upward, but check delivery fees. Many cities and counties sell or give away municipal compost; ask your local extension office or recycling center.</p></details>
+</section>
+
+<p class="hgl-note">Sources and assumptions: depths follow common US university extension guidance for amending and top-dressing soil (for example, the University of Minnesota, Penn State and Colorado State extension services) and the UK Royal Horticultural Society's advice on soil improvers. Volumes are geometric; real compost settles 10–20% after spreading. Read the full <a href="/how-much-compost-do-i-need/">compost depth guide</a>, or use the <a href="/raised-bed-soil-calculator/">raised bed soil calculator</a> for the whole bed mix.</p>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://www.homegardenlot.com/compost-calculator/#app","name":"Compost Calculator","url":"https://www.homegardenlot.com/compost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Works out how much compost you need in cubic feet, cubic yards, litres and bags for new beds, top dressing, lawns and raised beds.","publisher":{"@id":"https://www.homegardenlot.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.homegardenlot.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.homegardenlot.com/tools/"},{"@type":"ListItem","position":3,"name":"Compost Calculator"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much compost do I need for a new garden bed?","acceptedAnswer":{"@type":"Answer","text":"Spread 2–3 in of compost and dig or till it into the top 6–8 in of soil. For a 10 × 10 ft bed that is 16.7–25 cu ft, or about 0.6–0.9 cu yd."}},{"@type":"Question","name":"How much compost should I add each year?","acceptedAnswer":{"@type":"Answer","text":"About ½–1 in a year on established vegetable and flower beds, spread on the surface in spring or fall. That is 4–8 cu ft per 100 sq ft."}},{"@type":"Question","name":"How much compost do I need to top-dress a lawn?","acceptedAnswer":{"@type":"Answer","text":"Use ¼–½ in, raked into the grass after aerating. A 1,000 sq ft lawn needs 21–42 cu ft, or 0.8–1.5 cu yd. Thicker layers smother the grass."}},{"@type":"Question","name":"How many bags of compost make a cubic yard?","acceptedAnswer":{"@type":"Answer","text":"A cubic yard is 27 cu ft: 27 bags of 1 cu ft, 18 bags of 1.5 cu ft, or 14 bags of 2 cu ft (13.5 rounded up). In litres, a cubic yard is about 765 L, or 16 bags of 50 L."}},{"@type":"Question","name":"Is it cheaper to buy compost in bags or in bulk?","acceptedAnswer":{"@type":"Answer","text":"Bulk is usually cheaper from about 1 cu yd (18 bags of 1.5 cu ft) upward, but check delivery fees. Many cities and counties sell or give away municipal compost; ask your local extension office or recycling center."}}]}]}</script>
+<script src="/assets/compost-calculator.js" defer></script>

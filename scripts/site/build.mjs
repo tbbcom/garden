@@ -30,6 +30,17 @@ const OUT = '_site';
 const BRAND = 'Home Garden Lot';
 const THEME = 'blogger/homegardenlot-theme.xml';
 const ORG_ID = `${SITE}/#organization`;
+// Sizes of Blogger-hosted images (scripts/site/image-dims.mjs), so every <img> gets width/height and never shifts the page.
+const IMG_DIMS = existsSync('site/image-dims.json') ? JSON.parse(readFileSync('site/image-dims.json', 'utf8')) : {};
+// Assets get a content-hash query (?v=) so Cloudflare and browsers can cache them for a year (see _headers / docs/CLOUDFLARE-AUDIT.md).
+const ASSET_V = {};
+const asset = (name) => {
+  ASSET_V[name] ??= existsSync(`site/assets/${name}`) ? createHash('sha1').update(readFileSync(`site/assets/${name}`)).digest('hex').slice(0, 10) : '0';
+  return `/assets/${name}?v=${ASSET_V[name]}`;
+};
+// Applies the saved US/Metric choice before first paint (no layout shift); default follows the browser region.
+const UNITS_BOOT = "<script>(function(){try{var u=localStorage.getItem('hgl-units');if(!u){var r=(navigator.language||'').split('-')[1];u=r&&r!=='US'?'metric':'us'}document.documentElement.setAttribute('data-units',u)}catch(e){}})()</script>";
+const UNITS_TOGGLE = '<button class="hgl-units" type="button" data-units-toggle aria-pressed="false" title="Switch units: US (ft, in, yd³) or UK/Metric (m, cm, L)"><span class="hgl-sr">Units: </span><span class="hgl-units__opt hgl-units__opt--us">US</span><span class="hgl-units__opt hgl-units__opt--m">Metric</span><span class="hgl-sr" data-units-label>US</span></button>';
 const SITE_ID = `${SITE}/#website`;
 const LOGO = 'https://blogger.googleusercontent.com/img/a/AVvXsEjoJpzMbdp1wYSHq9FW-psCak7EAnomwXHFP0PLmjO9oj7qYViGtHMvMQaROVdxWLXHulSUqRJ0PGqg8Kj82uquNfFDDssLYe8ZIQdMgD_004eTkwwXpuU5h0T2k5MOgQ1J6aDfIwToU3XmkKTSIw2ASFhZ-sJhzeYnzqMQdiNcLXZFZ1B2vg2o1--ECfdrY=s150';
 const SAME_AS = ['https://www.pinterest.com/gardenlot/', 'https://www.facebook.com/gardenlot', 'https://twitter.com/garden_lot', 'https://bsky.app/profile/gardenlot.bsky.social', 'https://www.youtube.com/gardenlot'];
@@ -100,6 +111,87 @@ const themeXml = await readFile(THEME, 'utf8');
 const THEME_CSS = themeXml.match(/<b:skin[^>]*><!\[CDATA\[([\s\S]*?)\]\]><\/b:skin>/)[1].replace(/body#layout[^{]*\{[^}]*\}/g, '').trim();
 // Additions for static-only content (figures with captions); the rest of the design is the theme's.
 const EXTRA_CSS = '@media (min-width:901px){.hgl-nav__link{padding:8px 9px;font-size:.96rem}.hgl-header .hgl-search__input{width:130px}}@media (min-width:901px) and (max-width:1180px){.hgl-header__bar>.hgl-search{display:none}}.hgl-author{grid-template-columns:1fr;justify-items:center;text-align:center;padding:28px 24px}.hgl-author__img{width:88px;height:88px;border:3px solid var(--hgl-green-soft);background:#fff}.hgl-author__links{justify-content:center}.hgl-author__name{font-weight:700}.hgl-cf{max-width:640px;gap:16px;background:var(--hgl-surface);border:1px solid var(--hgl-line);border-top:4px solid var(--hgl-green);border-radius:var(--hgl-radius);padding:24px;box-shadow:var(--hgl-shadow)}.hgl-cf__head{margin-bottom:4px}.hgl-cf__title{margin:0;font-size:1.25rem;font-weight:700;color:var(--hgl-text)}.hgl-cf__sub{margin:.2em 0 0;color:var(--hgl-muted);font-size:.95rem}.hgl-cf__row{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media (max-width:560px){.hgl-cf__row{grid-template-columns:1fr}.hgl-cf{padding:18px}}.hgl-cf__field{display:grid;gap:6px}.hgl-cf__field label{font-weight:600;font-size:.92rem;color:var(--hgl-text-2)}.hgl-cf__field label span{color:#b42318}.hgl-cf__input{background:var(--hgl-gray)}.hgl-cf__input:focus{background:#fff;outline:2px solid var(--hgl-green);outline-offset:0}.hgl-cf textarea{resize:vertical;min-height:140px}.hgl-cf__privacy{margin:0;font-size:.85rem;color:var(--hgl-muted)}.hgl-cf .hgl-cf__btn{justify-self:stretch;padding:14px;font-size:1rem}.hgl-cf__btn[disabled]{opacity:.7;cursor:progress}.hgl-cf__status{margin:0;font-size:.92rem;min-height:1.2em}.hgl-cf__status--err{color:#b42318}.hgl-cf__done{text-align:center;padding:12px 4px}.hgl-cf__done h2{margin:.2em 0 .4em;font-size:1.3rem}.hgl-cf__done p{margin:0;color:var(--hgl-muted)}.hgl-cf__done svg{width:48px;height:48px;color:var(--hgl-green)}.hgl-figure{margin:1.6em 0}.hgl-figure img{display:block;width:100%;height:auto;border-radius:var(--hgl-radius);border:1px solid var(--hgl-line)}.hgl-figure figcaption{font-size:.88rem;color:var(--hgl-muted);margin-top:.5em}.hgl-figure__ai{font-style:italic}.hgl-post__body img{max-width:100%;height:auto}.hgl-post__body>img{display:block;margin:0 auto 1.4em}';
+// Units toggle, homepage quick tools, tool CTA, project list, reminders, tool-page sidebar. Shared by blog and tool pages.
+const UI_CSS = `.hgl-cc{background:var(--hgl-surface,#fff);border:1px solid var(--hgl-line,#e4e4e7);border-top:4px solid var(--hgl-green,#247b49);border-radius:var(--hgl-radius,.5rem);padding:18px;margin:1.2em 0;box-shadow:var(--hgl-shadow)}
+.hgl-cc__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:560px){.hgl-cc__grid{grid-template-columns:1fr}}
+.hgl-cc__field{display:grid;gap:5px;font-weight:600;font-size:.92rem}
+.hgl-cc__field input,.hgl-cc__field select{min-height:44px;padding:8px 10px;border:1px solid var(--hgl-line,#d4d4d8);border-radius:.4rem;font:inherit;font-weight:400;background:#fff}
+.hgl-cc__hint{font-size:.88rem;color:var(--hgl-muted,#71717a);margin:10px 0 0}
+.hgl-cc__out{margin-top:16px;padding:14px;border-radius:.4rem;background:#f3faf5;min-height:150px}
+.hgl-cc__out p{margin:0 0 4px}
+.hgl-cc__out span{color:var(--hgl-muted,#5c5c66)}
+.hgl-cc__big{font-size:1.25rem;font-weight:700}
+.hgl-cc__math{font-size:.85rem;color:var(--hgl-muted,#5c5c66);margin-top:8px!important}
+.hgl-cc__err{color:#b42318}
+`;
+const UI_CSS2 = `.hgl-units{display:inline-flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--hgl-line,#e4e4e7);border-radius:999px;background:var(--hgl-gray,#fafafa);font:600 .8rem/1 var(--hgl-sans,system-ui);color:var(--hgl-text-2,#3f3f46);cursor:pointer;flex:none;min-height:36px}
+.hgl-units__opt{padding:6px 9px;border-radius:999px}
+html:not([data-units=metric]) .hgl-units__opt--us,html[data-units=metric] .hgl-units__opt--m{background:var(--hgl-green,#247b49);color:#fff}
+.hgl-header__bar>.hgl-units{order:4}
+@media (max-width:900px){.hgl-header__bar>.hgl-units{order:1;margin-left:auto}.hgl-header__bar>.hgl-nav__toggle{order:1;margin-left:8px}}
+@media (min-width:901px){.hgl-header__bar{gap:12px}.hgl-header .hgl-header__bar>.hgl-search .hgl-search__input{width:104px}.hgl-units{font-size:.74rem;min-height:32px}.hgl-units__opt{padding:5px 7px}.hgl-nav__list{flex-wrap:nowrap}.hgl-nav__link{white-space:nowrap}}
+.hgl-u__m,.hgl-u__live{display:none}
+html[data-units=metric] .hgl-u__m{display:inline;color:var(--hgl-muted,#5c5c66)}
+html[data-units=metric] .hgl-u__live{display:block;font-size:.85rem;font-weight:600;color:var(--hgt-muted,#5c5c66);margin-top:2px}
+.hgl-trust{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 0;padding:0;list-style:none;font-size:.88rem;font-weight:600;color:var(--hgl-green-dark,#1b5e37)}
+.hgl-trust li::before{content:"\\2713";margin-right:6px}
+.hgl-quick{margin:18px 0 0}
+.hgl-quick__title{margin:0 0 8px;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--hgl-muted,#71717a)}
+.hgl-quick__grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (min-width:700px){.hgl-quick__grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.hgl-quick__link{display:flex;align-items:center;gap:10px;min-height:56px;padding:10px 12px;border-radius:var(--hgl-radius,.5rem);background:var(--hgl-surface,#fff);border:1px solid var(--hgl-line,#e4e4e7);text-decoration:none;color:var(--hgl-text,#09090b);font-weight:700;font-size:.92rem;line-height:1.25;box-shadow:var(--hgl-shadow)}
+.hgl-quick__link:hover{border-color:var(--hgl-green,#247b49);color:var(--hgl-green,#247b49)}
+.hgl-quick__icon{font-size:1.35rem;line-height:1;flex:none}
+.hgl-pills{display:flex;gap:8px;margin:16px -16px 0;padding:0 16px 4px;list-style:none;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none;scroll-snap-type:x proximity}
+.hgl-pills::-webkit-scrollbar{display:none}
+.hgl-pills li{flex:none;scroll-snap-align:start}
+@media (min-width:901px){.hgl-pills{flex-wrap:wrap;margin:16px 0 0;padding:0}}
+.hgl-toolcta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:1.4em 0;padding:14px 16px;border:1px solid var(--hgl-green-soft,#d4ecdb);border-left:4px solid var(--hgl-green,#247b49);border-radius:var(--hgl-radius,.5rem);background:#f3faf5}
+.hgl-toolcta__text{flex:1 1 240px;margin:0;font-size:.95rem}
+.hgl-toolcta__text strong{display:block;font-size:1.02rem}
+.hgl-hubtools{margin:0 0 28px}
+.hgl-hubtools h2{font-size:1.15rem;margin:0 0 10px}
+.hgl-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0 22px}
+.hgl-toolbar__btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:10px 16px;border-radius:.6rem;border:1px solid var(--hgt-line,#e4e4e7);background:#fff;color:var(--hgt-text,#09090b);font:600 .95rem/1 var(--hgt-sans,system-ui);cursor:pointer}
+.hgl-toolbar__btn--save{background:var(--hgt-green,#247b49);border-color:var(--hgt-green,#247b49);color:#fff}
+.hgl-toolbar__btn:hover{filter:brightness(.96)}
+.hgl-toolbar__msg{flex-basis:100%;margin:0;font-size:.92rem;min-height:1.3em}
+.hgl-toolbar__msg.is-err{color:#b42318}
+.hgl-embed{max-width:620px;width:calc(100% - 32px);border:0;border-radius:.8rem;padding:22px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.hgl-embed::backdrop{background:rgba(9,9,11,.5)}
+.hgl-embed h2{margin:0 0 6px;font-size:1.2rem}
+.hgl-embed p{margin:0 0 10px;font-size:.92rem;color:var(--hgt-muted,#5c5c66)}
+.hgl-embed textarea{width:100%;min-height:150px;font:.82rem/1.45 ui-monospace,Menlo,Consolas,monospace;padding:10px;border:1px solid var(--hgt-line,#e4e4e7);border-radius:.5rem;resize:vertical}
+.hgl-embed__row{display:flex;gap:10px;justify-content:flex-end;margin-top:12px}
+.hgl-remind{margin:22px 0;padding:18px;border:1px solid #c7d9f7;border-radius:.7rem;background:#f3f7fe}
+.hgl-remind h2{margin:0 0 4px;font-size:1.1rem}
+.hgl-remind p{margin:0 0 10px;font-size:.93rem;color:var(--hgt-text-2,#3f3f46)}
+.hgl-remind__row{display:flex;flex-wrap:wrap;gap:8px}
+.hgl-remind__row input{flex:1 1 160px;min-height:44px;padding:10px 12px;border:1px solid var(--hgt-line,#d4d4d8);border-radius:.5rem;font:inherit}
+.hgl-remind__row input[name=zip]{flex:0 1 110px}
+.hgl-remind__fine{font-size:.8rem!important;color:var(--hgt-muted,#71717a)!important;margin:8px 0 0!important}
+.hgl-remind__done{font-weight:600;color:var(--hgt-green-dark,#1b5e37)}
+.hgl-plist{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.hgl-plist__item{position:relative;padding:14px 16px;background:var(--hgl-surface,#fff);border:1px solid var(--hgl-line,#e4e4e7);border-radius:var(--hgl-radius,.5rem)}
+.hgl-plist__head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:8px;padding-right:76px}
+.hgl-plist__tool{font-weight:700}
+.hgl-plist__head time{font-size:.85rem;color:var(--hgl-muted,#71717a)}
+.hgl-plist__res{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0 0 8px}
+.hgl-plist__res dt{color:var(--hgl-muted,#71717a)}
+.hgl-plist__res dd{margin:0;font-weight:700}
+.hgl-plist__in{font-size:.85rem;color:var(--hgl-muted,#71717a);margin:0 0 8px}
+.hgl-plist__note input{width:100%;padding:8px 10px;border:1px solid var(--hgl-line,#e4e4e7);border-radius:.4rem;font:inherit;font-size:.9rem}
+.hgl-plist__del{position:absolute;top:10px;right:10px;border:0;background:none;color:#b42318;font-weight:600;cursor:pointer;padding:6px}
+.hgl-plist__actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+.hgl-plist__actions button{border:0;cursor:pointer}
+.hgl-plist__actions .hgl-btn--ghost{background:#fff;color:var(--hgl-text,#09090b)!important;border:1px solid var(--hgl-line,#e4e4e7)}
+.hgl-pcount{display:inline-block;min-width:1.4em;padding:1px 6px;margin-left:4px;border-radius:999px;background:var(--hgl-green,#247b49);color:#fff;font-size:.75rem;text-align:center}
+.hgl-tlayout{display:grid;grid-template-columns:minmax(0,1fr);max-width:1180px;margin:0 auto}
+.hgl-tlayout>.hgl-sidebar{padding:0 16px 48px}
+@media (min-width:1100px){.hgl-tlayout{grid-template-columns:minmax(0,1fr) 300px;gap:28px;padding-right:16px}.hgl-tlayout>.hgl-sidebar{padding:24px 0 48px}.hgl-tlayout .hgt-wrap{max-width:none}}
+@media print{.hgl-header,.hgl-footer,.hgl-sidebar,.hgl-plist__actions,.hgl-plist__del,.hgl-skip,.hgl-units{display:none!important}.hgl-plist__item{break-inside:avoid;border-color:#999}.hgl-plist__note input{border:0;padding:0}}`;
+
 // Brand icons (site/root, from the Home Garden Lot logo) for every page, blog and tools.
 const ICON_LINKS = '<link rel="icon" href="/favicon.ico" sizes="48x48">\n<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n<link rel="manifest" href="/manifest.webmanifest">';
 // Static pages are safe to prerender: Chrome loads the next page on hover/press, so clicks feel instant.
@@ -115,7 +207,7 @@ const FOOTER_LOGO = themeXml.match(/<img alt='' class='hgl-footer__logo'[^>]*\/>
 
 // Header/footer-only rules, for tool pages that keep their own body styles.
 function shellCss(css) {
-  const keep = /^(:root|\.hgl-(header|brand|nav|search|burger|footer|social|sr|wrap|widget__title|skip))/;
+  const keep = /^(:root|\.hgl-(header|brand|nav|search|burger|footer|social|sr|wrap|widget__title|skip|sidebar|box|tools|pop|labels|chip|btn))/;
   const out = [];
   let i = 0;
   while (i < css.length) {
@@ -147,11 +239,17 @@ const TOOL_LINKS = [
   ['/p/garden-calculator.html', 'Garden Calculator (all-in-one)'],
   ['/p/mulch-calculator.html', 'Mulch Calculator'],
   ['/p/soil-calculator.html', 'Soil Calculator'],
+  ['/compost-calculator/', 'Compost Calculator'],
   ['/raised-bed-soil-calculator/', 'Raised Bed Soil Calculator'],
   ['/gravel-calculator/', 'Gravel Calculator'],
   ['/fertilizer-calculator/', 'Lawn Fertilizer Calculator'],
   ['/paver-calculator/', 'Paver Calculator'],
   ['/p/flooring-calculator.html', 'Flooring Calculator'],
+];
+
+const HOME_TOOLS = [
+  ['/frost-dates/', 'Frost Dates by ZIP'], ['/p/planting-calendar.html', 'Planting Calendar by ZIP'], ['/p/soil-calculator.html', 'Soil Calculator'],
+  ['/p/mulch-calculator.html', 'Mulch Calculator'], ['/raised-bed-soil-calculator/', 'Raised Bed Soil Calculator'], ['/p/garden-calculator.html', 'All-in-One Garden Calculator'],
 ];
 
 function gtmHead() {
@@ -175,6 +273,7 @@ function headerHtml(isHome) {
   <div class="hgl-wrap hgl-header__bar">
     <${tag} class="hgl-brand-wrap"><a class="hgl-brand" href="/" rel="home">${HEADER_LOGO}<span class="hgl-sr">${BRAND}: Garden &amp; Home Improvement</span></a></${tag}>
     <form action="/search/" class="hgl-search" method="get" role="search"><label class="hgl-sr" for="hgl-q">Search this site</label><input class="hgl-search__input" id="hgl-q" name="q" placeholder="Search guides…" type="search"><button aria-label="Search" class="hgl-search__btn" type="submit">Go</button></form>
+    ${UNITS_TOGGLE}
     <button aria-controls="hgl-nav" aria-expanded="false" aria-label="Open menu" class="hgl-nav__toggle" type="button"><span class="hgl-burger" aria-hidden="true"><span></span><span></span><span></span></span></button>
     <nav aria-label="Main" class="hgl-nav" id="hgl-nav">
       <ul class="hgl-nav__list">
@@ -184,7 +283,7 @@ function headerHtml(isHome) {
         <li><a class="hgl-nav__link" href="/category/pests-weeds/">Pests &amp; Weeds</a></li>
         <li><a class="hgl-nav__link" href="/category/home-diy/">Home &amp; DIY</a></li>
         <li class="hgl-nav__item--drop"><a class="hgl-nav__link" href="/tools/">Tools</a><button aria-expanded="false" aria-label="Show tools" class="hgl-nav__subtoggle" type="button"></button>
-          <ul class="hgl-nav__sub">${TOOL_LINKS.map(([u, n]) => `<li><a href="${u}">${esc(n)}</a></li>`).join('')}<li><a href="/tools/">All free tools →</a></li></ul>
+          <ul class="hgl-nav__sub">${TOOL_LINKS.map(([u, n]) => `<li><a href="${u}">${esc(n)}</a></li>`).join('')}<li><a href="/project-list/">My Project List <span class="hgl-pcount" data-project-count hidden></span></a></li><li><a href="/tools/">All free tools →</a></li></ul>
         </li>
       </ul>
       <form action="/search/" class="hgl-search" method="get" role="search"><label class="hgl-sr" for="hgl-q2">Search this site</label><input class="hgl-search__input" id="hgl-q2" name="q" placeholder="Search guides…" type="search"><button aria-label="Search" class="hgl-search__btn" type="submit">Go</button></form>
@@ -218,8 +317,8 @@ function footerHtml() {
       </ul>
     </div>
     <div class="hgl-footer__tools">
-      <h2 class="hgl-widget__title">Free Garden Tools</h2>
-      <ul class="hgl-footer__list">${TOOL_LINKS.slice(0, 7).map(([u, n]) => `<li><a href="${u}">${esc(n)}</a></li>`).join('')}<li><a href="/tools/">All tools →</a></li></ul>
+      <h2 class="hgl-widget__title">Plan Your Project</h2>
+      <ul class="hgl-footer__list"><li><a href="/tools/">All free calculators</a></li><li><a href="/project-list/">My Project List &amp; shopping list</a></li><li><a href="/frost-dates/">Frost dates by ZIP</a></li><li><a href="/raised-bed-soil/">Raised bed soil by size</a></li><li><a href="/embed/">Embed our calculators</a></li><li><a href="/p/sitemap.html">Every guide by topic</a></li></ul>
     </div>
     <div class="hgl-footer__links">
       <h2 class="hgl-widget__title">Company</h2>
@@ -230,7 +329,6 @@ function footerHtml() {
         <li><a href="/p/privacy-policy.html">Privacy Policy</a></li>
         <li><a href="/p/terms-of-service.html">Terms of Use</a></li>
         <li><a href="/p/disclaimer.html">Disclaimer &amp; Affiliate Disclosure</a></li>
-        <li><a href="/p/sitemap.html">Sitemap</a></li>
       </ul>
     </div>
   </div>
@@ -245,7 +343,7 @@ const ORG_GRAPH = [
     potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE}/search/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } },
 ];
 
-function shell({ url, title, description, body, bodyClass = 'hgl-body hgl-body--list', image = '', type = 'website', graph = [], noindex = false, isHome = false, hero = '', sidebar = true, extraHead = '' }) {
+function shell({ url, title, description, body, bodyClass = 'hgl-body hgl-body--list', image = '', type = 'website', graph = [], noindex = false, isHome = false, hero = '', sidebar = true, extraHead = '', extraBody = '' }) {
   const robots = noindex ? 'noindex, follow' : PREVIEW ? 'noindex, follow" data-preview="1' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
   const ogImg = image ? abs(resize(image, 1200, 630)) : '';
   return `<!doctype html>
@@ -253,6 +351,7 @@ function shell({ url, title, description, body, bodyClass = 'hgl-body hgl-body--
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+${UNITS_BOOT}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${SITE}${url}">
@@ -278,7 +377,8 @@ ${SPECULATION}
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" media="print" onload="this.media='all'">
 <style>${THEME_CSS}
-${EXTRA_CSS}</style>
+${EXTRA_CSS}
+${UI_CSS}${UI_CSS2}</style>
 ${extraHead}
 ${gtmHead()}${ADSENSE_HEAD ? `\n${ADSENSE_HEAD}` : ''}
 ${jsonLd({ '@context': 'https://schema.org', '@graph': [...ORG_GRAPH, ...graph] })}
@@ -288,12 +388,13 @@ ${headerHtml(isHome)}
 ${hero}
 <div class="hgl-layout">
   <main class="hgl-main" id="hgl-main">
-${body}
+${body.replace(/(src|href)="\/assets\/([\w.-]+\.(?:js|css))"/g, (m, a, f) => `${a}="${asset(f)}"`)}
   </main>
 ${sidebar ? sidebarHtml() : ''}
 </div>
 ${footerHtml()}
-<script src="/assets/hgl.js" defer></script>
+<script src="${asset('hgl.js')}" defer></script>
+<script src="${asset('units.js')}" defer></script>${extraBody}
 </body>
 </html>
 `;
@@ -475,10 +576,13 @@ function renderBody(item, byPath) {
         img.setAttribute('height', dim.height);
       }
     }
+    const dim = IMG_DIMS[src.replace(/&amp;/g, '&')];
+    if (dim && !img.getAttribute('width')) { img.setAttribute('width', dim[0]); img.setAttribute('height', dim[1]); }
     img.setAttribute('decoding', 'async');
     if (i === 0) { img.setAttribute('fetchpriority', 'high'); img.removeAttribute('loading'); } else img.setAttribute('loading', 'lazy');
   });
   body.querySelectorAll('iframe').forEach((f) => f.setAttribute('loading', 'lazy'));
+  if (item.type === 'post') tagUnits(d, body);
   // Table of contents, built here so it never shifts the layout.
   const heads = [...body.querySelectorAll('h2, h3')];
   const used = {};
@@ -518,6 +622,54 @@ function renderBody(item, byPath) {
   return { html, toc, words: text.split(' ').length, firstP, faqs };
 }
 
+// US measurements in guide text get a pre-rendered metric equivalent, shown only when the reader picks Metric
+// (html[data-units=metric]); the original wording stays as written. Skips headings, links, code and text that already gives metric.
+const U = [
+  ['cubic yards?|cu\\.? ?yds?|yd³', 0.764555, 'm³'], ['cubic (?:feet|foot)|cu\\.? ?ft|ft³', 0.0283168, 'm³', 28.3168, 'L', 35],
+  ['square (?:feet|foot)|sq\\.? ?ft|ft²', 0.092903, 'm²'], ['square yards?|sq\\.? ?yds?', 0.836127, 'm²'],
+  ['gallons?', 3.78541, 'L'], ['pounds?|lbs?', 0.453592, 'kg'], ['tons?', 0.907185, 't'], ['acres?', 0.404686, 'ha'],
+  ['inches|inch|in(?= (?:deep|thick|wide|tall|long|apart|high|on center|o\\.c\\.|of )|[,;.)]|$)', 2.54, 'cm'],
+  ['feet|foot|ft(?![a-z²³])', 0.3048, 'm'], ['°F', 'F', '°C'],
+];
+const U_RE = new RegExp(`(?<![\\w.$£/])(\\d{1,3}(?:,\\d{3})+|\\d+(?:\\.\\d+)?)(?:(?: ?(?:–|-|to) ?)(\\d{1,3}(?:,\\d{3})+|\\d+(?:\\.\\d+)?))?[ -]?(${U.map((u) => u[0]).join('|')})(?![a-z])(?! ?\\(\\s*[\\d.,–-]+ ?(?:mm|cm|m|m²|m³|L|litres?|liters?|kg|ha|t|°C)\\b)`, 'gi');
+function toMetric(v, unit) {
+  const u = U.find((x) => new RegExp(`^(?:${x[0]})$`, 'i').test(unit));
+  if (!u) return null;
+  const r = (n) => { const a = Math.abs(n); return Number(n.toFixed(a >= 100 ? 0 : a >= 10 ? 1 : a >= 1 ? 2 : 3)).toLocaleString('en-GB'); };
+  if (u[1] === 'F') return [r((v - 32) * 5 / 9), u[2]];
+  if (u[5] && v < u[5]) return [r(v * u[3]), u[4]];
+  return [r(v * u[1]), u[2]];
+}
+function tagUnits(d, body) {
+  const SKIP = /^(A|H1|H2|H3|CODE|PRE|SCRIPT|STYLE|SUMMARY|BUTTON|LABEL|TEXTAREA|SELECT|OPTION|svg)$/;
+  const walkText = (n) => {
+    for (const c of [...n.childNodes]) {
+      if (c.nodeType === 1 && !SKIP.test(c.nodeName) && !c.classList?.contains('hgl-u')) walkText(c);
+      else if (c.nodeType === 3 && /\d/.test(c.textContent)) {
+        const t = c.textContent;
+        U_RE.lastIndex = 0;
+        if (!U_RE.test(t)) continue;
+        U_RE.lastIndex = 0;
+        // "12 ft 9 in" is one length: converted as a whole, kept out of the single-unit pass by a placeholder.
+        const held = [];
+        const html = esc(t).replace(/(?<![\w.])(\d+) ?(?:ft|feet|foot) (\d+(?:\.\d+)?) ?(?:in|inches|inch)\b/g, (m, f, i) => {
+          held.push(`<span class="hgl-u">${m}<span class="hgl-u__m"> (${toMetric(+f + +i / 12, 'ft').join(' ')})</span></span>`);
+          return `\u0001${held.length - 1}\u0002`;
+        }).replace(U_RE, (m, a, b, unit) => {
+          const x = toMetric(parseFloat(a.replace(/,/g, '')), unit.replace(/&amp;/g, '&'));
+          if (!x) return m;
+          const y = b ? toMetric(parseFloat(b.replace(/,/g, '')), unit) : null;
+          return `<span class="hgl-u">${m}<span class="hgl-u__m"> (${y ? `${x[0]}–${y[0]}` : x[0]} ${x[1]})</span></span>`;
+        }).replace(/\u0001(\d+)\u0002/g, (m, i) => held[i]);
+        const span = d.createElement('span');
+        span.innerHTML = html;
+        c.replaceWith(...span.childNodes);
+      }
+    }
+  };
+  walkText(body);
+}
+
 function summary(text, max = 155) {
   if (text.length <= max) return text;
   const cut = text.slice(0, max - 1);
@@ -526,7 +678,7 @@ function summary(text, max = 155) {
 
 function card(p, i, lead) {
   return `<article class="hgl-card${lead ? ' hgl-card--lead' : ''}">
-  <a class="hgl-card__media" href="${p.url}" tabindex="-1" aria-hidden="true">${p.image ? `<img class="hgl-card__img" alt="${esc(p.title)}" src="${esc(resize(p.image, 640, 360))}" width="640" height="360" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : ''}</a>
+  <a class="hgl-card__media" href="${p.url}" tabindex="-1" aria-hidden="true">${p.image ? `<img class="hgl-card__img" alt="${esc(p.imageAlt && p.imageAlt !== p.title ? p.imageAlt : '')}" src="${esc(resize(p.image, 640, 360))}" width="640" height="360" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : ''}</a>
   <div class="hgl-card__body">
     <a class="hgl-card__label" href="${HUB[p.hub].url}">${esc(HUB[p.hub].name)}</a>
     <h2 class="hgl-card__title"><a href="${p.url}">${esc(p.title)}</a></h2>
@@ -537,14 +689,59 @@ function card(p, i, lead) {
 }
 
 function shareBlock(p, top) {
-  const data = `data-title="${esc(p.title)}" data-url="${SITE}${p.url}" data-image="${esc(abs(p.image || ''))}"`;
+  // Tall Pinterest pin (scripts/site/pins.mjs) when there is one; otherwise the featured image.
+  const slug = path.basename(p.url.replace(/\/$/, ''), '.html');
+  const pin = existsSync(`site/images/pins/${slug}.jpg`) ? `/images/pins/${slug}.jpg` : '';
+  const data = `data-title="${esc(p.title)}" data-url="${SITE}${p.url}" data-image="${esc(abs(pin || p.image || ''))}"`;
   return top
     ? `<div class="hgl-share hgl-share--top" ${data}>${SHARE_ICONS}</div>`
     : `<div class="hgl-share" ${data}><span class="hgl-share__title">Save or share:</span><button class="hgl-share__btn hgl-share__btn--pin" data-net="pinterest" type="button">Pin it</button><button class="hgl-share__btn" data-net="facebook" type="button">Facebook</button><button class="hgl-share__btn" data-net="x" type="button">X</button><button class="hgl-share__btn" data-net="whatsapp" type="button">WhatsApp</button><button class="hgl-share__btn" data-net="copy" type="button">Copy link</button></div>`;
 }
 
+// ---------- Content-to-tool loop ----------
+const TOOL_RE = /href="(\/[a-z0-9-]+-calculator\/|\/p\/[a-z0-9-]+-(?:calculator|calendar)\.html|\/frost-dates\/|\/hardiness-zones\/)"/g;
+// Guides whose matching calculator isn't linked in the text yet.
+const TOOL_FOR = { 'peel-and-stick-wallpaper-renters-guide': '/wallpaper-calculator/', 'how-much-compost-do-i-need': '/compost-calculator/',
+  // Interior paint has no calculator yet (the exterior one would mislead): no CTA until it exists.
+  'how-much-paint-do-i-need': '' };
+const TOOL_ICON = [[/frost|calendar|zone/, '🌡️'], [/mulch|compost|soil|topsoil|potting/, '🪴'], [/raised-bed|garden-calc|plant-spacing/, '🥕'], [/gravel|sand|paver|concrete|brick|block|wall/, '🧱'],
+  [/lawn|grass|sod|fertilizer|seed|irrigation/, '🌱'], [/paint|stain|wallpaper/, '🎨'], [/stud|deck|board|joist|rafter|stair|fence|baseboard/, '🪚'], [/floor|tile|carpet|drywall|countertop/, '📐'], [/pool/, '🏊'], [/btu|mini-split/, '❄️'], [/./, '🧮']];
+const toolIcon = (u) => TOOL_ICON.find(([re]) => re.test(u))[1];
+const TOOL_TITLE = {};
+function toolTitle(url) {
+  if (url in TOOL_TITLE) return TOOL_TITLE[url];
+  let t = TOOL_LINKS.find(([u]) => u === url)?.[1] || '';
+  const f = OWN_TOOLS[url] || url.startsWith('/p/') ? OWN_TOOLS[url] || `site/content/pages/${url.slice(3)}` : TOOLS_DIR && path.join(TOOLS_DIR, url, 'index.html');
+  if (!t && f && existsSync(f)) {
+    const h = readFileSync(f, 'utf8');
+    t = (h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || h.match(/^title:\s*(.+)$/m) || [])[1]?.replace(/<[^>]+>/g, '').replace(/\s*[-|:–].*$/, '').trim() || '';
+  }
+  if (!t && url.startsWith('/p/')) t = '';
+  return (TOOL_TITLE[url] = t);
+}
+const OWN_TOOLS = { '/compost-calculator/': 'site/content/pages/compost-calculator.html' };
+const toolExists = (url) => (OWN_TOOLS[url] ? existsSync(OWN_TOOLS[url]) : url.startsWith('/p/') ? existsSync(`site/content/pages/${url.slice(3)}`) : !TOOLS_DIR || existsSync(path.join(TOOLS_DIR, url, 'index.html')) || existsSync(path.join(OUT, url, 'index.html')));
+function bestTool(p) {
+  const slug = path.basename(p.url.replace(/\/$/, ''), '.html');
+  if (slug in TOOL_FOR) return TOOL_FOR[slug] && toolExists(TOOL_FOR[slug]) ? TOOL_FOR[slug] : '';
+  const words = new Set(slug.split('-').filter((w) => w.length > 3));
+  const found = [...new Set([...p.body.matchAll(TOOL_RE)].map((m) => m[1]))].filter(toolExists);
+  if (!found.length) return '';
+  const score = (u) => u.replace(/\.html$/, '').split(/[/-]/).filter((w) => words.has(w)).length;
+  return found.map((u, i) => [u, score(u) * 10 - i]).sort((a, b) => b[1] - a[1])[0][0];
+}
+function toolCta(url) {
+  const name = toolTitle(url) || 'the free calculator';
+  return `<aside class="hgl-toolcta" aria-label="Calculator for this guide"><p class="hgl-toolcta__text"><strong>${toolIcon(url)} Skip the math: ${esc(name)}</strong>Enter your measurements and get exact quantities, with the formula shown. Free, no sign-up.</p><a class="hgl-btn" href="${url}">Open the calculator →</a></aside>`;
+}
+
 function postPage(p) {
   const hub = HUB[p.hub];
+  const tool = bestTool(p);
+  if (tool && !p.body.includes('hgl-toolcta')) {
+    const cta = toolCta(tool);
+    p.body = p.body.includes('<details class="hgl-toc"') ? p.body.replace('<details class="hgl-toc"', `${cta}<details class="hgl-toc"`) : p.body.includes('<h2') ? p.body.replace('<h2', `${cta}<h2`) : `${p.body}${cta}`;
+  }
   const related = POSTS.filter((x) => x.hub === p.hub && x !== p).slice(0, 6);
   const updated = new Date(p.updated) - new Date(p.date) > 864e5;
   const minutes = Math.max(1, Math.round(p.words / 230));
@@ -608,10 +805,30 @@ ${p.body}
   const ownSchema = /application\/ld\+json/.test(p.body);
   const graph = ownSchema ? [] : [{ '@type': 'WebPage', '@id': `${SITE}${p.url}#webpage`, url: `${SITE}${p.url}`, name: p.title, description: p.description, inLanguage: 'en-US', isPartOf: { '@id': SITE_ID }, publisher: { '@id': ORG_ID }, dateModified: p.updated }];
   const title = p.title.length < 30 ? `${p.title} | ${BRAND}` : p.title;
-  return shell({ url: p.url, title, description: p.description, body, bodyClass: 'hgl-body hgl-body--page', image: p.image, graph, sidebar: false });
+  const isTool = /calculator|calendar/.test(p.url);
+  let b = body;
+  if (isTool) {
+    // Toolbar right after the first results box; the planting calendar gets the frost reminder instead.
+    const r = b.match(/<(div|section)[^>]*\sid="[^"]*results?"[^>]*>/);
+    const end = r ? closeOf(b, r.index, r[1]) : -1;
+    if (end > 0) b = `${b.slice(0, end)}\n${toolbar(p.url, p.title.replace(/\s*[-|:–].*$/, ''), '', null)}${b.slice(end)}`;
+    if (/planting-calendar/.test(p.url)) b = b.replace(/(<div class="hgl-post__body" id="hgl-post-body">[\s\S]*?<\/p>)/, `$1\n${reminderForm()}`);
+  }
+  return shell({ url: p.url, title, description: p.description, body: b, bodyClass: `hgl-body ${isTool || p.sidebar === 'true' ? 'hgl-body--item' : 'hgl-body--page'}`, image: p.image, graph, sidebar: isTool || p.sidebar === 'true',
+    extraBody: isTool ? `\n<script src="${asset('project.js')}" defer></script>` : '' });
 }
 
-function listPage({ url, title, h1, kicker, desc, posts, crumbs, noindex = false, isHome = false, hero = '', schemaType = 'CollectionPage' }) {
+function quickTools(list, title, cls = 'hgl-quick') {
+  return `<nav class="${cls}" aria-label="${esc(title)}"><${cls === 'hgl-quick' ? 'p' : 'h2'} class="hgl-quick__title">${esc(title)}</${cls === 'hgl-quick' ? 'p' : 'h2'}><ul class="hgl-quick__grid">${list.map(([u, n]) => `<li><a class="hgl-quick__link" href="${u}"><span class="hgl-quick__icon" aria-hidden="true">${toolIcon(u)}</span>${esc(n)}</a></li>`).join('')}</ul></nav>`;
+}
+// Pillar hubs: the calculators the hub's guides use most, so every hub links straight down to its tools.
+function hubTools(slug) {
+  const count = {};
+  for (const p of POSTS.filter((x) => x.hub === slug)) for (const u of new Set([...p.body.matchAll(TOOL_RE)].map((m) => m[1]))) count[u] = (count[u] || 0) + 1;
+  return Object.entries(count).filter(([u]) => toolExists(u) && toolTitle(u)).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([u]) => [u, toolTitle(u)]);
+}
+
+function listPage({ url, title, h1, kicker, desc, posts, crumbs, noindex = false, isHome = false, hero = '', schemaType = 'CollectionPage', intro = '' }) {
   const head = isHome ? '<h2 class="hgl-sr">Latest guides</h2>' : `<header class="hgl-archive">
   ${crumbs ? `<nav aria-label="Breadcrumb" class="hgl-crumbs"><ol><li><a href="/">Home</a></li><li aria-current="page">${esc(h1)}</li></ol></nav>` : ''}
   <p class="hgl-archive__kicker">${esc(kicker)}</p>
@@ -619,6 +836,7 @@ function listPage({ url, title, h1, kicker, desc, posts, crumbs, noindex = false
   <p class="hgl-archive__desc">${esc(desc)}</p>
 </header>`;
   const body = `${head}
+${intro}
 <div class="hgl-grid">
 ${posts.map((p, i) => card(p, i, isHome && i === 0)).join('\n')}
 </div>`;
@@ -637,9 +855,51 @@ function toolGuides(url) {
     .sort((a, b) => (b.p.url.includes(stem) - a.p.url.includes(stem)) || a.i / a.p.body.length - b.i / b.p.body.length).slice(0, 3).map((x) => x.p);
 }
 
+// After the calculator card: Save to My Project List + Embed (copyable iframe with a crawlable credit link).
+function embedMap() {
+  const f = path.join(TOOLS_DIR, 'embed/index.html');
+  if (!existsSync(f)) return {};
+  const h = readFileSync(f, 'utf8').replace(/&quot;/g, '"');
+  const map = {};
+  for (const m of h.matchAll(/&lt;iframe src="https?:\/\/[^/]+\/embed\/([a-z0-9-]+)\/" title="([^"]*)" width="100%" height="(\d+)"/g)) map[m[1]] ||= { title: m[2], height: m[3] };
+  return map;
+}
+function toolbar(url, name, key, emb) {
+  const snippet = emb ? `<iframe src="${SITE}/embed/${key}/" title="${esc(emb.title)}" width="100%" height="${emb.height}" style="border:0;max-width:640px" loading="lazy"></iframe>\n<p style="font-size:13px;margin:4px 0 0"><a href="${SITE}${url}">${esc(name)}</a> by <a href="${SITE}/">${BRAND}</a></p>` : '';
+  return `<div class="hgl-toolbar" data-hgl-toolbar>
+<button type="button" class="hgl-toolbar__btn hgl-toolbar__btn--save" data-save>＋ Save to My Project List</button>
+<a class="hgl-toolbar__btn" href="/project-list/">My list <span class="hgl-pcount" data-project-count hidden></span></a>
+${emb ? '<button type="button" class="hgl-toolbar__btn" data-embed>&lt;/&gt; Embed this calculator</button>' : ''}
+<p class="hgl-toolbar__msg" data-msg role="status" aria-live="polite"></p>
+</div>
+${emb ? `<dialog class="hgl-embed" data-embed-dialog aria-labelledby="hgl-embed-t"><h2 id="hgl-embed-t">Embed the ${esc(name)}</h2><p>Free for any site: paste this where you want the calculator. It stays up to date automatically. Please keep the credit link.</p><label class="hgl-sr" for="hgl-embed-code">Embed code</label><textarea id="hgl-embed-code" readonly>${esc(snippet)}</textarea><div class="hgl-embed__row"><button type="button" class="hgl-toolbar__btn" data-close>Close</button><button type="button" class="hgl-toolbar__btn hgl-toolbar__btn--save" data-copy>Copy code</button></div></dialog>` : ''}`;
+}
+// Frost-date reminder sign-up (frost dates and planting calendar). Posts to Web3Forms when WEB3FORMS_KEY is set.
+function reminderForm() {
+  return `<form class="hgl-remind" data-reminder action="${WEB3FORMS_KEY ? 'https://api.web3forms.com/submit' : '#'}" method="post" novalidate>
+<h2>Get a reminder before your frost dates</h2>
+<p>One short email 2 weeks before your last spring frost (time to start seeds) and before your first fall frost (time to protect tender plants). Nothing else.</p>
+${WEB3FORMS_KEY ? `<input type="hidden" name="access_key" value="${WEB3FORMS_KEY}"><input type="hidden" name="subject" value="[${BRAND}] Frost reminder sign-up"><input type="hidden" name="from_name" value="${BRAND} frost reminders"><input type="checkbox" name="botcheck" class="hgl-sr" tabindex="-1" autocomplete="off" aria-hidden="true">` : ''}
+<div class="hgl-remind__row"><label class="hgl-sr" for="hgl-rz">ZIP or postcode</label><input id="hgl-rz" name="zip" required maxlength="10" autocomplete="postal-code" placeholder="ZIP / postcode"><label class="hgl-sr" for="hgl-re">Email</label><input id="hgl-re" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com"><button class="hgl-toolbar__btn hgl-toolbar__btn--save" type="submit">Remind me</button></div>
+<p class="hgl-remind__fine" data-status role="status" aria-live="polite">Free. Unsubscribe any time. See our <a href="/p/privacy-policy.html">Privacy Policy</a>.</p>
+</form>`;
+}
+// End index of the element that opens at `start` (string scan, so the tool markup is never re-serialized).
+function closeOf(h, start, tag = 'div') {
+  const re = new RegExp(`<${tag}[\\s>]|</${tag}>`, 'g');
+  re.lastIndex = start;
+  let depth = 0, m;
+  while ((m = re.exec(h))) {
+    depth += m[0][1] === '/' ? -1 : 1;
+    if (!depth) return m.index + m[0].length;
+  }
+  return -1;
+}
+
 async function mergeTools(header, footer) {
   if (!TOOLS_DIR) { console.log('TOOLS_DIR not set: building the blog only.'); return []; }
   const files = await walk(TOOLS_DIR);
+  const EMBEDS = embedMap();
   const skipDirs = Object.keys(TOOL_MERGE).map((p) => p.slice(1, -1));
   const htmlPaths = [];
   for (const f of files) {
@@ -701,8 +961,25 @@ async function mergeTools(header, footer) {
       h = h.includes('<section><h2>Related free tools</h2>') ? h.replace('<section><h2>Related free tools</h2>', `${box}<section><h2>Related free tools</h2>`) : h.replace(/(\s*<\/div>\s*<\/main>)/, `\n${box}$1`);
     }
     if (chrome) {
-      h = h.replace('</head>', `${ADSENSE_HEAD ? `${ADSENSE_HEAD}\n` : ''}<link rel="preconnect" href="https://blogger.googleusercontent.com">\n<style>${SHELL_CSS}\nbody{margin:0}${TOOLGUIDES_CSS}</style>\n</head>`)
-        .replace('</body>', '<script src="/assets/hgl.js" defer></script>\n</body>');
+      const isTool = /<main class="hgt-main"/.test(h) && rel !== 'index.html' && rel !== 'embed/index.html';
+      const pageUrl = `/${rel.replace(/index\.html$/, '')}`;
+      if (isTool) {
+        const cardAt = h.search(/<div class="hgt-card hgt-[a-z-]+"[^>]*data-hgt-/);
+        const end = cardAt > 0 ? closeOf(h, cardAt) : -1;
+        if (end > 0) {
+          const key = (h.match(/href="\/embed\/#([a-z0-9-]+)"/) || [])[1];
+          const name = (h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1]?.replace(/<[^>]+>/g, '').trim() || 'calculator';
+          const extra = toolbar(pageUrl, name, key, key && EMBEDS[key]) + (/data-hgt-frost/.test(h) ? reminderForm() : '');
+          h = h.slice(0, end) + '\n' + extra + h.slice(end);
+        }
+        // Blog-style sidebar on calculator pages (right column on wide screens, after the content on phones).
+        const mainAt = h.indexOf('<main class="hgt-main"');
+        const mainEnd = closeOf(h, mainAt, 'main');
+        if (mainEnd > 0) h = `${h.slice(0, mainAt)}<div class="hgl-tlayout">${h.slice(mainAt, mainEnd)}\n${sidebarHtml()}\n</div>${h.slice(mainEnd)}`;
+      }
+      h = h.replace(/<head>/, `<head>\n${UNITS_BOOT}`)
+        .replace('</head>', `${ADSENSE_HEAD ? `${ADSENSE_HEAD}\n` : ''}<link rel="preconnect" href="https://blogger.googleusercontent.com">\n<style>${SHELL_CSS}\nbody{margin:0}${TOOLGUIDES_CSS}\n${UI_CSS}${UI_CSS2}</style>\n</head>`)
+        .replace('</body>', `<script src="${asset('hgl.js')}" defer></script>\n<script src="${asset('units.js')}" defer></script>\n${isTool ? `<script src="${asset('project.js')}" defer></script>\n` : ''}</body>`);
     }
     await write(dest, h);
     if (indexable) htmlPaths.push(`/${dest.replace(/index\.html$/, '')}`);
@@ -722,6 +999,8 @@ async function main() {
     // posts/YYYY/MM/slug.html: Blogger-era URLs, kept as they are. articles/slug.html: new posts at /slug/.
     it.type = rel.startsWith('pages/') ? 'page' : 'post';
     it.url = rel.startsWith('articles/') ? `/${path.basename(rel, '.html')}/` : it.type === 'post' ? `/${rel.slice(6)}` : `/p/${rel.slice(6)}`;
+    // path: /some-calculator/ in a page's front matter gives it a clean URL (new tools), instead of /p/name.html.
+    if (it.type === 'page' && /^(\/[a-z0-9-]+)+\/$/.test(it.path || '')) it.url = it.path;
     it.author ||= BRAND;
     // draft: true keeps a post off the live site; the preview shows it so you can check it first.
     if (/^(true|yes|1)$/i.test(it.draft || '') && !PREVIEW) continue;
@@ -752,7 +1031,7 @@ async function main() {
       it.html = `${isAI(it.image) ? `<figure class="hgl-figure">${img}<figcaption><span class="hgl-figure__ai">AI illustration</span></figcaption></figure>` : img}\n${it.html}`;
     }
     const r = renderBody(it, byPath);
-    Object.assign(it, { body: r.html, toc: r.toc, words: r.words, faqs: r.faqs });
+    Object.assign(it, { body: r.html, toc: r.toc, words: r.words, faqs: r.faqs, firstP: r.firstP });
     it.description ||= summary(r.firstP);
   }
   POSTS = items.filter((i) => i.type === 'post').sort((a, b) => new Date(b.date) - new Date(a.date));
@@ -764,12 +1043,16 @@ async function main() {
   const hero = `<section class="hgl-hero"><div class="hgl-hero__inner">
   <h2 class="hgl-hero__title">Grow more. Fix smarter. Spend less.</h2>
   <p class="hgl-hero__lead">Step-by-step guides and free calculators for vegetable gardens, lawns, landscaping and DIY home improvement — written for real homeowners.</p>
-  <ul class="hgl-hero__chips">${liveHubs().map(([s, n]) => `<li><a class="hgl-chip" href="/category/${s}/">${esc(n)}</a></li>`).join('')}<li><a class="hgl-chip" href="/tools/">Free Calculators</a></li></ul>
+  <ul class="hgl-trust" aria-label="Why trust our numbers"><li>Formulas checked against US &amp; UK university extension guidance</li><li>Free, no sign-up</li><li>US &amp; metric units</li></ul>
+  ${quickTools(HOME_TOOLS.filter(([u]) => toolExists(u)), 'Most-used calculators')}
+  <ul class="hgl-pills" aria-label="Browse topics">${liveHubs().map(([s, n]) => `<li><a class="hgl-chip" href="/category/${s}/">${esc(n)}</a></li>`).join('')}<li><a class="hgl-chip" href="/tools/">All Calculators</a></li></ul>
 </div></section>`;
   await write('index.html', listPage({ url: '/', title: `${BRAND}: Garden & Home Improvement Guides`, h1: BRAND, desc: 'Practical guides and free calculators for growing food, garden design, pest control and DIY home improvement, researched against university extension sources.', posts: POSTS.slice(0, 13), isHome: true, hero }));
   for (const [s, n, d] of liveHubs()) {
     const list = POSTS.filter((p) => p.hub === s);
-    await write(`category/${s}/index.html`, listPage({ url: `/category/${s}/`, title: `${n} Guides | ${BRAND}`, h1: n, kicker: 'Topic', desc: d, posts: list, crumbs: true }));
+    const tools = hubTools(s);
+    await write(`category/${s}/index.html`, listPage({ url: `/category/${s}/`, title: `${n} Guides | ${BRAND}`, h1: n, kicker: 'Topic', desc: d, posts: list, crumbs: true,
+      intro: tools.length >= 2 ? quickTools(tools, `${n} calculators`, 'hgl-quick hgl-hubtools') : '' }));
   }
   // Date archives keep Blogger's /YYYY/ and /YYYY/MM/ URLs alive; noindex, like Blogger's.
   const periods = {};
@@ -807,6 +1090,16 @@ async function main() {
     body: `<div class="hgl-404"><h1>Page not found</h1><p>The page may have moved. Try searching our guides:</p>
 <form action="/search/" class="hgl-search" method="get" role="search"><label class="hgl-sr" for="hgl-q4">Search</label><input class="hgl-search__input" id="hgl-q4" name="q" placeholder="e.g. raised bed soil" type="search"><button aria-label="Search" class="hgl-search__btn" type="submit">Go</button></form>
 <p><a href="/">← Back to homepage</a> · <a href="/tools/">Free tools</a></p></div>` }));
+
+  await write('project-list/index.html', shell({ url: '/project-list/', title: `My Project List & Shopping List | ${BRAND}`, description: 'Your saved calculator results in one place: review materials, add notes, print a shopping list or download it as a CSV. Stored only in your browser.', noindex: true,
+    body: `<section class="hgl-post" data-project-page>
+  <nav aria-label="Breadcrumb" class="hgl-crumbs"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Tools</a></li><li aria-current="page">My Project List</li></ol></nav>
+  <h1 class="hgl-post__title">My Project List</h1>
+  <p>Results you save from any calculator land here, so you can take one shopping list to the store. Saved only in this browser: nothing is sent to us.</p>
+  <div class="hgl-plist__actions" data-actions hidden><button type="button" class="hgl-btn" data-print>Print shopping list</button><button type="button" class="hgl-btn hgl-btn--ghost" data-csv>Download CSV</button><button type="button" class="hgl-btn hgl-btn--ghost" data-clear>Clear list</button></div>
+  <ol class="hgl-plist" data-list></ol>
+  <div data-empty><p><strong>Your list is empty.</strong> Open a calculator, enter your measurements, then press <em>Save to My Project List</em>.</p>${quickTools(HOME_TOOLS.filter(([u]) => toolExists(u)), 'Start with a calculator')}</div>
+</section>`, extraBody: `\n<script src="${asset('project.js')}" defer></script>` }));
 
   await mkdir(path.join(OUT, 'assets'), { recursive: true });
   for (const f of await readdir('site/assets')) await cp(path.join('site/assets', f), path.join(OUT, 'assets', f));
@@ -864,6 +1157,66 @@ ${POSTS.map((p) => `- [${p.title}](${SITE}${p.url}): ${p.description}`).join('\n
 ## Pages
 ${pages.map((p) => `- [${p.title}](${SITE}${p.url})`).join('\n')}
 ${toolsLlms ? `\n## Free tools and data\n\n${toolsLlms.replace(/^# .*\n/, '').replace(/^##/gm, '###').trim()}\n` : ''}`);
+
+  // llms-full.txt: plain-text answers, FAQs and formulas from every guide and tool, for answer engines that cite sources.
+  const clean = (t) => String(t || '').replace(/\s+/g, ' ').trim();
+  const toolText = (u) => {
+    const f = path.join(OUT, u, 'index.html');
+    if (!existsSync(f)) return '';
+    const h = readFileSync(f, 'utf8');
+    const strip = (x) => clean(x.replace(/<span class="hgl-u__m">[\s\S]*?<\/span>/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'"));
+    const ans = (h.match(/<div class="hgt-answer">([\s\S]*?)<\/div>/) || [])[1];
+    const faq = [...h.matchAll(/<details><summary>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/g)].slice(0, 6).map((m) => `- Q: ${strip(m[1])}\n  A: ${strip(m[2])}`);
+    const title = strip((h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || u);
+    return `## ${title}\nURL: ${SITE}${u}\n${ans ? `${strip(ans).replace(/^Quick answer\s*/, 'Answer: ')}\n` : ''}${faq.length ? `${faq.join('\n')}\n` : ''}`;
+  };
+  await write('llms-full.txt', `# ${BRAND}: full text index
+
+> Answers, formulas and FAQs from every ${BRAND} guide and calculator, as plain text. Each section links to its source page; please cite that URL. Units are US customary; most pages also show metric. Updated ${new Date().toISOString().slice(0, 10)}.
+
+# Calculators
+${toolPaths.filter((u) => /calculator|frost-dates\/$|hardiness-zones\/$/.test(u) && u.split('/').length === 3).map(toolText).filter(Boolean).join('\n')}
+# Guides
+${POSTS.map((p) => `## ${p.title}\nURL: ${SITE}${p.url}\nTopic: ${HUB[p.hub].name} · Updated ${isoDay(p.updated)}\nSummary: ${clean(p.description)}\n${p.firstP && p.firstP !== p.description ? `Answer: ${clean(p.firstP)}\n` : ''}${p.faqs.map((f) => `- Q: ${clean(f.name)}\n  A: ${clean(f.acceptedAnswer.text)}`).join('\n')}${p.faqs.length ? '\n' : ''}`).join('\n')}`);
+
+  // _headers and _redirects: read by Cloudflare Pages (ignored by GitHub Pages, where the same rules live in Cloudflare; see docs/CLOUDFLARE-AUDIT.md).
+  await write('_headers', `/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), payment=(), usb=(), interest-cohort=(), browsing-topics=(), geolocation=(self), clipboard-write=(self)
+  X-Frame-Options: SAMEORIGIN
+  Cache-Control: public, max-age=0, s-maxage=7200, must-revalidate
+
+/embed/*
+  ! X-Frame-Options
+  Content-Security-Policy: frame-ancestors *
+
+/assets/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/images/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800
+
+/*.png
+  Cache-Control: public, max-age=2592000
+
+/*.xml
+  Cache-Control: public, max-age=3600
+
+/*.txt
+  Cache-Control: public, max-age=3600
+
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+`);
+  await write('_redirects', `${Object.entries({ ...MOVED, ...TOOL_MERGE }).map(([f, t]) => `${f} ${t} 301`).join('\n')}
+/atom.xml /feed.xml 301
+/rss.xml /feed.xml 301
+/feeds/posts/* /feed.xml 301
+`);
 
   // Content hashes of indexable pages, so the deploy can tell IndexNow only what changed.
   const hashes = {};

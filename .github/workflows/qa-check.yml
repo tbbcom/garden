@@ -1,0 +1,57 @@
+name: QA check
+
+# Pre-deploy quality gate for pull requests and work branches: builds the full site (blog + tools from
+# tbbcom/garden-calc) exactly as Deploy www does, then fails on broken internal links, missing old URLs,
+# duplicate or missing titles/descriptions, H1 problems, invalid JSON-LD, fake ratings in schema, images
+# without alt, and missing sitemap.xml / robots.txt / llms.txt / llms-full.txt / feed.xml.
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+    paths: ['site/**', 'scripts/site/**', 'data/pseo/**', 'blogger/homegardenlot-theme.xml', 'package*.json', '.github/workflows/qa-check.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: qa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          repository: tbbcom/garden-calc
+          path: calc
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - name: Build tools (garden-calc)
+        working-directory: calc
+        run: node scripts/build-site.mjs
+      - run: npm ci
+      - name: Programmatic pages are in sync with data/pseo
+        run: |
+          node scripts/site/build-pseo.mjs
+          git diff --exit-code -- site/content/pages/pseo || { echo "::error::Run node scripts/site/build-pseo.mjs and commit the result."; exit 1; }
+      - name: Build site
+        env:
+          TOOLS_DIR: calc/_site
+        run: node scripts/site/build.mjs
+      - name: Check links, SEO basics and structured data
+        run: node scripts/site/check.mjs
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "### QA check"
+            echo "- Pages: $(find _site -name '*.html' | wc -l)"
+            echo "- Sitemap URLs: $(grep -c '<loc>' _site/sitemap.xml || true)"
+            echo "- llms.txt: $(wc -c < _site/llms.txt) bytes · llms-full.txt: $(wc -c < _site/llms-full.txt) bytes"
+          } >> "$GITHUB_STEP_SUMMARY"
