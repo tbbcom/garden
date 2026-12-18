@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 144 uploaded · 46 to do
+**Status:** 164 uploaded · 26 to do
 
 ## Bagged vs Bulk Mulch: Cost, Quality and When Each Wins
 
@@ -31,7 +31,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a heap of fresh bulk mulch with a shovel standing in it in the foreground and a stack of mulch bags at the back of a tidy driveway, soft daylight, the top third open sky and blurred trees with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `bulk-mulch-delivery-driveway.webp`
 - **Alt text:** Dump-truck load of bulk mulch delivered onto a residential driveway
@@ -61,7 +61,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a neat raised vegetable bed with lettuce and kale mulched with straw and shredded leaves, a watering can at the bottom edge, soft daylight, top third blurred green fence with space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `straw-mulch-around-vegetable-seedlings.webp`
 - **Alt text:** Straw mulch spread around young vegetable seedlings with a clear collar around each stem
@@ -91,7 +91,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a full raised bed of dark crumbly soil with a trowel stuck in it and seedlings just planted, a bucket of compost at the bottom of the frame, soft daylight, top third blurred green hedge with space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `raised-bed-soil-mix-ingredients.webp`
 - **Alt text:** Three raised bed soil mix ingredients: topsoil, compost and perlite in separate piles
@@ -121,7 +121,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of tomatoes with basil and orange marigolds growing together in a raised bed, a ladybug on a leaf, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `three-sisters-corn-beans-squash-garden.webp`
 - **Alt text:** Three sisters planting with corn stalks, climbing beans and squash leaves covering the ground
@@ -151,7 +151,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of two hands holding dark, crumbly finished compost over a wooden compost bin, soft daylight, the top third of the image a calm blurred green garden background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `browns-and-greens-compost-ingredients.webp`
 - **Alt text:** Brown compost materials like dry leaves and cardboard next to green materials like food scraps and grass clippings
@@ -211,7 +211,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a home garden bed covered in a lush green cover crop of clover and rye with a light frost on the leaves, a small hand rake resting at the edge, soft morning light, the top third a calm blurred fence line with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `crimson-clover-in-bloom-garden-bed.webp`
 - **Alt text:** Crimson clover cover crop in bloom in a spring vegetable garden bed before being cut down
@@ -241,7 +241,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a lush raised bed of tomatoes and lettuce with neat black drip lines glistening with water droplets, soft morning daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `drip-timer-filter-regulator-at-spigot.webp`
 - **Alt text:** Hose spigot with a battery timer, a filter and a pressure regulator connected in a row, leading to drip tubing
@@ -271,7 +271,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a tidy autumn vegetable and flower garden with a raised bed covered in shredded leaves, a wooden-handled rake leaning on the bed edge, orange and yellow foliage in the background, soft daylight, the top third a calm blurred tree line with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `shredded-leaves-mulch-around-perennials.webp`
 - **Alt text:** Shredded fall leaves spread as mulch around perennials with a gap left at the plant crowns
@@ -331,7 +331,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of clean garden tools, a spade, a pair of pruners and a trowel, laid on a wooden bench with a sharpening stone and an oil can, soft window light, the top third a calm blurred pegboard wall with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `sharpening-bypass-pruners-with-whetstone.webp`
 - **Alt text:** Sharpening the beveled edge of a bypass pruner blade with a diamond file at the factory angle
@@ -361,7 +361,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of the side of a tall wooden raised garden bed filled with soil, carrots and lettuce growing at the top, a ruler leaning against the wood, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `raised-bed-on-concrete-vs-on-soil.webp`
 - **Alt text:** Two raised beds side by side, one on bare soil and one on a concrete patio
@@ -391,7 +391,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a freshly mulched backyard border with shredded bark spread evenly around perennials, a ruler standing in the mulch in the lower third, soft daylight, the top third a calm blurred green lawn with space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `mulch-depth-ruler-measurement.webp`
 - **Alt text:** Ruler standing in a 3-inch layer of shredded mulch to check mulch depth
@@ -791,7 +791,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-many-plants-per-raised-bed/ · **Upload to:** `site/images/how-many-plants-per-raised-bed/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `how-many-plants-in-a-4x8-raised-bed.webp`
 - **Alt text:** Full 4x8 raised vegetable bed with tomatoes, peppers, lettuce and bush beans planted at even spacing
@@ -809,7 +809,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a productive raised garden bed with lettuce, bush beans and a tomato cage, wooden bed edges and a gravel path, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `raised-bed-plant-spacing-layout-top-view.webp`
 - **Alt text:** Top view of a 4x8 raised bed with tomatoes at the back, peppers in the middle and greens in front
@@ -1374,7 +1374,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a bright finished room with light oak-look plank flooring, a plain sofa and a houseplant, soft daylight, the top third of the image a calm white wall with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `measuring-room-for-flooring-square-footage.webp`
 - **Alt text:** Measuring a room's length and width with a tape measure to calculate flooring square footage
@@ -1933,7 +1933,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a charming curved gravel garden path lined with lavender and a wooden bench at the end, soft golden daylight, the top third of the image a calm blurred green canopy with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `tamping-crushed-stone-base-for-path.webp`
 - **Alt text:** Compacting a crushed stone base inside a dug path trench with a hand tamper before the gravel topping goes on
@@ -2198,7 +2198,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a freshly amended garden bed, dark compost blended into orange-brown clay with a hand fork lying on top and a wheelbarrow in the lower third, soft daylight, top third blurred green lawn with space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `clay-soil-ribbon-test.webp`
 - **Alt text:** Hand rolling a ribbon of moist clay soil between thumb and finger to test soil texture
@@ -2210,7 +2210,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/how-to-level-ground-for-a-patio/ · **Upload to:** `site/images/how-to-level-ground-for-a-patio/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `how-to-level-ground-for-patio.webp`
 - **Alt text:** Backyard site marked with stakes and string lines being leveled for a patio, with a shovel and a long level on the ground
@@ -2228,7 +2228,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a freshly leveled gravel pad in a backyard with string lines and a long level resting on it, soft daylight, the top third of the image a calm blurred green tree line with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `screeding-gravel-pad-with-straight-board.webp`
 - **Alt text:** Smoothing a gravel pad level by dragging a straight board across two parallel pipes
@@ -2335,7 +2335,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a backyard garden bed at dusk with tomatoes and peppers under a draped white frost cloth anchored with bricks, a glowing porch light in the distance, cool blue tones, the top third a calm blurred twilight sky with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `hooped-row-cover-over-raised-bed.webp`
 - **Alt text:** Hooped row cover over a raised bed with the edges weighted down to protect plants from frost
@@ -2365,7 +2365,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a hand taking a soil sample with a trowel from a vegetable garden bed, a small clean bucket on the soil, healthy green seedlings in the background, soft daylight, the top third a calm blurred green garden with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `taking-a-soil-sample-with-trowel.webp`
 - **Alt text:** Taking a soil sample six inches deep with a trowel from several spots in a garden bed
