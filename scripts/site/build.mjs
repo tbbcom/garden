@@ -702,8 +702,7 @@ function shareBlock(p, top) {
 const TOOL_RE = /href="(\/[a-z0-9-]+-calculator\/|\/p\/[a-z0-9-]+-(?:calculator|calendar)\.html|\/frost-dates\/|\/hardiness-zones\/)"/g;
 // Guides whose matching calculator isn't linked in the text yet.
 const TOOL_FOR = { 'peel-and-stick-wallpaper-renters-guide': '/wallpaper-calculator/', 'how-much-compost-do-i-need': '/compost-calculator/',
-  // Interior paint has no calculator yet (the exterior one would mislead): no CTA until it exists.
-  'how-much-paint-do-i-need': '' };
+  'how-much-paint-do-i-need': '/paint-calculator/' };
 const TOOL_ICON = [[/frost|calendar|zone/, '🌡️'], [/mulch|compost|soil|topsoil|potting/, '🪴'], [/raised-bed|garden-calc|plant-spacing/, '🥕'], [/gravel|sand|paver|concrete|brick|block|wall/, '🧱'],
   [/lawn|grass|sod|fertilizer|seed|irrigation/, '🌱'], [/paint|stain|wallpaper/, '🎨'], [/stud|deck|board|joist|rafter|stair|fence|baseboard/, '🪚'], [/floor|tile|carpet|drywall|countertop/, '📐'], [/pool/, '🏊'], [/btu|mini-split/, '❄️'], [/./, '🧮']];
 const toolIcon = (u) => TOOL_ICON.find(([re]) => re.test(u))[1];
