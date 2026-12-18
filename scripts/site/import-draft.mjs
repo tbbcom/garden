@@ -6,7 +6,9 @@
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
 const LABEL_HUB = { 'lawn care': 'lawn-care', vegetable: 'grow-food', 'garden maintenance': 'soil-compost', composting: 'soil-compost',
-  'pest control': 'pests-weeds', 'garden design': 'garden-design', 'raised beds': 'garden-design', 'home improvement': 'home-diy', houseplants: 'houseplants' };
+  'pest control': 'pests-weeds', 'garden design': 'garden-design', 'raised beds': 'garden-design', 'home improvement': 'home-diy', houseplants: 'houseplants', 'organic gardening': 'soil-compost', gardening: 'grow-food' };
+// Per-post hub where the Blogger label was too broad.
+const HUB_FOR = { 'companion-planting-chart': 'grow-food', 'winter-houseplant-care': 'houseplants', 'usda-hardiness-zones-explained': 'garden-design' };
 // Newer, more specific tools from the tools site, offered next to the quick answer.
 const TOOL_CTA = {
   'how-much-grass-seed-do-i-need': ['/grass-seed-calculator/', 'Grass Seed Calculator', 'enter your lawn size and grass type to get pounds of seed for a new lawn or overseeding'],
@@ -23,7 +25,7 @@ for (const slug of process.argv.slice(2)) {
   const src = readFileSync(`content/posts/${slug}.html`, 'utf8');
   const [, fm, raw] = src.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   const get = (k) => (fm.match(new RegExp(`^${k}:\\s*(.*)$`, 'm')) || [])[1]?.trim() || '';
-  const hub = LABEL_HUB[get('labels').split(',')[0].trim().toLowerCase()];
+  const hub = HUB_FOR[slug] || LABEL_HUB[get('labels').split(',')[0].trim().toLowerCase()];
   if (!hub) throw new Error(`${slug}: no hub for label "${get('labels')}"; add it to LABEL_HUB`);
   const image = `/images/${slug}/${slug}.webp`;
   if (!existsSync(`site${image}`)) throw new Error(`${slug}: make the featured image first (site${image})`);

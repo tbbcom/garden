@@ -7,7 +7,157 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 144 uploaded · 0 to do
+**Status:** 144 uploaded · 46 to do
+
+## Bagged vs Bulk Mulch: Cost, Quality and When Each Wins
+
+**Page:** https://www.homegardenlot.com/bagged-vs-bulk-mulch/ · **Upload to:** `site/images/bagged-vs-bulk-mulch/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `bagged-vs-bulk-mulch.webp`
+- **Alt text:** Pile of bulk shredded mulch beside a stack of bagged mulch on a suburban driveway
+- **Title:** Bagged vs bulk mulch
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A large pile of dark brown bulk shredded mulch on a suburban concrete driveway next to a neat pallet stack of bagged mulch, a wheelbarrow and a shovel in front, white garage door behind, bright overcast spring day, 28mm lens, natural colors, editorial home-and-garden style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead lifestyle view of a wheelbarrow filled with bulk mulch beside two open mulch bags and a notepad with simple cost math, a pair of work gloves and a shovel on a driveway, warm afternoon light, clean composition with negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of two mulch options side by side: a stack of bags on the left and a loose pile on the right with a small delivery truck, balanced scale motif above, muted green and brown palette, white background, no text --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `bagged-vs-bulk-mulch-pin.webp`
+- **Overlay text:** "Bagged vs Bulk Mulch: Which Is Cheaper?"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a heap of fresh bulk mulch with a shovel standing in it in the foreground and a stack of mulch bags at the back of a tidy driveway, soft daylight, the top third open sky and blurred trees with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `bulk-mulch-delivery-driveway.webp`
+- **Alt text:** Dump-truck load of bulk mulch delivered onto a residential driveway
+- **Title:** Bulk mulch delivered to a driveway
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a fresh pile of bulk mulch, about one cubic yard, on a tarp at the end of a suburban driveway with a shovel and wheelbarrow nearby, overcast even light, realistic, no people --ar 3:2
+
+## Best Mulch for Vegetable Gardens (and What to Avoid)
+
+**Page:** https://www.homegardenlot.com/best-mulch-for-vegetable-garden/ · **Upload to:** `site/images/best-mulch-for-vegetable-garden/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `best-mulch-for-vegetable-garden.webp`
+- **Alt text:** Golden straw mulch spread around tomato and pepper plants in a backyard vegetable garden
+- **Title:** Best mulch for vegetable gardens
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Rows of healthy tomato and pepper plants in a backyard vegetable garden with golden straw mulch spread evenly between them, a small gap of bare soil around each stem, drip line visible, summer morning light, 35mm lens, shallow depth of field, natural colors, editorial garden photo --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead lifestyle shot of a raised bed being mulched with straw, gloved hands pulling a flake of straw apart, a basket of fresh tomatoes and a trowel beside the bed, warm late-afternoon light, earthy golds and greens, empty space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Flat vector illustration of a vegetable bed cross-section with soil, a golden straw mulch layer, a tomato plant and a pepper plant, and three small icons for straw, leaves and compost beside it, muted palette, white background, no text --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `best-mulch-for-vegetable-garden-pin.webp`
+- **Overlay text:** "Best Mulch for Your Veggie Garden"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a neat raised vegetable bed with lettuce and kale mulched with straw and shredded leaves, a watering can at the bottom edge, soft daylight, top third blurred green fence with space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `straw-mulch-around-vegetable-seedlings.webp`
+- **Alt text:** Straw mulch spread around young vegetable seedlings with a clear collar around each stem
+- **Title:** Straw mulch around vegetable seedlings
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of young tomato seedlings in a raised bed with a 3-inch layer of clean golden straw mulch, a small bare circle around each stem, soft overcast light, realistic educational photo, no people --ar 3:2
+
+## The Best Soil Mix for Raised Beds (Simple Recipe)
+
+**Page:** https://www.homegardenlot.com/best-soil-mix-for-raised-beds/ · **Upload to:** `site/images/best-soil-mix-for-raised-beds/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `best-soil-mix-for-raised-beds.webp`
+- **Alt text:** Gardener mixing dark topsoil, compost and perlite on a tarp before filling a raised garden bed
+- **Title:** Best soil mix for raised beds
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Gardener in work gloves mixing dark topsoil, crumbly compost and white perlite with a shovel on a blue tarp next to an empty cedar raised bed, wheelbarrow nearby, bright spring morning in a suburban backyard, 35mm lens, shallow depth of field, natural colors, editorial photo --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of three heaps on a wooden surface: dark topsoil, crumbly brown compost and white perlite, with a trowel, a measuring bucket and a notepad showing a simple ratio, soft light, rich earthy palette, empty space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Flat vector illustration of a raised bed cross-section with three colored bands labeled by icon only: soil, compost and perlite dots, a small vegetable plant on top, muted green and brown palette, white background, no text --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `best-soil-mix-for-raised-beds-pin.webp`
+- **Overlay text:** "The Best Raised Bed Soil Mix"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a full raised bed of dark crumbly soil with a trowel stuck in it and seedlings just planted, a bucket of compost at the bottom of the frame, soft daylight, top third blurred green hedge with space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `raised-bed-soil-mix-ingredients.webp`
+- **Alt text:** Three raised bed soil mix ingredients: topsoil, compost and perlite in separate piles
+- **Title:** Raised bed soil mix ingredients
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of three separate piles on a tarp: dark topsoil, fine brown compost and white perlite, each with a shovel nearby, overcast even light, realistic educational garden photo, no people --ar 3:2
+
+## Companion Planting Chart: Good and Bad Vegetable Neighbors
+
+**Page:** https://www.homegardenlot.com/companion-planting-chart/ · **Upload to:** `site/images/companion-planting-chart/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `companion-planting-chart.webp`
+- **Alt text:** Vegetable bed with tomatoes, basil, marigolds and carrots growing together as companion plants
+- **Title:** Companion planting chart
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A lush American backyard raised bed in midsummer with tomato plants on stakes, bushy basil at their base, orange French marigolds along the edge and carrot tops and onions in a row beside them, a few bees visiting alyssum flowers, soft golden morning light, 35mm lens, shallow depth of field, natural colors, editorial home-and-garden style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of fresh basil, marigold blossoms, a tomato, carrots, scallions and a few nasturtium flowers arranged on weathered wood with a small notebook and pencil, bright diffused daylight, crisp detail, vivid green, red and orange palette, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a garden bed cross-section showing tomatoes, basil, marigolds, carrots and onions growing side by side, with a ladybug and a bee above, soft green and warm orange palette, white background, no text --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `companion-planting-chart-pin.webp`
+- **Overlay text:** "Companion Planting Chart" + subline "What works and what's a myth"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of tomatoes with basil and orange marigolds growing together in a raised bed, a ladybug on a leaf, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `three-sisters-corn-beans-squash-garden.webp`
+- **Alt text:** Three sisters planting with corn stalks, climbing beans and squash leaves covering the ground
+- **Title:** Three sisters planting
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a small mound planting of corn, climbing pole beans winding up the corn stalks and broad squash leaves covering the soil, late summer garden, soft overcast light, realistic educational garden photo, no people, no text --ar 3:2
+
+## Composting for Beginners: A Simple Backyard Method
+
+**Page:** https://www.homegardenlot.com/composting-for-beginners/ · **Upload to:** `site/images/composting-for-beginners/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `composting-for-beginners.webp`
+- **Alt text:** Backyard compost bin filled with layers of dry leaves, vegetable scraps and dark finished compost at the bottom
+- **Title:** Composting for beginners
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A simple three-foot wooden pallet compost bin in a corner of an American backyard, layers of brown dry leaves and green grass clippings visible at the open front, a pitchfork leaning against it and a bucket of vegetable scraps beside it, a handful of dark crumbly finished compost in a gardener's gloved hand in the foreground, early autumn morning light, 35mm lens, shallow depth of field, natural colors, editorial style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of compost ingredients in separate piles on a wooden surface: dry fall leaves, shredded cardboard, coffee grounds, vegetable peels, eggshells and fresh grass clippings, with a small garden trowel, bright diffused daylight, crisp detail, earthy greens and browns, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a compost bin in cross-section showing alternating brown and green layers, small worms and a steam swirl at the top, a wheelbarrow of finished compost beside it, soft green and brown palette, white background, no text --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `composting-for-beginners-pin.webp`
+- **Overlay text:** "Start Composting at Home" + subline "Simple 3-step method"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of two hands holding dark, crumbly finished compost over a wooden compost bin, soft daylight, the top third of the image a calm blurred green garden background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `browns-and-greens-compost-ingredients.webp`
+- **Alt text:** Brown compost materials like dry leaves and cardboard next to green materials like food scraps and grass clippings
+- **Title:** Browns and greens for compost
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of two buckets side by side on a patio, one filled with dry brown autumn leaves and shredded cardboard and the other with fresh green grass clippings and vegetable scraps, soft overcast light, realistic educational garden photo, no people, no text --ar 3:2
 
 ## Cool-Season vs Warm-Season Grass: What Grows Where
 
@@ -39,6 +189,96 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1200×800 (3:2
 - **Prompt:** Eye-level photo of a suburban lawn in winter covered with straw-colored dormant warm-season grass beside a green evergreen shrub, overcast even light, realistic educational lawn-care photo, no people, no text --ar 3:2
 
+## Cover Crops for Home Gardens: Easy Winter Soil Builders
+
+**Page:** https://www.homegardenlot.com/cover-crops-for-home-gardens/ · **Upload to:** `site/images/cover-crops-for-home-gardens/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `cover-crops-for-home-gardens.webp`
+- **Alt text:** Vegetable garden bed in late fall carpeted with green winter rye cover crop seedlings
+- **Title:** Cover crops for home gardens
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A suburban backyard vegetable garden in November with an in-ground bed densely carpeted in fresh green winter rye seedlings, a few brown tomato stakes still standing at the edge, a wooden fence and bare trees in the background, low golden-hour light, shallow depth of field, 35mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of cover crop seed packets and loose seed in wooden scoops, rye, crimson clover, oats and hairy vetch, beside a small hand rake and a measuring cup on dark soil, warm earthy tones, crisp detail, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a cross-section of garden soil with a green cover crop on top and roots reaching down, small nitrogen-nodule dots on clover roots, a sun and a snowflake motif, muted green and brown palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `cover-crops-for-home-gardens-pin.webp`
+- **Overlay text:** "Best Cover Crops for Home Gardens" + subline "Seeding rates and dates"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a home garden bed covered in a lush green cover crop of clover and rye with a light frost on the leaves, a small hand rake resting at the edge, soft morning light, the top third a calm blurred fence line with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `crimson-clover-in-bloom-garden-bed.webp`
+- **Alt text:** Crimson clover cover crop in bloom in a spring vegetable garden bed before being cut down
+- **Title:** Crimson clover cover crop in bloom
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a garden bed in spring filled with blooming crimson clover with red cone-shaped flowers and a bumblebee, a wooden bed edge and the start of a tilled strip beside it, soft morning light, realistic educational gardening photo, no people --ar 3:2
+
+## Drip Irrigation for Raised Beds: Simple Setup and Run Times
+
+**Page:** https://www.homegardenlot.com/drip-irrigation-for-raised-beds/ · **Upload to:** `site/images/drip-irrigation-for-raised-beds/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `drip-irrigation-for-raised-beds.webp`
+- **Alt text:** Wooden raised vegetable bed with black drip tubing running along rows of lettuce and peppers
+- **Title:** Drip irrigation for raised beds
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A cedar raised vegetable bed in a sunny American backyard, three parallel lines of black half-inch drip tubing running along the bed through rows of lettuce, peppers and basil, a small timer, filter and pressure regulator attached to a hose spigot in the background, straw mulch between the plants, early morning light, 35mm lens, natural colors, editorial home-and-garden style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of a 4 by 8 raised bed with three evenly spaced drip lines, small emitter drops visible and young vegetable seedlings between them, a hose connector and a drip timer sitting on the edge, warm morning light, crisp detail, earthy browns and greens, space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector top-down illustration of a rectangular raised bed with three parallel drip lines and evenly spaced dots as emitters, a simple hose-to-timer-to-filter-to-regulator line on the side, muted green, blue and brown palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `drip-irrigation-for-raised-beds-pin.webp`
+- **Overlay text:** "Set Up Drip Irrigation in One Afternoon" + subline "Raised bed run times"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a lush raised bed of tomatoes and lettuce with neat black drip lines glistening with water droplets, soft morning daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `drip-timer-filter-regulator-at-spigot.webp`
+- **Alt text:** Hose spigot with a battery timer, a filter and a pressure regulator connected in a row, leading to drip tubing
+- **Title:** Timer, filter and regulator at the spigot
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level close-up photo of an outdoor hose spigot with a battery-powered timer, a mesh filter and a small pressure regulator threaded together in a line, half-inch black tubing leading away, garden bed in the soft-focus background, overcast even light, realistic, educational photo, no people --ar 3:2
+
+## Fall Garden Cleanup Checklist: What to Cut, Leave and Mulch
+
+**Page:** https://www.homegardenlot.com/fall-garden-cleanup-checklist/ · **Upload to:** `site/images/fall-garden-cleanup-checklist/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `fall-garden-cleanup-checklist.webp`
+- **Alt text:** Autumn perennial border partly cut back with a rake, wheelbarrow of leaves and seed heads left standing
+- **Title:** Fall garden cleanup checklist
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A suburban American backyard perennial border on a crisp October afternoon, half the bed cut back to neat stubble and half still holding golden coneflower and sedum seed heads, a rake and a wheelbarrow of fallen maple leaves on a mowed lawn, low warm sun, long soft shadows, 35mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of fall garden cleanup tools on a bed of fallen leaves, bypass pruners, a pair of canvas gloves, a bundle of cut stems, a small bag of tulip bulbs and a folded checklist notepad, warm amber and rust tones, crisp detail, negative space on the left --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a garden bed in autumn, some perennial stems cut short, some left standing with seed heads, a layer of leaf mulch, a rake, a wheelbarrow and a falling-leaf motif, muted orange, green and brown palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `fall-garden-cleanup-checklist-pin.webp`
+- **Overlay text:** "Fall Garden Cleanup: Cut, Leave or Mulch?" + subline "Printable-style checklist"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a tidy autumn vegetable and flower garden with a raised bed covered in shredded leaves, a wooden-handled rake leaning on the bed edge, orange and yellow foliage in the background, soft daylight, the top third a calm blurred tree line with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `shredded-leaves-mulch-around-perennials.webp`
+- **Alt text:** Shredded fall leaves spread as mulch around perennials with a gap left at the plant crowns
+- **Title:** Shredded leaves as mulch around perennials
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a perennial bed in late fall with a loose layer of shredded brown oak and maple leaves spread between plants, small gaps left bare around the crowns of hostas and sedum, a leaf mulcher bin of shredded leaves at the edge, overcast even light, realistic educational gardening photo, no people --ar 3:2
+
 ## What Do Fertilizer Numbers Mean? NPK Explained Simply
 
 **Page:** https://www.homegardenlot.com/fertilizer-numbers-npk-explained/ · **Upload to:** `site/images/fertilizer-numbers-npk-explained/`
@@ -68,6 +308,96 @@ never presented as your own results (our Disclaimer promises this).
 - **Title:** Nitrogen-hungry lawn next to healthy grass
 - **Size:** 1200×800 (3:2
 - **Prompt:** Eye-level photo of a suburban lawn where one pale yellow-green area meets deep green healthy grass along a clear line, overcast even light, realistic educational lawn-care photo, no people, no text --ar 3:2
+
+## Garden Tool Maintenance: Clean, Sharpen and Store for Winter
+
+**Page:** https://www.homegardenlot.com/garden-tool-maintenance/ · **Upload to:** `site/images/garden-tool-maintenance/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `garden-tool-maintenance.webp`
+- **Alt text:** Clean garden tools hung on a garage wall with a sharpening stone and oil can on a workbench
+- **Title:** Garden tool maintenance
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A tidy American garage workbench with a pair of bypass pruners being sharpened on a whetstone, a hand trowel, a spade and a hoe hanging on a pegboard wall behind, a small oil can and a wire brush beside, warm afternoon light through a side window, shallow depth of field, 35mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of garden tool care supplies on a wooden bench, bypass pruners, a hori-hori knife, a mill file, a whetstone, a rag, a small can of oil, steel wool, a wire brush and a bottle of rubbing alcohol, warm wood and steel tones, crisp detail, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of garden tools hanging neatly on a wall hook rail, a shovel, rake, pruners and hoe, with an oil can and a whetstone on a shelf, muted green, brown and steel-gray palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `garden-tool-maintenance-pin.webp`
+- **Overlay text:** "Clean, Sharpen, Store Garden Tools" + subline "Winter maintenance routine"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of clean garden tools, a spade, a pair of pruners and a trowel, laid on a wooden bench with a sharpening stone and an oil can, soft window light, the top third a calm blurred pegboard wall with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `sharpening-bypass-pruners-with-whetstone.webp`
+- **Alt text:** Sharpening the beveled edge of a bypass pruner blade with a diamond file at the factory angle
+- **Title:** Sharpening a pruner blade
+- **Size:** 1200×800 (3:2
+- **Prompt:** Close-up eye-level photo of a diamond file held along the beveled edge of an open bypass pruner blade clamped in a bench vise, thin metal filings visible, a rag nearby, soft workshop light, realistic educational tool-care photo, no faces --ar 3:2
+
+## How Deep Should a Raised Bed Be? Depth by Crop
+
+**Page:** https://www.homegardenlot.com/how-deep-should-a-raised-bed-be/ · **Upload to:** `site/images/how-deep-should-a-raised-bed-be/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `how-deep-should-a-raised-bed-be.webp`
+- **Alt text:** Tape measure held against the side of a wooden raised bed to show soil depth of about 12 inches
+- **Title:** How deep should a raised bed be
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A gardener's tape measure held vertically against the inside of a wooden raised garden bed filled with dark crumbly soil, the tape reading about 12 inches at the soil surface, lettuce and carrot seedlings in the foreground, American backyard in spring, soft morning light, 35mm lens, shallow depth of field, natural colors, editorial style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of a cut carrot, a lettuce root, a small tomato seedling with a long root and a ruler on dark soil, showing different root lengths, bright diffused daylight, crisp detail, earthy palette, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a cross-section of a raised bed with soil layers and the root systems of lettuce, carrot and tomato plants reaching different depths, soft green and brown palette, white background, no text, no numbers --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-deep-should-a-raised-bed-be-pin.webp`
+- **Overlay text:** "How Deep Should a Raised Bed Be?" + subline "Depth by vegetable"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of the side of a tall wooden raised garden bed filled with soil, carrots and lettuce growing at the top, a ruler leaning against the wood, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `raised-bed-on-concrete-vs-on-soil.webp`
+- **Alt text:** Two raised beds side by side, one on bare soil and one on a concrete patio
+- **Title:** Raised bed on soil vs on concrete
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of two wooden raised garden beds side by side in a backyard, the left one set directly on lawn soil and the right one on a concrete patio with a taller frame, both with healthy vegetable plants, soft overcast light, realistic educational garden photo, no people, no text --ar 3:2
+
+## How Deep Should Mulch Be? Depth Guide by Mulch Type
+
+**Page:** https://www.homegardenlot.com/how-deep-should-mulch-be/ · **Upload to:** `site/images/how-deep-should-mulch-be/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `how-deep-should-mulch-be.webp`
+- **Alt text:** Gloved hand pressing a ruler into a three-inch layer of shredded bark mulch in a flower bed
+- **Title:** How deep should mulch be
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Close-up photo of a ruler pushed vertically into a 3-inch layer of dark shredded hardwood mulch in a suburban flower bed, hostas and a small boxwood behind, a gloved hand holding the ruler steady, late-spring morning light, shallow depth of field, 50mm lens, natural earthy colors, magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead lifestyle shot of a mulched garden bed with a wooden ruler laid across the edge showing 3 inches, a hand rake, a pair of gloves and a trowel resting on the lawn beside it, soft afternoon light, rich browns and fresh greens, clean negative space on the left --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Flat vector cross-section of a garden bed showing soil, a 3-inch brown mulch layer and a shrub, with a simple ruler motif along the side and a small gap around the stem, muted greens and browns, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-deep-should-mulch-be-pin.webp`
+- **Overlay text:** "How Deep Should Mulch Be?"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a freshly mulched backyard border with shredded bark spread evenly around perennials, a ruler standing in the mulch in the lower third, soft daylight, the top third a calm blurred green lawn with space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `mulch-depth-ruler-measurement.webp`
+- **Alt text:** Ruler standing in a 3-inch layer of shredded mulch to check mulch depth
+- **Title:** Checking mulch depth with a ruler
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a plastic ruler pushed into a flat, even 3-inch layer of shredded hardwood mulch around a young shrub, bare soil collar visible at the stem, overcast even light, realistic educational garden photo, no people --ar 3:2
 
 ## How Far Can a 2x8 Span? Joist Span Charts for Floors and Decks
 
@@ -456,6 +786,36 @@ never presented as your own results (our Disclaimer promises this).
 - **Overlay text:** "How Many Pavers Do I Need? + Chart"
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a finished herringbone brick-paver patio with outdoor chairs and potted plants, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
+
+## How Many Plants Fit in a 4x8 Raised Bed? Crop-by-Crop Chart
+
+**Page:** https://www.homegardenlot.com/how-many-plants-per-raised-bed/ · **Upload to:** `site/images/how-many-plants-per-raised-bed/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `how-many-plants-in-a-4x8-raised-bed.webp`
+- **Alt text:** Full 4x8 raised vegetable bed with tomatoes, peppers, lettuce and bush beans planted at even spacing
+- **Title:** How many plants fit in a 4x8 raised bed
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A cedar 4x8 raised vegetable bed in a sunny American backyard in midsummer, two staked tomato plants at the back, a row of peppers, bush beans and curly lettuce in front, evenly spaced with visible bare soil between plants, drip line along the bed, soft morning light, 35mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of a rectangular raised garden bed with a measuring tape along its long edge, small plant markers and seedlings laid out in a grid before planting, a notepad with a sketched bed plan, bright diffused daylight, crisp detail, green and earth-brown palette, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a 4x8 rectangular raised bed seen from above with small circles showing plant positions in different sizes for large and small crops, a tape measure motif along one edge, muted green and brown palette, white background, no text, no numbers --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-many-plants-in-a-4x8-raised-bed-pin.webp`
+- **Overlay text:** "How Many Plants in a 4x8 Bed?" + subline "Crop-by-crop chart"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a productive raised garden bed with lettuce, bush beans and a tomato cage, wooden bed edges and a gravel path, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `raised-bed-plant-spacing-layout-top-view.webp`
+- **Alt text:** Top view of a 4x8 raised bed with tomatoes at the back, peppers in the middle and greens in front
+- **Title:** Sample 4x8 raised bed layout
+- **Size:** 1200×800 (3:2
+- **Prompt:** Top-down photo of a 4x8 raised bed with two tomato plants in cages along the north edge, a row of four pepper plants, a block of lettuce and a block of bush beans in front, bare dark soil between plants, soft overcast light, realistic educational garden photo, no people, no text --ar 3:2
 
 ## How Many Retaining Wall Blocks Do I Need? Blocks, Caps and Gravel
 
@@ -992,6 +1352,36 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1200×800 (3:2
 - **Prompt:** Eye-level photo of a push broadcast spreader on a mowed green lawn with faint parallel wheel tracks showing neat overlapping passes, overcast even light, realistic educational lawn-care photo, no people, no text --ar 3:2
 
+## How Much Flooring Do I Need? Square Footage and Waste Factor
+
+**Page:** https://www.homegardenlot.com/how-much-flooring-do-i-need/ · **Upload to:** `site/images/how-much-flooring-do-i-need/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `how-much-flooring-do-i-need.webp`
+- **Alt text:** Bare living room subfloor with a tape measure, a notepad and unopened boxes of plank flooring ready to install
+- **Title:** How much flooring do I need
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** An empty American living room with a clean plywood subfloor, a yellow tape measure stretched along one wall, a notepad and pencil on the floor, three unopened cartons of wood-look plank flooring stacked by the doorway, daylight from a large window, 28mm lens, natural colors, editorial home-improvement magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of a room measurement: a notepad with a sketched rectangular room and numbers, a tape measure, a pencil, a calculator and a few plank flooring samples in oak and gray tones on a plain subfloor, warm light, crisp detail, space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a floor plan seen from above with a plank pattern partly filled in, a stack of flooring boxes and a tape-measure motif along one wall, muted warm brown and gray palette, white background, no text, no numbers --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-much-flooring-do-i-need-pin.webp`
+- **Overlay text:** "How Much Flooring Should You Buy?" + subline "Waste chart + calculator"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a bright finished room with light oak-look plank flooring, a plain sofa and a houseplant, soft daylight, the top third of the image a calm white wall with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `measuring-room-for-flooring-square-footage.webp`
+- **Alt text:** Measuring a room's length and width with a tape measure to calculate flooring square footage
+- **Title:** Measuring a room for flooring
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a hand holding a tape measure extended across a bare subfloor, a doorway and closet opening visible in the background, a pencil and notepad beside it, overcast even window light, realistic, educational home-improvement photo, no faces --ar 3:2
+
 ## How Much Grass Seed Do I Need? Rates by Grass Type
 
 **Page:** https://www.homegardenlot.com/how-much-grass-seed-do-i-need/ · **Upload to:** `site/images/how-much-grass-seed-do-i-need/`
@@ -1521,6 +1911,36 @@ never presented as your own results (our Disclaimer promises this).
 - **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a person smoothing a fresh strip of green botanical patterned wallpaper onto a living room wall with a wallpaper brush, a ladder and a pasting table nearby, muted greens, warm grays and wood tones, white background, no text, no labels --ar 2:3
 - **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look, cartoonish
 
+## How to Build a Gravel Path: Materials, Depth and Steps
+
+**Page:** https://www.homegardenlot.com/how-to-build-a-gravel-path/ · **Upload to:** `site/images/how-to-build-a-gravel-path/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `how-to-build-a-gravel-path.webp`
+- **Alt text:** Curving gravel path with steel edging running through a backyard garden bed toward a wooden gate
+- **Title:** How to build a gravel path
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A gently curving three-foot-wide gravel path of light tan crushed stone edged with thin black steel edging, running through a backyard perennial garden with purple catmint and ornamental grasses toward a wooden garden gate, early summer morning light, 35mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of a gravel path under construction: excavated trench with landscape fabric, a wheelbarrow of crushed stone, a hand tamper, a tape measure along the edge and a garden hose laid out to mark the curve, warm afternoon light, crisp detail, earthy grays and greens, space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector cross-section of a gravel path: compacted soil, fabric, thick gray base layer, thin tan top layer of gravel and metal edging on both sides, plus a small plant on each side, muted gray, tan and green palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-to-build-a-gravel-path-pin.webp`
+- **Overlay text:** "Build a Gravel Path in a Weekend" + subline "Depth, tons and steps"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a charming curved gravel garden path lined with lavender and a wooden bench at the end, soft golden daylight, the top third of the image a calm blurred green canopy with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `tamping-crushed-stone-base-for-path.webp`
+- **Alt text:** Compacting a crushed stone base inside a dug path trench with a hand tamper before the gravel topping goes on
+- **Title:** Compacting the base layer
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a dug garden path trench lined with fabric and partly filled with gray crushed stone, a hand tamper standing in it and a wheelbarrow with shovel nearby, grass on both sides, overcast even light, realistic, educational landscaping photo, no people --ar 3:2
+
 ## How to Calculate Board Feet (Formula, Chart and Examples)
 
 **Page:** https://www.homegardenlot.com/how-to-calculate-board-feet/ · **Upload to:** `site/images/how-to-calculate-board-feet/`
@@ -1756,6 +2176,66 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a house gable roof against a blue sky with a crisp roofline, soft natural light, the top third calm and uncluttered with empty space for text --ar 2:3
 
+## How to Improve Clay Soil for Gardening
+
+**Page:** https://www.homegardenlot.com/how-to-improve-clay-soil/ · **Upload to:** `site/images/how-to-improve-clay-soil/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `how-to-improve-clay-soil.webp`
+- **Alt text:** Gardener turning heavy clay soil with a garden fork and spreading compost on a backyard bed
+- **Title:** How to improve clay soil
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Gardener with a garden fork turning heavy orange-brown clay soil in a backyard bed with a thick layer of dark compost spread on top, wheelbarrow of compost beside, overcast spring day, damp earth, 35mm lens, shallow depth of field, natural colors, editorial photo --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead lifestyle shot of a clump of sticky clay soil in a gloved palm being shaped into a ribbon next to a bucket of compost, a trowel and a soil thermometer on bare earth, soft daylight, earthy orange and brown palette, empty space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Flat vector cross-section of a garden bed showing dense clay layers on the left becoming crumbly with compost on the right, small roots growing deeper, a fork and wheelbarrow icon, muted palette, white background, no text --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-to-improve-clay-soil-pin.webp`
+- **Overlay text:** "How to Fix Heavy Clay Soil"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a freshly amended garden bed, dark compost blended into orange-brown clay with a hand fork lying on top and a wheelbarrow in the lower third, soft daylight, top third blurred green lawn with space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `clay-soil-ribbon-test.webp`
+- **Alt text:** Hand rolling a ribbon of moist clay soil between thumb and finger to test soil texture
+- **Title:** Clay soil ribbon test
+- **Size:** 1200×800 (3:2
+- **Prompt:** Close-up photo of a gloved thumb and finger pressing a ribbon of moist orange-brown clay soil out from a ball, a garden bed softly blurred behind, overcast even light, realistic educational garden photo --ar 3:2
+
+## How to Level Ground for a Patio or Shed Base (Step by Step)
+
+**Page:** https://www.homegardenlot.com/how-to-level-ground-for-a-patio/ · **Upload to:** `site/images/how-to-level-ground-for-a-patio/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `how-to-level-ground-for-patio.webp`
+- **Alt text:** Backyard site marked with stakes and string lines being leveled for a patio, with a shovel and a long level on the ground
+- **Title:** How to level ground for a patio
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A gently sloping backyard patch being leveled for a patio, four wooden stakes with taut mason string forming a rectangle, a line level hanging on the string, a flat spade stuck in bare soil, a wheelbarrow and a 4-foot level on the grass, a house with a back door in the background, bright overcast daylight, 35mm lens, natural colors, editorial home-improvement style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of a rectangular excavated patio site with string lines crossing it, a tape measure stretched along one side, a 2x4 screed board resting on gravel and a long level, warm afternoon light, crisp detail, earthy browns and grays, space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector cross-section of sloping ground with a flat leveled pad cut into the high side and filled on the low side, dashed line showing the original slope, string-line stakes at each end, muted brown, tan and green palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-to-level-ground-for-patio-pin.webp`
+- **Overlay text:** "Level Ground for a Patio or Shed" + subline "Simple string-line method"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a freshly leveled gravel pad in a backyard with string lines and a long level resting on it, soft daylight, the top third of the image a calm blurred green tree line with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `screeding-gravel-pad-with-straight-board.webp`
+- **Alt text:** Smoothing a gravel pad level by dragging a straight board across two parallel pipes
+- **Title:** Screeding a gravel pad
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a 2x4 board dragged across two parallel steel pipes to level crushed gravel for a shed pad, a wheelbarrow of gravel nearby, backyard setting, overcast even light, realistic, educational photo, no faces --ar 3:2
+
 ## How to Measure Countertops for Square Footage (L-Shape and Island)
 
 **Page:** https://www.homegardenlot.com/how-to-measure-countertops/ · **Upload to:** `site/images/how-to-measure-countertops/`
@@ -1833,6 +2313,156 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1200×800 (3:2
 - **Prompt:** Eye-level photo of a measuring wheel with a long handle rolling along a mowed lawn edge beside a flower bed, soft morning light, realistic educational photo, no people, no text --ar 3:2
 
+## How to Protect Plants from Frost: Fast Fixes That Work
+
+**Page:** https://www.homegardenlot.com/how-to-protect-plants-from-frost/ · **Upload to:** `site/images/how-to-protect-plants-from-frost/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `how-to-protect-plants-from-frost.webp`
+- **Alt text:** Vegetable garden bed covered with white frost cloth at dawn with frost on the surrounding grass
+- **Title:** How to protect plants from frost
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A home vegetable garden at dawn after a light frost, a raised bed covered with white floating row cover held up on wire hoops, frost-whitened grass and a wooden fence in the background, soft pink and blue early light, shallow depth of field, 35mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of a gardener's hands draping a white frost blanket over potted tomato and pepper plants on a patio at dusk, a clothespin, a thermometer and a roll of garden twine on the ground, cool blue evening tones, crisp detail, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a garden bed with a hooped row cover over young plants, a thermometer showing a cold temperature, small snowflake motifs and a crescent moon, muted blue, green and white palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-to-protect-plants-from-frost-pin.webp`
+- **Overlay text:** "Frost Tonight? Save Your Plants" + subline "Covers, timing and temperatures"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a backyard garden bed at dusk with tomatoes and peppers under a draped white frost cloth anchored with bricks, a glowing porch light in the distance, cool blue tones, the top third a calm blurred twilight sky with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `hooped-row-cover-over-raised-bed.webp`
+- **Alt text:** Hooped row cover over a raised bed with the edges weighted down to protect plants from frost
+- **Title:** Hooped row cover over a raised bed
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a wooden raised bed with metal hoops supporting a white row cover, the edges held down with bricks and soil, lettuce and kale visible at one open end, early morning light, realistic educational gardening photo, no people --ar 3:2
+
+## How to Test Soil pH at Home (and Fix It)
+
+**Page:** https://www.homegardenlot.com/how-to-test-soil-ph/ · **Upload to:** `site/images/how-to-test-soil-ph/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `how-to-test-soil-ph.webp`
+- **Alt text:** Hand holding a soil pH test kit vial with a color chart next to a garden bed and trowel
+- **Title:** How to test soil pH at home
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A gardener's gloved hand holding a clear test tube of soil and water showing a yellow-green color against a printed pH color chart, a garden trowel and a small soil sample bag on the edge of a raised vegetable bed, soft morning light, shallow depth of field, 50mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of a soil test on a wooden table, a small bowl of garden soil, a clear jar of soil mixed with distilled water, a pH test kit with color chart, a digital probe meter and a notebook with a pencil, earthy browns with a pop of green, crisp detail, negative space on the left --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a pH scale as a gradient bar from red through green to purple with a small plant above the neutral zone, a trowel and a soil sample jar beside it, muted palette, white background, no numbers, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-to-test-soil-ph-pin.webp`
+- **Overlay text:** "How to Test Soil pH at Home" + subline "And fix it the right way"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a hand taking a soil sample with a trowel from a vegetable garden bed, a small clean bucket on the soil, healthy green seedlings in the background, soft daylight, the top third a calm blurred green garden with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `taking-a-soil-sample-with-trowel.webp`
+- **Alt text:** Taking a soil sample six inches deep with a trowel from several spots in a garden bed
+- **Title:** Taking a soil sample for a pH test
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a trowel lifting a slice of garden soil about six inches deep from a vegetable bed, a clean plastic bucket beside it, a few green seedlings and mulch in the background, overcast even light, realistic educational gardening photo, no people --ar 3:2
+
+## How to Winterize Raised Garden Beds: A Simple Fall Routine
+
+**Page:** https://www.homegardenlot.com/how-to-winterize-raised-beds/ · **Upload to:** `site/images/how-to-winterize-raised-beds/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `how-to-winterize-raised-beds.webp`
+- **Alt text:** Cedar raised garden bed topped with compost and a layer of straw mulch in late fall
+- **Title:** How to winterize raised beds
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A cedar raised vegetable bed in a suburban American backyard in late fall, the soil surface covered with a thick layer of golden straw mulch over dark compost, a few kale plants still green at one end, a gloved hand holding a garden fork resting on the edge, bare maple tree and a wooden fence behind, soft overcast light, 35mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of a 4x8 raised bed being prepared for winter, a wheelbarrow of dark compost beside it, a bag of shredded leaves, a hand trowel, a folded tarp and a bundle of garlic cloves ready to plant, cool autumn palette of browns and muted greens, crisp detail, negative space on the left --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a raised bed in cross-section showing layers of soil, compost and mulch with a small snowflake motif above, a cover crop sprouting in one bed and garlic in another, muted green, brown and blue palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `how-to-winterize-raised-beds-pin.webp`
+- **Overlay text:** "Winterize Raised Beds in 5 Steps" + subline "Fall routine for better spring soil"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of two raised garden beds in late autumn, one covered with straw and the other with a green cover crop, a wheelbarrow of compost between them, soft golden light, the top third a calm blurred tree line with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `topping-up-raised-bed-with-compost.webp`
+- **Alt text:** Spreading a 2-inch layer of compost over a raised bed in fall
+- **Title:** Topping up a raised bed with compost
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a gloved hand using a rake to spread a two-inch layer of dark compost over the surface of a raised bed in fall, a wheelbarrow of compost beside the bed, fallen leaves on the lawn in the background, overcast even light, realistic educational gardening photo, no people's faces --ar 3:2
+
+## Laminate vs Vinyl Plank Flooring: Which Is Better for You?
+
+**Page:** https://www.homegardenlot.com/laminate-vs-vinyl-plank-flooring/ · **Upload to:** `site/images/laminate-vs-vinyl-plank-flooring/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `laminate-vs-vinyl-plank-flooring.webp`
+- **Alt text:** Two plank flooring samples side by side, a laminate plank and a vinyl plank, on a plain wood-look floor
+- **Title:** Laminate vs vinyl plank flooring
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Two wood-look plank flooring samples laid side by side on a light subfloor, one a slightly thicker laminate plank showing its layered core edge and the other a thinner vinyl plank with a flexible edge, a small level and tape measure beside them, soft window light, macro-style 50mm lens, natural colors, editorial home-improvement style, no logos --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of a bright kitchen with vinyl plank flooring on one half and laminate on the other half separated by a doorway, a dog bowl and a mop bucket on the vinyl side, warm light, crisp detail, neutral oak tones --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of two floor plank cross-sections side by side with differently layered cores, a water droplet near one and a hammer near the other, muted brown and gray palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `laminate-vs-vinyl-plank-flooring-pin.webp`
+- **Overlay text:** "Laminate or Vinyl Plank?" + subline "Honest comparison"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a modern open living room with warm oak-look plank flooring, a rug and a houseplant, soft daylight, the top third of the image a calm white wall with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `floating-plank-floor-expansion-gap.webp`
+- **Alt text:** Floating plank floor installed with a small expansion gap along the wall, with spacers in place
+- **Title:** Expansion gap along the wall
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a floating plank floor being installed near a wall, small plastic spacers keeping a gap between the planks and the wall, a pull bar and a mallet beside the work, soft window light, realistic, educational home-improvement photo, no faces --ar 3:2
+
+## Landscape Edging Ideas: Materials Compared by Cost and Effort
+
+**Page:** https://www.homegardenlot.com/landscape-edging-ideas/ · **Upload to:** `site/images/landscape-edging-ideas/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `landscape-edging-ideas.webp`
+- **Alt text:** Garden bed with crisp steel edging separating dark mulch from a green lawn in a suburban front yard
+- **Title:** Landscape edging ideas
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A curved front-yard flower bed edged with thin black steel edging, dark brown shredded mulch inside, a clean green lawn outside, hostas and coral bells and a small Japanese maple, early morning light, 35mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of edging materials side by side on a wooden board: a coil of plastic edging, a strip of steel edging, a few red clay bricks, a small stone block and a flat paver, with a trowel and a tape measure, warm light, crisp detail, space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a garden bed cross-section with six different edging types shown in a row, each next to a strip of lawn and mulch, muted green, tan and gray palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `landscape-edging-ideas-pin.webp`
+- **Overlay text:** "6 Garden Edging Ideas" + subline "Cost and effort compared"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a stone-edged flower bed with lavender and ornamental grass beside a curved lawn edge, soft golden daylight, the top third of the image a calm blurred green hedge with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `spade-cut-trench-edge-between-lawn-and-bed.webp`
+- **Alt text:** Clean V-shaped trench cut with a spade between a lawn and a garden bed
+- **Title:** A spade-cut trench edge
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level close-up photo of a sharp V-shaped trench cut with a flat spade along the boundary between lush green lawn and a bed of dark mulch, a flat spade standing in the soil nearby, overcast even light, realistic, educational gardening photo, no people --ar 3:2
+
 ## When to Aerate Your Lawn: Timing, Tools and Steps
 
 **Page:** https://www.homegardenlot.com/lawn-aeration-guide/ · **Upload to:** `site/images/lawn-aeration-guide/`
@@ -1862,6 +2492,276 @@ never presented as your own results (our Disclaimer promises this).
 - **Title:** Lawn core sample with thatch and roots
 - **Size:** 1200×800 (3:2
 - **Prompt:** Close-up photo of a gloved hand holding a cylindrical lawn soil plug with a thin brown thatch layer under green grass and white roots in dark soil, soft natural light, shallow depth of field, realistic educational lawn-care photo, no text --ar 3:2
+
+## Paver Base Depth: How Much Gravel and Sand Under Pavers
+
+**Page:** https://www.homegardenlot.com/paver-base-gravel-and-sand/ · **Upload to:** `site/images/paver-base-gravel-and-sand/`
+
+### Featured (top of post, social, Pinterest) · ⬜ to do
+
+- **Filename:** `paver-base-depth-gravel-and-sand.webp`
+- **Alt text:** Excavated patio area with a compacted crushed-stone base and screed rails ready for a layer of bedding sand
+- **Title:** Paver base depth: gravel and sand
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** An excavated rectangular patio area in a suburban backyard with a freshly compacted layer of gray crushed stone, two metal screed pipes laid across it, a plate compactor resting at one side, a wheelbarrow of coarse sand, string lines on stakes, green lawn beyond, bright overcast light, 35mm lens, natural colors, editorial home-improvement style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of a patio excavation showing layers: compacted gravel base, a screeded strip of bedding sand with a straight board resting across it, a tape measure showing depth, a trowel and a small level, warm afternoon light, crisp detail, earthy grays and tans, space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector cross-section of a paver patio: compacted soil at the bottom, a thick gray gravel base layer, a thin tan bedding sand layer and a row of pavers on top with an edge restraint at the side, depth arrows without numbers, muted gray, tan and green palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `paver-base-depth-gravel-and-sand-pin.webp`
+- **Overlay text:** "How Deep Should a Paver Base Be?" + subline "Gravel and sand guide"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a cutaway cross-section of a paver patio base showing distinct layers of compacted gravel, sand and gray pavers on top, a wooden ruler against the layers, soft daylight, the top third of the image a blurred green garden with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `screeding-bedding-sand-between-rails.webp`
+- **Alt text:** Screeding a smooth layer of bedding sand with a straight board drawn across two parallel pipe rails
+- **Title:** Screeding bedding sand
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a straight 2x4 board being pulled across two parallel metal pipes to level a smooth layer of coarse bedding sand over a compacted gravel base, a few footprints-free sand surface, backyard setting, overcast even light, realistic, educational hardscape photo, no faces --ar 3:2
+
+## Paver Patio Cost: DIY vs Pro Breakdown and Worked Example
+
+**Page:** https://www.homegardenlot.com/paver-patio-cost/ · **Upload to:** `site/images/paver-patio-cost/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `paver-patio-cost.webp`
+- **Alt text:** Finished backyard paver patio with a small table and chairs, showing the kind of DIY project priced in this guide
+- **Title:** Paver patio cost
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A newly finished 12 by 12 foot paver patio in an American suburban backyard, warm tan and gray concrete pavers in a running-bond pattern with a tidy soldier-course border, a small round bistro table and two chairs, potted herbs, green lawn and a wooden fence, golden late-afternoon light, 35mm lens, natural colors, editorial home-and-garden style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of a patio budget: a clipboard with a hand-drawn rectangle, a calculator, a tape measure, a few sample pavers in gray and tan, a bag of jointing sand and a pencil on a wooden deck, warm light, crisp detail, space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a paver patio seen from above beside a stack of coins, a wheelbarrow and a plate compactor, muted gray, tan and green palette, white background, no text, no numbers --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `paver-patio-cost-pin.webp`
+- **Overlay text:** "What Does a Paver Patio Really Cost?" + subline "DIY vs pro breakdown"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a cozy finished paver patio with string lights, a bistro table and planters at dusk, soft daylight fading, the top third of the image a calm blurred green hedge with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `renting-plate-compactor-for-paver-patio.webp`
+- **Alt text:** Plate compactor resting on a compacted gravel base next to a wheelbarrow, ready for paver installation
+- **Title:** The plate compactor you rent
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a gasoline plate compactor sitting on freshly compacted gray gravel inside a patio excavation, a wheelbarrow and shovel nearby, backyard setting, overcast even light, realistic, educational hardscape photo, no people --ar 3:2
+
+## Rubber Mulch vs Wood Mulch: Honest Pros, Cons and Costs
+
+**Page:** https://www.homegardenlot.com/rubber-mulch-vs-wood-mulch/ · **Upload to:** `site/images/rubber-mulch-vs-wood-mulch/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `rubber-mulch-vs-wood-mulch.webp`
+- **Alt text:** Two garden beds side by side, one with dark brown rubber mulch and one with shredded wood mulch
+- **Title:** Rubber mulch vs wood mulch
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Two adjacent suburban garden beds separated by a lawn edge, left bed covered in dark brown rubber mulch nuggets and right bed in shredded hardwood mulch, same shrubs in both, bright overcast daylight, 35mm lens, balanced composition, natural colors, editorial home-and-garden style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of two open bags and two handfuls on a wooden deck, one of dark rubber mulch pieces and one of shredded wood mulch, a tape measure and a small notepad with simple cost lines beside them, soft light, clean composition with negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Flat vector illustration of a balance scale with a pile of rubber mulch on one side and wood mulch on the other, small shrubs above, muted green and brown palette, white background, no text --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `rubber-mulch-vs-wood-mulch-pin.webp`
+- **Overlay text:** "Rubber vs Wood Mulch: What to Pick"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a tidy landscaped bed with dark mulch around a young shrub and a neat lawn edge, one handful of rubber mulch held in a gloved hand in the foreground, soft daylight, top third blurred green hedge with space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `rubber-mulch-close-up-texture.webp`
+- **Alt text:** Close-up of dark brown rubber mulch pieces next to shredded wood mulch for comparison
+- **Title:** Rubber and wood mulch up close
+- **Size:** 1200×800 (3:2
+- **Prompt:** Close-up macro photo of shredded dark brown rubber mulch pieces on the left meeting shredded wood mulch on the right on bare soil, consistent soft overcast light, realistic educational photo, no people --ar 3:2
+
+## Spring Garden Checklist: Month-by-Month To-Do List
+
+**Page:** https://www.homegardenlot.com/spring-garden-checklist/ · **Upload to:** `site/images/spring-garden-checklist/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `spring-garden-checklist.webp`
+- **Alt text:** Spring vegetable garden with freshly turned raised beds, seedlings in trays and blooming daffodils
+- **Title:** Spring garden checklist
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A suburban American backyard garden in early spring, freshly prepared raised beds with dark compost, a tray of young seedlings on a wooden bench, daffodils blooming along a fence, a wheelbarrow and a garden fork, soft morning light with a hint of mist, shallow depth of field, 35mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of spring gardening supplies on a wooden table, seed packets, a trowel, pruners, gloves, a small pot of seedlings, a soil thermometer and a handwritten checklist notepad, fresh greens and soft yellows, crisp detail, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a calendar-like garden scene with a sprouting seedling, a watering can, a sun, a soil thermometer and a rake, fresh green and yellow palette, white background, no text, no numbers, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `spring-garden-checklist-pin.webp`
+- **Overlay text:** "Spring Garden Checklist" + subline "What to do and when"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a tidy spring garden bed with young lettuce and peas climbing a trellis, a watering can and trowel at the edge, soft daylight, blooming tulips in the background, the top third a calm blurred green hedge with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `checking-soil-temperature-in-spring.webp`
+- **Alt text:** Soil thermometer inserted in a garden bed to check temperature before planting in spring
+- **Title:** Checking soil temperature in spring
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a metal soil thermometer pushed into a loose dark garden bed to a depth of about two inches, small seed packets and a trowel beside it, early spring light, realistic educational gardening photo, no people --ar 3:2
+
+## Square Foot Gardening Spacing Chart (Plants per Square)
+
+**Page:** https://www.homegardenlot.com/square-foot-gardening-spacing-chart/ · **Upload to:** `site/images/square-foot-gardening-spacing-chart/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `square-foot-gardening-spacing-chart.webp`
+- **Alt text:** Raised vegetable bed divided into a square-foot grid with lettuce, carrots, bush beans and a tomato in separate squares
+- **Title:** Square foot gardening spacing chart
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A wooden 4x8 raised garden bed in a sunny American backyard in early summer, a grid of pale wooden slats dividing the soil into 1-foot squares, each square planted with a different vegetable: dense carrot tops, leaf lettuce, bush beans, a staked tomato seedling, marigolds in one corner, soft morning light, 35mm lens, shallow depth of field, natural colors, editorial garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of a raised bed grid made of white string and wooden lath, each square labeled by a different crop's foliage, a tape measure, a pencil and a small notebook with a hand-drawn grid on the edge of the bed, bright diffused daylight, crisp detail, green and earth-brown palette, negative space on the left --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a square grid of garden squares seen from above, one square with 16 tiny dots, one with 9, one with 4 and one with a single large plant, soft green and brown palette, white background, no text, no numbers --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `square-foot-gardening-spacing-chart-pin.webp`
+- **Overlay text:** "How Many Plants Per Square Foot?" + subline "Free spacing chart"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a neat gridded raised vegetable bed seen at a slight angle, lush lettuce and carrot tops in tidy squares, a wooden trellis with young peas at the back, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `square-foot-garden-grid-1-4-9-16-plants.webp`
+- **Alt text:** Four garden squares showing 1, 4, 9 and 16 plants per square foot
+- **Title:** 1, 4, 9 and 16 plants per square foot
+- **Size:** 1200×800 (3:2
+- **Prompt:** Top-down photo of four adjacent one-foot garden squares in a raised bed: one with a single kale plant, one with four lettuce plants, one with nine bush bean seedlings and one with sixteen carrot seedlings, wooden dividers between them, soil lightly raked, soft overcast light, realistic educational garden photo, no people, no text --ar 3:2
+
+## Tomato Plant Spacing: How Far Apart to Plant Tomatoes
+
+**Page:** https://www.homegardenlot.com/tomato-plant-spacing/ · **Upload to:** `site/images/tomato-plant-spacing/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `tomato-plant-spacing.webp`
+- **Alt text:** Row of staked tomato plants spaced two feet apart in a backyard vegetable garden with a tape measure on the soil
+- **Title:** Tomato plant spacing
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A row of healthy staked tomato plants with ripening red and green fruit, spaced evenly about two feet apart in dark garden soil with straw mulch, tall wooden stakes and twine, a yellow tape measure lying on the soil between two plants, sunny American backyard in July, soft golden light, 35mm lens, shallow depth of field, natural colors, editorial style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of tomato seedlings in black nursery pots arranged on garden soil with a ruler and wooden stakes marking planting spots two feet apart, a hand trowel and a notepad, bright diffused daylight, crisp detail, red and green palette, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of three tomato plants shown in a row with double-ended arrows between them to suggest spacing, a stake and a cage in the background, simple soil strip, muted red and green palette, white background, no text, no numbers --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `tomato-plant-spacing-pin.webp`
+- **Overlay text:** "How Far Apart to Plant Tomatoes" + subline "Spacing chart"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of tall tomato plants on stakes with red fruit in a tidy garden row, mulched soil, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `tomato-cage-stake-sprawl-spacing-comparison.webp`
+- **Alt text:** Three tomato growing methods side by side: staked, caged and sprawling on the ground
+- **Title:** Staked, caged and sprawling tomato spacing
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of three tomato plants side by side in a garden: one tied to a tall wooden stake, one inside a round wire cage, and one sprawling over straw mulch, each with clear bare soil around it, soft overcast light, realistic educational garden photo, no people, no text --ar 3:2
+
+## Topsoil vs Garden Soil vs Potting Mix: Which to Use Where
+
+**Page:** https://www.homegardenlot.com/topsoil-vs-garden-soil-vs-potting-mix/ · **Upload to:** `site/images/topsoil-vs-garden-soil-vs-potting-mix/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `topsoil-vs-garden-soil-vs-potting-mix.webp`
+- **Alt text:** Three piles of topsoil, garden soil and potting mix on a potting bench with a trowel
+- **Title:** Topsoil vs garden soil vs potting mix
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Three small heaps on a wooden potting bench: coarse dark topsoil, crumbly dark garden soil with compost and light fluffy potting mix with white perlite, a trowel and terracotta pots behind, bright natural light from a garage door, 50mm lens, shallow depth of field, editorial gardening photo --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead lifestyle shot of three open bags with spilled soil in different textures on a driveway, a wheelbarrow, a shovel and a notepad beside them, soft afternoon light, earthy browns, empty space on the left --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Flat vector illustration of three containers: a wheelbarrow of soil, a raised bed section and a flower pot, each with a different brown texture pattern, muted green and brown palette, white background, no text --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `topsoil-vs-garden-soil-vs-potting-mix-pin.webp`
+- **Overlay text:** "Topsoil, Garden Soil or Potting Mix?"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of hands holding a handful of crumbly dark soil above a raised bed, a bag of potting mix and a terracotta pot in the lower third, soft daylight, top third blurred greenery with space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `topsoil-garden-soil-potting-mix-comparison.webp`
+- **Alt text:** Side-by-side handfuls of topsoil, garden soil and potting mix showing different textures
+- **Title:** Soil textures compared
+- **Size:** 1200×800 (3:2
+- **Prompt:** Close-up photo of three gloved hands side by side each holding a different soil: heavier brown topsoil, dark crumbly garden soil with compost and fluffy potting mix with perlite, overcast even light, realistic educational photo --ar 3:2
+
+## USDA Hardiness Zones Explained (and Why They Matter)
+
+**Page:** https://www.homegardenlot.com/usda-hardiness-zones-explained/ · **Upload to:** `site/images/usda-hardiness-zones-explained/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `usda-hardiness-zones-explained.webp`
+- **Alt text:** Plant tag held in a gardener's hand beside a nursery pot of perennials in a garden center
+- **Title:** USDA hardiness zones explained
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A close view of a plant label stuck in a nursery pot of purple coneflowers at an American garden center in spring, a blurred row of other potted perennials behind, soft morning light, 50mm lens, shallow depth of field, natural colors, no readable text on the label, editorial home-and-garden style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of a folded paper map without text, a thermometer, a small potted perennial, garden gloves, and a trowel on a wooden table, bright diffused daylight, crisp detail, green and blue palette, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a stylized map of the United States divided into soft bands of color from cool blue in the north to warm orange in the south, small plants in each band, white background, no text, no numbers --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `usda-hardiness-zones-explained-pin.webp`
+- **Overlay text:** "What's My Hardiness Zone?" + subline "Zones explained simply"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a gardener's hands holding a small potted perennial with a plain plant tag, a garden bed in the background, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `garden-microclimate-south-wall-warm-spot.webp`
+- **Alt text:** Sunny south-facing brick wall with tender plants growing in a warm garden microclimate
+- **Title:** A warm microclimate by a south wall
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a sunny south-facing brick wall in a suburban backyard with potted rosemary and a young fig tree growing at its base, early spring light, patches of frost-free soil, realistic educational garden photo, no people, no text --ar 3:2
+
+## Vegetable Garden Layout for Beginners: 3 Plans to Copy
+
+**Page:** https://www.homegardenlot.com/vegetable-garden-layout-for-beginners/ · **Upload to:** `site/images/vegetable-garden-layout-for-beginners/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `vegetable-garden-layout-for-beginners.webp`
+- **Alt text:** Backyard vegetable garden with two raised beds separated by a wide mulched path and a trellis at the north end
+- **Title:** Vegetable garden layout for beginners
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A tidy beginner vegetable garden in a sunny American backyard, two wooden raised beds separated by a straw-mulched path wide enough for a wheelbarrow, a bamboo trellis with young cucumbers at the north end, lettuce and carrots in front, a hose and watering can nearby, late spring morning light, 35mm lens, shallow depth of field, natural colors, editorial home-and-garden style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of a hand-drawn garden plan on graph paper with colored pencils, a tape measure, seed packets, string and wooden stakes on bare soil, warm daylight, crisp detail, earthy greens and browns, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a bird's-eye garden plan with two long rectangular beds, a central path, a compost bin in one corner and a hose bib on the side, soft green and brown palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `vegetable-garden-layout-for-beginners-pin.webp`
+- **Overlay text:** "Easy Vegetable Garden Layouts" + subline "3 plans you can copy"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a neat backyard vegetable garden seen from the end of a mulched path between two raised beds full of greens and tomatoes, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `vegetable-garden-path-width-between-beds.webp`
+- **Alt text:** Two raised beds with a three-foot path between them wide enough for a wheelbarrow
+- **Title:** Path width between raised beds
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a straw-mulched path about three feet wide between two wooden raised vegetable beds, a wheelbarrow parked on the path and a tape measure stretched across it, soft overcast light, realistic educational garden photo, no people, no text --ar 3:2
 
 ## What R-Value Insulation Do I Need? Attic, Walls and Floors by Zone
 
@@ -1987,6 +2887,36 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1200×800 (3:2
 - **Prompt:** Close-up photo of evenly spaced white and green slow-release fertilizer granules resting between short, healthy green grass blades, soft overcast light, shallow depth of field, realistic educational garden photo, no people, no text --ar 3:2
 
+## When to Mulch: Best Time in Spring and Fall
+
+**Page:** https://www.homegardenlot.com/when-to-mulch/ · **Upload to:** `site/images/when-to-mulch/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `when-to-mulch.webp`
+- **Alt text:** Gardener spreading fresh shredded mulch around spring perennials in a suburban garden bed
+- **Title:** When to mulch
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Gardener in work gloves spreading fresh dark shredded mulch with a rake around emerging spring perennials and tulips in a suburban front-yard bed, wheelbarrow beside, soft morning light, crisp new green growth, 35mm lens, natural colors, editorial gardening photo --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead lifestyle shot of two garden beds side by side, left with bare spring soil and new shoots, right freshly mulched, a soil thermometer stuck in the ground between them, garden gloves and a trowel at the edge, soft light, earthy palette --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Flat vector calendar-style illustration with a spring flower on the left and a snow-dusted shrub on the right, a thermometer in the center, brown mulch layer under each plant, muted greens and browns, white background, no text --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `when-to-mulch-pin.webp`
+- **Overlay text:** "When Should You Mulch?"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a freshly mulched spring flower border with blooming daffodils and dark brown mulch, a hand rake leaning against a wheelbarrow in the lower third, soft daylight, top third blurred green lawn with space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `soil-thermometer-spring-mulch.webp`
+- **Alt text:** Soil thermometer in a garden bed checking soil temperature before mulching
+- **Title:** Checking soil temperature before mulching
+- **Size:** 1200×800 (3:2
+- **Prompt:** Close-up photo of a digital soil thermometer pushed into dark garden soil among small green spring perennial shoots, bare soil around it, overcast even light, realistic educational photo, no people --ar 3:2
+
 ## When to Overseed Your Lawn (and How to Do It Right)
 
 **Page:** https://www.homegardenlot.com/when-to-overseed-lawn/ · **Upload to:** `site/images/when-to-overseed-lawn/`
@@ -2017,6 +2947,66 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1200×800 (3:2
 - **Prompt:** Eye-level photo of a walk-behind slit seeder machine on a suburban lawn with visible shallow grooves in the turf behind it, overcast even light, realistic educational lawn-care photo, no brand names, no text, no people --ar 3:2
 
+## When to Plant Carrots: Spring and Fall Sowing Dates by Zone
+
+**Page:** https://www.homegardenlot.com/when-to-plant-carrots/ · **Upload to:** `site/images/when-to-plant-carrots/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `when-to-plant-carrots.webp`
+- **Alt text:** Freshly pulled orange carrots with feathery green tops resting on dark soil in a home vegetable garden
+- **Title:** When to plant carrots
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A bunch of freshly pulled orange carrots with feathery green tops lying across loose dark garden soil beside a row of young carrot seedlings in a backyard raised bed, a hand fork resting nearby, early morning light, shallow depth of field, 50mm lens, natural colors, crisp detail, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay on a rustic wooden table of a small dish of tiny carrot seeds, a handful of orange and purple carrots with greens, a wooden ruler, a soil thermometer and a hand trowel, soft window light, warm earthy tones with orange accents, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a cross-section of loose garden soil showing carrot roots at three depths, tiny seedlings at the surface, a thermometer icon beside the soil and a sun and snowflake motif at the top corners, muted orange, green and brown palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `when-to-plant-carrots-pin.webp`
+- **Overlay text:** "When to Plant Carrots in Your Zone" + subline "Spring and fall dates"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a neat backyard garden row of feathery carrot tops with a few orange carrot shoulders showing above dark soil, a wooden-handled trowel in the foreground at the bottom of the frame, soft daylight, the top third a calm blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `thinning-carrot-seedlings-two-inches.webp`
+- **Alt text:** Thinned carrot seedlings spaced about two inches apart in a row of loose garden soil
+- **Title:** Thinning carrot seedlings
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level close-up photo of a row of tiny carrot seedlings in loose dark soil, thinned to even spacing of about two inches with a few pulled seedlings beside the row, a ruler laid next to the row, soft overcast light, realistic educational gardening photo, no people --ar 3:2
+
+## When to Plant Cucumbers: Soil Temperature and Dates by Zone
+
+**Page:** https://www.homegardenlot.com/when-to-plant-cucumbers/ · **Upload to:** `site/images/when-to-plant-cucumbers/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `when-to-plant-cucumbers.webp`
+- **Alt text:** Young cucumber seedlings with true leaves growing up a wire trellis in a sunny raised vegetable bed
+- **Title:** When to plant cucumbers
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Young cucumber seedlings with two or three true leaves climbing a green wire trellis in a wooden raised bed of dark, freshly watered soil in an American backyard in late May, tendrils just starting to curl around the wire, a few yellow flowers on an older vine in the background, warm morning sun, 35mm lens, shallow depth of field, natural colors, home-gardening magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of hands pressing cucumber seeds one inch deep into a mounded hill of dark soil, a soil thermometer standing in the ground beside it, a seed packet-free paper envelope and a small trowel nearby, warm late-spring light, earthy browns and fresh greens, clean composition with negative space on the left --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a cucumber seedling growing up a trellis beside a thermometer-shaped gauge shown with a green zone, small sun and cloud icons, soil cross-section at the bottom, muted green and cream palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `when-to-plant-cucumbers-pin.webp`
+- **Overlay text:** "When to Plant Cucumbers" + subline "Dates for zones 3–10"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a healthy cucumber vine loaded with dark green cucumbers climbing a trellis in a sunny backyard garden, green leaves and yellow flowers, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `cucumber-seeds-planted-in-hill.webp`
+- **Alt text:** Cucumber seeds being planted one inch deep in a raised mound of soil with a trellis behind it
+- **Title:** Planting cucumber seeds in a hill
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a low mound of loose dark garden soil with four cucumber seeds pressed one inch deep, a gloved hand and a small trowel at the edge, a sturdy A-frame trellis behind it, bright overcast light, realistic educational gardening photo, no faces --ar 3:2
+
 ## When to Plant Garlic: Fall Planting Dates by USDA Zone
 
 **Page:** https://www.homegardenlot.com/when-to-plant-garlic/ · **Upload to:** `site/images/when-to-plant-garlic/`
@@ -2046,6 +3036,306 @@ never presented as your own results (our Disclaimer promises this).
 - **Title:** Garlic clove depth and spacing
 - **Size:** 1200×800 (3:2
 - **Prompt:** Top-down photo of a raised bed with garlic cloves marked in a neat grid about 6 inches apart, a ruler laid between rows, one clove shown planted 2 inches deep in a trench cross-section at the edge, soft overcast light, realistic educational garden photo, no people, no text --ar 3:2
+
+## When to Plant Green Beans: Dates and Succession Sowing
+
+**Page:** https://www.homegardenlot.com/when-to-plant-green-beans/ · **Upload to:** `site/images/when-to-plant-green-beans/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `when-to-plant-green-beans.webp`
+- **Alt text:** Rows of young bush green bean plants with trifoliate leaves growing in a sunny vegetable garden bed
+- **Title:** When to plant green beans
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Two neat rows of young bush green bean plants with bright green trifoliate leaves and a few small flowers, growing in dark loamy soil in a sunny American backyard vegetable garden in early summer, a wooden stake with a string line at the end of the row, straw mulch between the rows, soft morning light, 35mm lens, shallow depth of field, natural colors, editorial home-and-garden style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of a gardener's hands pressing bean seeds one inch deep into a shallow furrow, a small pile of speckled bean seeds in a palm, a soil thermometer standing in the bed beside a seed packet, warm midday light, earthy browns and fresh greens, clean composition with negative space on the left --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a bean plant life cycle in four stages: seed in soil, seedling with two leaves, flowering plant, plant with hanging green bean pods, a small sun and thermometer motif at the side, muted green and brown palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `when-to-plant-green-beans-pin.webp`
+- **Overlay text:** "When to Plant Green Beans" + subline "Dates by zone + succession sowing"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a wooden harvest basket full of fresh green beans resting on a raised bed edge with a bean trellis of climbing vines behind it, soft daylight, the top third of the image a calm blurred green garden with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `pole-bean-teepee-trellis-garden.webp`
+- **Alt text:** Pole bean vines climbing a bamboo teepee trellis in a backyard vegetable garden
+- **Title:** Pole beans on a teepee trellis
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a bamboo teepee trellis about six feet tall in a backyard raised bed, covered with climbing pole bean vines with green pods hanging inside, mulched soil at the base, a few marigolds nearby, bright overcast light, realistic educational gardening photo, no people --ar 3:2
+
+## When to Plant Onions: Sets, Seeds and Day Length by Zone
+
+**Page:** https://www.homegardenlot.com/when-to-plant-onions/ · **Upload to:** `site/images/when-to-plant-onions/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `when-to-plant-onions.webp`
+- **Alt text:** Rows of young green onion seedlings and small onion sets planted in a raised garden bed in early spring
+- **Title:** When to plant onions
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Neat rows of young onion plants with slender green tops, spaced four inches apart in dark loose soil of a wooden raised bed in an American backyard in early spring, a handful of small yellow onion sets resting on the bed edge, a hand trowel and string line nearby, soft overcast morning light, shallow depth of field, 35mm lens, natural colors, editorial home-and-garden style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay on a weathered wooden table of three ways to start onions: a paper bag of small onion sets, a tray of pencil-thick onion transplants with roots showing, and a small dish of black onion seeds, with a wooden ruler, garden twine and a trowel, soft natural window light, earthy browns and fresh greens, clean negative space on the left --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of three onion growth stages side by side in cross-section soil: a tiny set just planted, a green-topped plant with a swelling bulb, and a mature onion with fallen tops, a sun icon growing longer across the three panels, muted green, gold and brown palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `when-to-plant-onions-pin.webp`
+- **Overlay text:** "When to Plant Onions in Your Zone" + subline "Sets, seeds and day length"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a freshly weeded garden row with evenly spaced young onion plants in rich dark soil, a few golden onion bulbs and a trowel in the foreground at the bottom of the frame, soft daylight, the top third a calm blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `planting-onion-sets-one-inch-deep.webp`
+- **Alt text:** Hands pressing a small onion set root-end down into loose garden soil with the tip just showing
+- **Title:** Planting an onion set at the right depth
+- **Size:** 1200×800 (3:2
+- **Prompt:** Close-up eye-level photo of gloved hands pushing a small yellow onion set, pointed tip up, into loose dark garden soil so only the tip shows, a row of identical sets spaced four inches apart behind it, a ruler laid beside the row, soft diffuse daylight, realistic educational gardening photo, no faces --ar 3:2
+
+## When to Plant Potatoes: Soil Temperature and Dates by Zone
+
+**Page:** https://www.homegardenlot.com/when-to-plant-potatoes/ · **Upload to:** `site/images/when-to-plant-potatoes/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `when-to-plant-potatoes.webp`
+- **Alt text:** Seed potato pieces with sprouting eyes placed in a freshly dug trench in early spring, showing when to plant potatoes
+- **Title:** When to plant potatoes
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Seed potato pieces with short pink-purple sprouts set cut-side down in a freshly dug 4-inch trench in a US vegetable garden in early spring, damp dark soil, a garden hoe and a bucket of more seed potatoes beside the row, cool overcast light, shallow depth of field, 35mm lens, natural colors, editorial home-and-garden style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of cut seed potatoes on a wooden tray, a soil thermometer, a small trowel, work gloves and a paper calendar, cool morning light, earthy browns and soft greens, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a cross-section of soil with a trench, a seed potato with sprouts, a mounded hill with leafy plant above and tubers below, muted brown and green palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `when-to-plant-potatoes-pin.webp`
+- **Overlay text:** "When to Plant Potatoes in Your Zone" + subline "Soil temp and dates"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of hands holding freshly dug red and gold potatoes over a wooden crate in a sunny garden, soil-dusted tubers, the top third a soft blurred green garden with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `hilling-potato-plants-with-soil.webp`
+- **Alt text:** Gardener mounding soil around young potato plants to hill the row
+- **Title:** Hilling potato plants
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a garden row of young potato plants about 8 inches tall with soil being mounded up around the stems using a hoe, dark loose soil, neat spacing, early summer light, realistic educational gardening photo, no faces --ar 3:2
+
+## When to Plant Pumpkins for a Halloween Harvest (By Zone)
+
+**Page:** https://www.homegardenlot.com/when-to-plant-pumpkins/ · **Upload to:** `site/images/when-to-plant-pumpkins/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `when-to-plant-pumpkins.webp`
+- **Alt text:** Ripe orange pumpkins on a sprawling vine in a backyard garden in early autumn
+- **Title:** When to plant pumpkins
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Several ripe orange pumpkins of different sizes resting on dry straw among wide green and yellowing pumpkin leaves in a US backyard vegetable garden, low golden early-October sunlight, a wooden fence and a red barn-style shed softly blurred behind, dew on the leaves, shallow depth of field, 35mm lens, warm natural colors, editorial autumn home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of pumpkin seeds, a small seed packet without readable text, a wooden ruler, a soil thermometer pushed into dark soil, and a trowel arranged on a garden bed in late spring, bright natural light, earthy browns and fresh greens, clean composition with negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a pumpkin growth timeline: a seed in soil, a young seedling, a spreading vine with yellow flowers, and a ripe orange pumpkin, arranged left to right along a curved path with a small sun and a crescent moon at the ends, muted orange and green palette, white background, no text --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `when-to-plant-pumpkins-pin.webp`
+- **Overlay text:** "When to Plant Pumpkins for Halloween" + subline "Dates by zone"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a neat stack of orange pumpkins and a small white pumpkin on a rustic wooden porch step with autumn leaves, soft daylight, the top third of the image a calm blurred warm-toned background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `pumpkin-seeds-planted-in-hill.webp`
+- **Alt text:** Pumpkin seeds being planted one inch deep in a low mound of soil in a garden hill
+- **Title:** Planting pumpkin seeds in a hill
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of a gardener's hand pressing three large pumpkin seeds one inch deep into a low circular mound of dark, loose soil mixed with compost in a sunny garden bed, a soil thermometer standing in the mound, dry straw mulch nearby, late-spring light, realistic, educational gardening photo, no faces --ar 3:2
+
+## When to Plant Strawberries: Spring vs Fall Dates by Zone
+
+**Page:** https://www.homegardenlot.com/when-to-plant-strawberries/ · **Upload to:** `site/images/when-to-plant-strawberries/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `when-to-plant-strawberries.webp`
+- **Alt text:** Bare-root strawberry plants with pale roots set in a freshly prepared raised bed in early spring
+- **Title:** When to plant strawberries
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Close-up of a gardener's gloved hands setting a bare-root strawberry plant with long pale roots into a freshly dug hole in a raised garden bed of dark loamy soil, a row of small green crowns already planted behind it, a wooden trowel and a bundle of dormant bare-root plants on the bed edge, cool early-spring morning light, backyard in the US Midwest, shallow depth of field, 50mm lens, natural colors, editorial gardening magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of a 4x8 raised bed marked out on a 12-inch grid with string, young strawberry plants evenly spaced in the grid, a bucket of water with bare-root crowns soaking beside it, a hand trowel and a bag of compost, soft overcast light, earthy browns and fresh greens, clean composition with negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a strawberry plant in cross-section showing the crown at soil level with roots spread below, one side in spring bloom and the other side with ripe red berries, small calendar-style sun and snowflake motifs in the corners, muted green and red palette, white background, no text --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `when-to-plant-strawberries-pin.webp`
+- **Overlay text:** "When to Plant Strawberries" + subline "Spring or fall? Dates by zone"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a sunny raised bed of healthy strawberry plants in white blossom with a few ripe red berries under mulch of golden straw, a small wooden basket at the bottom of the frame, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `strawberry-crown-planting-depth.webp`
+- **Alt text:** Strawberry plant set with the crown level with the soil surface, roots spread down and the growing point above ground
+- **Title:** Strawberry crown at the right depth
+- **Size:** 1200×800 (3:2
+- **Prompt:** Side cutaway-style illustration of three strawberry plants in soil: left planted too deep with the crown buried, middle planted correctly with the crown exactly at soil level and roots fanned down, right planted too shallow with roots exposed, clean educational look, soft green and brown palette, no text, no arrows with words --ar 3:2
+
+## When to Plant Tomatoes: Dates by Zone and Last Frost
+
+**Page:** https://www.homegardenlot.com/when-to-plant-tomatoes/ · **Upload to:** `site/images/when-to-plant-tomatoes/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `when-to-plant-tomatoes.webp`
+- **Alt text:** Young tomato transplants with sturdy stems planted in a sunny raised bed, showing when to plant tomatoes in spring
+- **Title:** When to plant tomatoes
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Six healthy tomato transplants about 10 inches tall freshly planted in a sunny cedar raised bed in a US backyard in late spring, dark crumbly soil, a few wire cages stacked beside the bed, a watering can on the grass, soft morning light, shallow depth of field, 35mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of gardening gloves, a soil thermometer pushed into dark soil, three small tomato seedlings in biodegradable pots, a trowel and a paper calendar with a circled date, warm light, earthy browns and fresh greens, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a tomato seedling with a bright red tomato growing beside a simple thermometer and a sun, soil cross-section below, muted green and red palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `when-to-plant-tomatoes-pin.webp`
+- **Overlay text:** "When to Plant Tomatoes in Your Zone" + subline "Dates by last frost"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a tall staked tomato plant with ripening red and green fruit in a sunny backyard garden bed, mulch around the base, the top third a soft blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `planting-tomato-deep-buried-stem.webp`
+- **Alt text:** Tomato seedling laid in a trench with the lower stem buried deep and only the top leaves above the soil
+- **Title:** Burying a tomato stem when planting
+- **Size:** 1200×800 (3:2
+- **Prompt:** Close-up eye-level photo of gloved hands placing a leggy tomato seedling into a deep planting hole, the lower two thirds of the stem below soil level and the leafy top above, dark garden soil, raised bed edge in soft focus, natural daylight, realistic educational gardening photo, no faces --ar 3:2
+
+## When to Plant Watermelon: Dates by Zone and Soil Temp
+
+**Page:** https://www.homegardenlot.com/when-to-plant-watermelon/ · **Upload to:** `site/images/when-to-plant-watermelon/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `when-to-plant-watermelon.webp`
+- **Alt text:** Young watermelon transplants planted in mounded rows covered with black plastic mulch in a sunny garden
+- **Title:** When to plant watermelon
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Young watermelon transplants with lobed green leaves growing through round holes in black plastic mulch on low raised rows in a sunny American backyard garden in late May, drip tape visible along the row, bright blue sky, 35mm lens, shallow depth of field, natural colors, home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead view of hands setting a small watermelon seedling in a pot into a planting hole, a digital soil thermometer reading beside it, a trowel and a coiled drip line, warm afternoon light, rich browns and fresh greens, clean composition with negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a watermelon vine spreading across a mounded garden bed, a sun icon and a thermometer gauge showing a warm zone, a small seedling next to a full-grown melon, muted green and coral palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `when-to-plant-watermelon-pin.webp`
+- **Overlay text:** "When to Plant Watermelon" + subline "Dates for zones 3–10"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a ripe striped watermelon resting on straw mulch among green vines in a sunny backyard garden, golden hour light, the top third of the image a soft blurred green background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `watermelon-transplants-black-plastic.webp`
+- **Alt text:** Watermelon seedlings transplanted through black plastic mulch to warm the soil in spring
+- **Title:** Watermelon transplants on black plastic
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of two small watermelon seedlings planted 3 feet apart through slits in black plastic mulch laid over a low mound of soil, drip tape along the bed, bright overcast light, realistic educational gardening photo, no people --ar 3:2
+
+## When to Start Seeds Indoors: Calendar by Last Frost Date
+
+**Page:** https://www.homegardenlot.com/when-to-start-seeds-indoors/ · **Upload to:** `site/images/when-to-start-seeds-indoors/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `when-to-start-seeds-indoors.webp`
+- **Alt text:** Trays of tomato and pepper seedlings under a grow light on a shelf with a calendar nearby
+- **Title:** When to start seeds indoors
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** Plastic seed-starting trays with healthy green tomato and pepper seedlings under a white LED grow light on a wire shelf in a home garage in late winter, handwritten plant labels in the cells, a spray bottle and a small fan nearby, soft light, 35mm lens, shallow depth of field, natural colors, editorial home-and-garden style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of seed packets, a seed-starting tray with peat-free mix, a wall calendar with circled dates, a pencil and a heat mat on a wooden table, bright diffused daylight, crisp detail, green and earth-brown palette, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a timeline of seedling growth from seed to sprout to transplant, set on a window shelf with a small grow light above, snow outside the window turning to spring blossoms, soft green palette, white background, no text --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `when-to-start-seeds-indoors-pin.webp`
+- **Overlay text:** "When to Start Seeds Indoors" + subline "Dates by frost date"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of rows of small green seedlings in a tray under a grow light, a handwritten label stick in each cell, soft light, the top third of the image a calm blurred neutral background with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `hardening-off-seedlings-outdoors.webp`
+- **Alt text:** Tomato seedlings in trays set outdoors on a porch to harden off before transplanting
+- **Title:** Hardening off seedlings
+- **Size:** 1200×800 (3:2
+- **Prompt:** Eye-level photo of trays of sturdy tomato and pepper seedlings on a shaded porch step in spring, dappled morning light, a watering can and a small label stake nearby, realistic educational garden photo, no people, no text --ar 3:2
+
+## Winter Houseplant Care: Light, Water and Humidity Fixes
+
+**Page:** https://www.homegardenlot.com/winter-houseplant-care/ · **Upload to:** `site/images/winter-houseplant-care/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `winter-houseplant-care.webp`
+- **Alt text:** Houseplants grouped by a bright south-facing window on a winter day with snow outside
+- **Title:** Winter houseplant care
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A cozy American living room on a snowy winter day with a group of healthy houseplants, a snake plant, a pothos and a rubber plant, clustered by a bright south-facing window, a pebble tray with water in front of one pot, a small watering can on the sill, soft diffused daylight through sheer curtain, 35mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of winter houseplant care tools on a wooden table, a small watering can, a spray bottle, a soft cloth for dusting leaves, a moisture meter, a pebble tray and a small potted succulent, warm neutral tones with fresh greens, crisp detail, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a window with a low winter sun, a potted plant on the sill, a small thermometer and water droplet icons, a subtle snowflake outside the window, muted green, blue and cream palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `winter-houseplant-care-pin.webp`
+- **Overlay text:** "Winter Houseplant Care: 5 Fixes" + subline "Light, water, humidity"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a bright window shelf in winter with several healthy houseplants in simple pots, a snowy backyard visible outside, a small humidifier in the corner, soft daylight, the top third a calm blurred white curtain with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `checking-houseplant-soil-moisture-finger-test.webp`
+- **Alt text:** Finger pushed into houseplant potting mix to check dryness before watering
+- **Title:** Checking soil moisture with a finger
+- **Size:** 1200×800 (3:2
+- **Prompt:** Close-up eye-level photo of a finger pushed two inches into the potting mix of a terracotta pot to check moisture, a pothos plant above and a sunny winter window blurred behind, soft natural light, realistic educational plant care photo, no face visible --ar 3:2
+
+## Winter Pruning Guide: What to Prune and What to Leave
+
+**Page:** https://www.homegardenlot.com/winter-pruning-guide/ · **Upload to:** `site/images/winter-pruning-guide/`
+
+### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
+
+- **Filename:** `winter-pruning-guide.webp`
+- **Alt text:** Gardener pruning a dormant apple tree branch with bypass pruners on a cold winter day
+- **Title:** Winter pruning guide
+- **Size:** 1200×675 (16:9
+- **Prompt A (photorealistic):** A gardener in work gloves and a canvas jacket making a clean cut on a dormant apple tree branch with bypass loppers in a suburban backyard orchard, bare branches against a pale winter sky, a light dusting of snow on the ground, soft overcast light, 50mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
+- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of winter pruning tools on a weathered wooden table, bypass pruners, a folding pruning saw, loppers, a sharpening stone, a spray bottle of rubbing alcohol and a few cut twigs, cool gray and warm wood tones, crisp detail, negative space on the right --ar 16:9
+- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a bare deciduous tree with dotted lines showing correct pruning cuts, a pair of pruners, small snowflakes and a branch with a bud, muted blue-gray, brown and green palette, white background, no text, no labels --ar 16:9
+- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
+
+### Pinterest pin (upload to Pinterest, not the site) · 
+
+- **Filename:** `winter-pruning-guide-pin.webp`
+- **Overlay text:** "Winter Pruning: Prune or Wait?" + subline "Trees, shrubs and fruit"
+- **Size:** 1000×1500 (2:3
+- **Prompt:** Vertical photo of a bare fruit tree and a rose bush in a snowy backyard with a pair of red-handled bypass pruners resting on a fence post in the foreground, soft winter light, the top third a calm pale sky with empty space for text --ar 2:3
+
+### Inline image · ⬜ to do
+
+- **Filename:** `correct-pruning-cut-above-bud.webp`
+- **Alt text:** Correct pruning cut made at an angle about a quarter inch above an outward-facing bud
+- **Title:** Correct pruning cut above a bud
+- **Size:** 1200×800 (3:2
+- **Prompt:** Close-up macro photo of a woody stem with a clean angled cut about a quarter inch above an outward-facing bud, a bypass pruner blade just visible at the edge of the frame, blurred winter garden background, soft natural light, realistic educational gardening photo, no people --ar 3:2
 
 ## How to Get Rid of Flies in the House: 8 Methods That Work
 
