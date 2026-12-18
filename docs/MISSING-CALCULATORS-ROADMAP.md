@@ -11,6 +11,7 @@ The five "priority" calculators in the brief are already covered:
 | Stud | ✅ Live (garden-calc) | `/stud-calculator/` |
 | Baseboard | ✅ Live (garden-calc) | `/baseboard-calculator/` |
 | Exterior paint | ✅ Live (garden-calc) | `/exterior-paint-calculator/` |
+| Interior paint | ✅ Live (garden-calc) | `/paint-calculator/` |
 | Sand | ✅ Live (garden-calc) | `/sand-calculator/` |
 | Compost | ✅ **New in this change** (this repo) | `/compost-calculator/` |
 
@@ -32,7 +33,7 @@ Each is built in **tbbcom/garden-calc** (same engine as the other 60 tools: page
 
 | # | Calculator | Why now | Effort | Expected outcome |
 |---|---|---|---|---|
-| 1 | **Interior paint calculator** (`/paint-calculator/`: rooms, walls minus doors/windows, ceilings, coats, gallons + quarts, cabinets mode) | Brand-dominated head term (49.5k, see "Skip"), but the long tail ("how much paint for a 12x12 room", "how many gallons of paint for a bedroom") is winnable, and it fixes the most-visited Home & DIY guide's dead end | ½ day: `coating.js` already has the exterior math | Guide → tool click-through 10–20%; AdSense RPM on DIY pages is 2–3× garden pages |
+| 1 | ✅ **Built Dec 2026.** **Interior paint calculator** (`/paint-calculator/`: rooms, walls minus doors/windows, ceilings, primer, trim, coats, gallons + quarts + pails; cabinets mode still open) | Brand-dominated head term (49.5k, see "Skip"), but the long tail ("how much paint for a 12x12 room", "how many gallons of paint for a bedroom") is winnable, and it fixes the most-visited Home & DIY guide's dead end | ½ day: `coating.js` already has the exterior math | Guide → tool click-through 10–20%; AdSense RPM on DIY pages is 2–3× garden pages |
 | 2 | **Fence picket + rail add-on / privacy fence cost** | Extends the live fence calculator (12.1k, CPC $4.48) into "cost to build a fence" queries | ½ day | Higher-CPC pageviews within 60–90 days |
 | 3 | **Insulation calculator** (R-value by zone → inches → batts/bags) | Completes the R-value guide; Lowe's holds #1 so treat it as a guide companion, not a ranking bet | 1 day | Keeps users on site; supports the HVAC cluster (BTU, mini-split) |
 | 4 | **Seed starting calendar by frost date** (count back weeks from the user's last frost) | Reuses frost data; perfect Jan–Mar seasonal timing; pairs with the frost reminder sign-up | 1 day | Email sign-ups (the reminder form) + spring traffic spike |
