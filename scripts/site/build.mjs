@@ -129,7 +129,8 @@ const UI_CSS2 = `.hgl-units{display:inline-flex;align-items:center;gap:2px;paddi
 .hgl-units__opt{padding:6px 9px;border-radius:999px}
 html:not([data-units=metric]) .hgl-units__opt--us,html[data-units=metric] .hgl-units__opt--m{background:var(--hgl-green,#247b49);color:#fff}
 .hgl-header__bar>.hgl-units{order:4}
-@media (max-width:900px){.hgl-header__bar>.hgl-units{order:1;margin-left:auto}.hgl-header__bar>.hgl-nav__toggle{order:1;margin-left:8px}}
+@media (max-width:900px){.hgl-header__bar{gap:8px}.hgl-header__bar>.hgl-units{order:1;margin-left:auto;font-size:.74rem;min-height:34px}.hgl-units__opt{padding:5px 7px}.hgl-header__bar>.hgl-nav__toggle{order:1;margin-left:0;flex:none;width:44px}.hgl-brand-wrap{min-width:0;flex:0 1 auto}.hgl-brand__logo{height:auto;width:clamp(104px,38vw,164px);max-height:40px;object-fit:contain}}
+@media (max-width:340px){.hgl-units__opt--m{font-size:0}.hgl-units__opt--m::after{content:'m';font-size:.74rem}}
 @media (min-width:901px){.hgl-header__bar{gap:12px}.hgl-header .hgl-header__bar>.hgl-search .hgl-search__input{width:104px}.hgl-units{font-size:.74rem;min-height:32px}.hgl-units__opt{padding:5px 7px}.hgl-nav__list{flex-wrap:nowrap}.hgl-nav__link{white-space:nowrap}}
 .hgl-u__m,.hgl-u__live{display:none}
 html[data-units=metric] .hgl-u__m{display:inline;color:var(--hgl-muted,#5c5c66)}
@@ -139,7 +140,7 @@ html[data-units=metric] .hgl-u__live{display:block;font-size:.85rem;font-weight:
 .hgl-quick{margin:18px 0 0}
 .hgl-quick__title{margin:0 0 8px;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--hgl-muted,#71717a)}
 .hgl-quick__grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-@media (min-width:700px){.hgl-quick__grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:700px){.hgl-quick__grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hgl-quick--home .hgl-quick__grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .hgl-quick__link{display:flex;align-items:center;gap:10px;min-height:56px;padding:10px 12px;border-radius:var(--hgl-radius,.5rem);background:var(--hgl-surface,#fff);border:1px solid var(--hgl-line,#e4e4e7);text-decoration:none;color:var(--hgl-text,#09090b);font-weight:700;font-size:.92rem;line-height:1.25;box-shadow:var(--hgl-shadow)}
 .hgl-quick__link:hover{border-color:var(--hgl-green,#247b49);color:var(--hgl-green,#247b49)}
 .hgl-quick__icon{font-size:1.35rem;line-height:1;flex:none}
@@ -250,6 +251,7 @@ const TOOL_LINKS = [
 const HOME_TOOLS = [
   ['/frost-dates/', 'Frost Dates by ZIP'], ['/p/planting-calendar.html', 'Planting Calendar by ZIP'], ['/p/soil-calculator.html', 'Soil Calculator'],
   ['/p/mulch-calculator.html', 'Mulch Calculator'], ['/raised-bed-soil-calculator/', 'Raised Bed Soil Calculator'], ['/p/garden-calculator.html', 'All-in-One Garden Calculator'],
+  ['/paint-calculator/', 'Paint Calculator'], ['/gravel-calculator/', 'Gravel Calculator'],
 ];
 
 function gtmHead() {
@@ -703,7 +705,7 @@ const TOOL_RE = /href="(\/[a-z0-9-]+-calculator\/|\/p\/[a-z0-9-]+-(?:calculator|
 // Guides whose matching calculator isn't linked in the text yet.
 const TOOL_FOR = { 'peel-and-stick-wallpaper-renters-guide': '/wallpaper-calculator/', 'how-much-compost-do-i-need': '/compost-calculator/',
   'how-much-paint-do-i-need': '/paint-calculator/' };
-const TOOL_ICON = [[/frost|calendar|zone/, '🌡️'], [/mulch|compost|soil|topsoil|potting/, '🪴'], [/raised-bed|garden-calc|plant-spacing/, '🥕'], [/gravel|sand|paver|concrete|brick|block|wall/, '🧱'],
+const TOOL_ICON = [[/calendar/, '📅'], [/frost|zone/, '🌡️'], [/mulch|compost|soil|topsoil|potting/, '🪴'], [/raised-bed|garden-calc|plant-spacing/, '🥕'], [/gravel|sand|paver|concrete|brick|block|wall/, '🧱'],
   [/lawn|grass|sod|fertilizer|seed|irrigation/, '🌱'], [/paint|stain|wallpaper/, '🎨'], [/stud|deck|board|joist|rafter|stair|fence|baseboard/, '🪚'], [/floor|tile|carpet|drywall|countertop/, '📐'], [/pool/, '🏊'], [/btu|mini-split/, '❄️'], [/./, '🧮']];
 const toolIcon = (u) => TOOL_ICON.find(([re]) => re.test(u))[1];
 const TOOL_TITLE = {};
@@ -1043,7 +1045,7 @@ async function main() {
   <h2 class="hgl-hero__title">Grow more. Fix smarter. Spend less.</h2>
   <p class="hgl-hero__lead">Step-by-step guides and free calculators for vegetable gardens, lawns, landscaping and DIY home improvement — written for real homeowners.</p>
   <ul class="hgl-trust" aria-label="Why trust our numbers"><li>Formulas checked against US &amp; UK university extension guidance</li><li>Free, no sign-up</li><li>US &amp; metric units</li></ul>
-  ${quickTools(HOME_TOOLS.filter(([u]) => toolExists(u)), 'Most-used calculators')}
+  ${quickTools(HOME_TOOLS.filter(([u]) => toolExists(u)), 'Most-used calculators', 'hgl-quick hgl-quick--home')}
   <ul class="hgl-pills" aria-label="Browse topics">${liveHubs().map(([s, n]) => `<li><a class="hgl-chip" href="/category/${s}/">${esc(n)}</a></li>`).join('')}<li><a class="hgl-chip" href="/tools/">All Calculators</a></li></ul>
 </div></section>`;
   await write('index.html', listPage({ url: '/', title: `${BRAND}: Garden & Home Improvement Guides`, h1: BRAND, desc: 'Practical guides and free calculators for growing food, garden design, pest control and DIY home improvement, researched against university extension sources.', posts: POSTS.slice(0, 13), isHome: true, hero }));
