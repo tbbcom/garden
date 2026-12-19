@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 184 uploaded · 6 to do
+**Status:** 190 uploaded · 0 to do
 
 ## Bagged vs Bulk Mulch: Cost, Quality and When Each Wins
 
@@ -3179,7 +3179,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a sunny raised bed of healthy strawberry plants in white blossom with a few ripe red berries under mulch of golden straw, a small wooden basket at the bottom of the frame, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `strawberry-crown-planting-depth.webp`
 - **Alt text:** Strawberry plant set with the crown level with the soil surface, roots spread down and the growing point above ground
@@ -3209,7 +3209,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a tall staked tomato plant with ripening red and green fruit in a sunny backyard garden bed, mulch around the base, the top third a soft blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `planting-tomato-deep-buried-stem.webp`
 - **Alt text:** Tomato seedling laid in a trench with the lower stem buried deep and only the top leaves above the soil
@@ -3239,7 +3239,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a ripe striped watermelon resting on straw mulch among green vines in a sunny backyard garden, golden hour light, the top third of the image a soft blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `watermelon-transplants-black-plastic.webp`
 - **Alt text:** Watermelon seedlings transplanted through black plastic mulch to warm the soil in spring
@@ -3269,7 +3269,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of rows of small green seedlings in a tray under a grow light, a handwritten label stick in each cell, soft light, the top third of the image a calm blurred neutral background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `hardening-off-seedlings-outdoors.webp`
 - **Alt text:** Tomato seedlings in trays set outdoors on a porch to harden off before transplanting
@@ -3299,7 +3299,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a bright window shelf in winter with several healthy houseplants in simple pots, a snowy backyard visible outside, a small humidifier in the corner, soft daylight, the top third a calm blurred white curtain with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `checking-houseplant-soil-moisture-finger-test.webp`
 - **Alt text:** Finger pushed into houseplant potting mix to check dryness before watering
@@ -3329,7 +3329,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a bare fruit tree and a rose bush in a snowy backyard with a pair of red-handled bypass pruners resting on a fence post in the foreground, soft winter light, the top third a calm pale sky with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `correct-pruning-cut-above-bud.webp`
 - **Alt text:** Correct pruning cut made at an angle about a quarter inch above an outward-facing bud
