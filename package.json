@@ -7,7 +7,7 @@
     "check": "node scripts/site/check.mjs"
   },
   "dependencies": {
-    "image-size": "^2.1.0",
+    "image-size": "^2.3.0",
     "linkedom": "^0.18.12"
   }
 }
