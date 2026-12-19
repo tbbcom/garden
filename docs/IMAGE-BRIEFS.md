@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 164 uploaded · 26 to do
+**Status:** 184 uploaded · 6 to do
 
 ## Bagged vs Bulk Mulch: Cost, Quality and When Each Wins
 
@@ -2395,7 +2395,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of two raised garden beds in late autumn, one covered with straw and the other with a green cover crop, a wheelbarrow of compost between them, soft golden light, the top third a calm blurred tree line with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `topping-up-raised-bed-with-compost.webp`
 - **Alt text:** Spreading a 2-inch layer of compost over a raised bed in fall
@@ -2425,7 +2425,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a modern open living room with warm oak-look plank flooring, a rug and a houseplant, soft daylight, the top third of the image a calm white wall with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `floating-plank-floor-expansion-gap.webp`
 - **Alt text:** Floating plank floor installed with a small expansion gap along the wall, with spacers in place
@@ -2455,7 +2455,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a stone-edged flower bed with lavender and ornamental grass beside a curved lawn edge, soft golden daylight, the top third of the image a calm blurred green hedge with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `spade-cut-trench-edge-between-lawn-and-bed.webp`
 - **Alt text:** Clean V-shaped trench cut with a spade between a lawn and a garden bed
@@ -2497,7 +2497,7 @@ never presented as your own results (our Disclaimer promises this).
 
 **Page:** https://www.homegardenlot.com/paver-base-gravel-and-sand/ · **Upload to:** `site/images/paver-base-gravel-and-sand/`
 
-### Featured (top of post, social, Pinterest) · ⬜ to do
+### Featured (top of post, social, Pinterest) · ✅ uploaded
 
 - **Filename:** `paver-base-depth-gravel-and-sand.webp`
 - **Alt text:** Excavated patio area with a compacted crushed-stone base and screed rails ready for a layer of bedding sand
@@ -2515,7 +2515,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a cutaway cross-section of a paver patio base showing distinct layers of compacted gravel, sand and gray pavers on top, a wooden ruler against the layers, soft daylight, the top third of the image a blurred green garden with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `screeding-bedding-sand-between-rails.webp`
 - **Alt text:** Screeding a smooth layer of bedding sand with a straight board drawn across two parallel pipe rails
@@ -2545,7 +2545,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a cozy finished paver patio with string lights, a bistro table and planters at dusk, soft daylight fading, the top third of the image a calm blurred green hedge with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `renting-plate-compactor-for-paver-patio.webp`
 - **Alt text:** Plate compactor resting on a compacted gravel base next to a wheelbarrow, ready for paver installation
@@ -2575,7 +2575,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a tidy landscaped bed with dark mulch around a young shrub and a neat lawn edge, one handful of rubber mulch held in a gloved hand in the foreground, soft daylight, top third blurred green hedge with space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `rubber-mulch-close-up-texture.webp`
 - **Alt text:** Close-up of dark brown rubber mulch pieces next to shredded wood mulch for comparison
@@ -2605,7 +2605,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a tidy spring garden bed with young lettuce and peas climbing a trellis, a watering can and trowel at the edge, soft daylight, blooming tulips in the background, the top third a calm blurred green hedge with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `checking-soil-temperature-in-spring.webp`
 - **Alt text:** Soil thermometer inserted in a garden bed to check temperature before planting in spring
@@ -2635,7 +2635,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a neat gridded raised vegetable bed seen at a slight angle, lush lettuce and carrot tops in tidy squares, a wooden trellis with young peas at the back, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `square-foot-garden-grid-1-4-9-16-plants.webp`
 - **Alt text:** Four garden squares showing 1, 4, 9 and 16 plants per square foot
@@ -2665,7 +2665,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of tall tomato plants on stakes with red fruit in a tidy garden row, mulched soil, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `tomato-cage-stake-sprawl-spacing-comparison.webp`
 - **Alt text:** Three tomato growing methods side by side: staked, caged and sprawling on the ground
@@ -2695,7 +2695,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of hands holding a handful of crumbly dark soil above a raised bed, a bag of potting mix and a terracotta pot in the lower third, soft daylight, top third blurred greenery with space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `topsoil-garden-soil-potting-mix-comparison.webp`
 - **Alt text:** Side-by-side handfuls of topsoil, garden soil and potting mix showing different textures
@@ -2725,7 +2725,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a gardener's hands holding a small potted perennial with a plain plant tag, a garden bed in the background, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `garden-microclimate-south-wall-warm-spot.webp`
 - **Alt text:** Sunny south-facing brick wall with tender plants growing in a warm garden microclimate
@@ -2755,7 +2755,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a neat backyard vegetable garden seen from the end of a mulched path between two raised beds full of greens and tomatoes, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `vegetable-garden-path-width-between-beds.webp`
 - **Alt text:** Two raised beds with a three-foot path between them wide enough for a wheelbarrow
@@ -2909,7 +2909,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a freshly mulched spring flower border with blooming daffodils and dark brown mulch, a hand rake leaning against a wheelbarrow in the lower third, soft daylight, top third blurred green lawn with space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `soil-thermometer-spring-mulch.webp`
 - **Alt text:** Soil thermometer in a garden bed checking soil temperature before mulching
@@ -2969,7 +2969,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a neat backyard garden row of feathery carrot tops with a few orange carrot shoulders showing above dark soil, a wooden-handled trowel in the foreground at the bottom of the frame, soft daylight, the top third a calm blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `thinning-carrot-seedlings-two-inches.webp`
 - **Alt text:** Thinned carrot seedlings spaced about two inches apart in a row of loose garden soil
@@ -2999,7 +2999,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a healthy cucumber vine loaded with dark green cucumbers climbing a trellis in a sunny backyard garden, green leaves and yellow flowers, soft daylight, the top third of the image a calm blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `cucumber-seeds-planted-in-hill.webp`
 - **Alt text:** Cucumber seeds being planted one inch deep in a raised mound of soil with a trellis behind it
@@ -3059,7 +3059,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a wooden harvest basket full of fresh green beans resting on a raised bed edge with a bean trellis of climbing vines behind it, soft daylight, the top third of the image a calm blurred green garden with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `pole-bean-teepee-trellis-garden.webp`
 - **Alt text:** Pole bean vines climbing a bamboo teepee trellis in a backyard vegetable garden
@@ -3089,7 +3089,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a freshly weeded garden row with evenly spaced young onion plants in rich dark soil, a few golden onion bulbs and a trowel in the foreground at the bottom of the frame, soft daylight, the top third a calm blurred green background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `planting-onion-sets-one-inch-deep.webp`
 - **Alt text:** Hands pressing a small onion set root-end down into loose garden soil with the tip just showing
@@ -3119,7 +3119,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of hands holding freshly dug red and gold potatoes over a wooden crate in a sunny garden, soil-dusted tubers, the top third a soft blurred green garden with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `hilling-potato-plants-with-soil.webp`
 - **Alt text:** Gardener mounding soil around young potato plants to hill the row
@@ -3149,7 +3149,7 @@ never presented as your own results (our Disclaimer promises this).
 - **Size:** 1000×1500 (2:3
 - **Prompt:** Vertical photo of a neat stack of orange pumpkins and a small white pumpkin on a rustic wooden porch step with autumn leaves, soft daylight, the top third of the image a calm blurred warm-toned background with empty space for text --ar 2:3
 
-### Inline image · ⬜ to do
+### Inline image · ✅ uploaded
 
 - **Filename:** `pumpkin-seeds-planted-in-hill.webp`
 - **Alt text:** Pumpkin seeds being planted one inch deep in a low mound of soil in a garden hill
