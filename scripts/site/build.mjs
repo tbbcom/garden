@@ -24,6 +24,8 @@ const GA4_ID = /^G-[A-Z0-9]{6,14}$/.test(GTM_RAW) ? GTM_RAW : '';
 // AdSense: set the repo variable ADSENSE_CLIENT (ca-pub- followed by 16 digits) to load Auto ads on every page
 // (blog and merged tools, never embeds or the preview) and publish /ads.txt. Empty = no ad code anywhere.
 const ADSENSE = /^ca-pub-\d{16}$/.test((process.env.ADSENSE_CLIENT || '').trim()) && !PREVIEW ? process.env.ADSENSE_CLIENT.trim() : '';
+// AdSense policy: no ads on pages without publisher content (legal, contact, sitemap, search, 404, saved lists, embeds).
+const NO_ADS = /^\/p\/(contact|privacy-policy|terms-of-service|disclaimer|sitemap|editorial-policy)\.html$/;
 const ADSENSE_HEAD = ADSENSE ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE}" crossorigin="anonymous"></script>` : '';
 const WEB3FORMS_KEY = /^[a-f0-9-]{20,60}$/i.test((process.env.WEB3FORMS_KEY || '').trim()) ? process.env.WEB3FORMS_KEY.trim() : '';
 const OUT = '_site';
@@ -55,6 +57,16 @@ export const HUBS = [
   ['houseplants', 'Houseplants', 'Choosing and caring for indoor plants in every room and light level.'],
   ['home-diy', 'Home & DIY', 'Practical home improvement and decor: flooring, painting, wall art and budget upgrades.'],
 ];
+// Editorial intro for each topic page: what the hub covers and where to start, so hubs are more than a list of links.
+const HUB_INTRO = {
+  'grow-food': `<p>Growing food comes down to three decisions: <strong>when</strong> to plant (set by your frost dates), <strong>how close</strong> to plant, and <strong>what</strong> to plant next to what. Start with your <a href="/frost-dates/">frost dates by ZIP code</a>, then use the <a href="/when-to-start-seeds-indoors/">seed-starting calendar</a> and the <a href="/square-foot-gardening-spacing-chart/">square-foot spacing chart</a> to plan a bed. The crop guides below cover planting, care and harvest for each vegetable, with timings given relative to your last frost so they work in any US zone or UK region.</p>`,
+  'garden-design': `<p>Good garden design starts with the climate you have. Check <a href="/usda-hardiness-zones-explained/">your USDA hardiness zone</a> before choosing perennials, then size beds so you can reach the middle without stepping on the soil (about 4 ft wide for a bed you can walk around). These guides cover layouts, raised beds and small-space ideas. When you are ready to build, the <a href="/raised-bed-soil-calculator/">raised bed soil calculator</a> and <a href="/p/plant-spacing-calculator.html">plant spacing calculator</a> turn a plan into a shopping list.</p>`,
+  'lawn-care': `<p>A thick lawn needs the right grass for your climate, fed and watered on its schedule. Find out whether you grow a <a href="/cool-season-vs-warm-season-grass/">cool-season or warm-season grass</a> first, because it sets when you fertilize, seed and aerate. Then <a href="/how-to-measure-lawn-square-footage/">measure your lawn</a>: every rate on this site is per 1,000 sq ft, so the area decides how much seed, fertilizer and water you need. The <a href="/p/lawn-fertilizer-npk-calculator.html">fertilizer calculator</a> and <a href="/p/irrigation-runtime-calculator.html">sprinkler run-time calculator</a> do the math.</p>`,
+  'soil-compost': `<p>Most garden problems start below ground. These guides explain how much soil, compost and topsoil to buy, how to mix a raised-bed blend, and how to make compost from kitchen and yard waste. Quantities are given in cubic feet, cubic yards, bags and litres. For a quick number, use the <a href="/compost-calculator/">compost calculator</a>, <a href="/topsoil-calculator/">topsoil calculator</a> or <a href="/raised-bed-soil-calculator/">raised bed soil calculator</a>. Before adding fertilizer or lime, a soil test from your state's extension service tells you what your soil actually lacks.</p>`,
+  'pests-weeds': `<p>The safest pest control starts with identification: many insects in a garden are harmless or helpful, and the right fix depends on what you are actually dealing with. These guides cover garden pests, common household pests and weeds, starting with non-chemical methods such as barriers, hand removal, traps and mulch. Where a product is mentioned, read and follow its label; it is the legal guide to safe use. For a pest you can't identify, your local extension office or master gardener program can usually name it from a photo.</p>`,
+  'houseplants': `<p>Houseplants mostly fail from too much water or too little light, not from a lack of fertilizer. These guides help you choose plants that suit each room's light and keep them healthy through the year, including the low-light, dry-air months of winter. Start with <a href="/winter-houseplant-care/">winter houseplant care</a> if your plants are dropping leaves, then use the plant lists to match new plants to the light you have. Check the soil with a finger before watering: if the top inch is still damp, wait.</p>`,
+  'home-diy': `<p>Most DIY projects go over budget on materials bought twice: too little the first time, or the wrong size. These guides show how to measure a room, wall, deck or yard and turn the measurements into materials, with the formulas written out so you can check them. Each guide links to its free calculator, from <a href="/paint-calculator/">paint</a> and <a href="/drywall-calculator/">drywall</a> to <a href="/concrete-calculator/">concrete</a> and <a href="/fence-cost-calculator/">fence cost</a>. Span tables and insulation levels come from the building codes and the US Department of Energy.</p>`,
+};
 const liveHubs = () => HUBS.filter(([s]) => POSTS.some((p) => p.hub === s));
 const HUB = Object.fromEntries(HUBS.map(([s, n, d]) => [s, { slug: s, name: n, desc: d, url: `/category/${s}/` }]));
 
@@ -151,6 +163,8 @@ html[data-units=metric] .hgl-u__live{display:block;font-size:.85rem;font-weight:
 .hgl-toolcta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:1.4em 0;padding:14px 16px;border:1px solid var(--hgl-green-soft,#d4ecdb);border-left:4px solid var(--hgl-green,#247b49);border-radius:var(--hgl-radius,.5rem);background:#f3faf5}
 .hgl-toolcta__text{flex:1 1 240px;margin:0;font-size:.95rem}
 .hgl-toolcta__text strong{display:block;font-size:1.02rem}
+.hgl-hubintro{max-width:760px;margin:0 0 24px;line-height:1.7;font-size:1.02rem}
+.hgl-hubintro a{color:var(--hgl-green-dark);font-weight:600}
 .hgl-hubtools{margin:0 0 28px}
 .hgl-hubtools h2{font-size:1.15rem;margin:0 0 10px}
 .hgl-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0 22px}
@@ -345,7 +359,7 @@ const ORG_GRAPH = [
     potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE}/search/?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } },
 ];
 
-function shell({ url, title, description, body, bodyClass = 'hgl-body hgl-body--list', image = '', type = 'website', graph = [], noindex = false, isHome = false, hero = '', sidebar = true, extraHead = '', extraBody = '' }) {
+function shell({ url, title, description, body, bodyClass = 'hgl-body hgl-body--list', image = '', type = 'website', graph = [], noindex = false, isHome = false, hero = '', sidebar = true, extraHead = '', extraBody = '', ads = true }) {
   const robots = noindex ? 'noindex, follow' : PREVIEW ? 'noindex, follow" data-preview="1' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
   const ogImg = image ? abs(resize(image, 1200, 630)) : '';
   return `<!doctype html>
@@ -382,7 +396,7 @@ ${SPECULATION}
 ${EXTRA_CSS}
 ${UI_CSS}${UI_CSS2}</style>
 ${extraHead}
-${gtmHead()}${ADSENSE_HEAD ? `\n${ADSENSE_HEAD}` : ''}
+${gtmHead()}${ADSENSE_HEAD && ads && !noindex ? `\n${ADSENSE_HEAD}` : ''}
 ${jsonLd({ '@context': 'https://schema.org', '@graph': [...ORG_GRAPH, ...graph] })}
 </head>
 <body class="${bodyClass}">
@@ -815,7 +829,7 @@ ${p.body}
     if (end > 0) b = `${b.slice(0, end)}\n${toolbar(p.url, p.title.replace(/\s*[-|:–].*$/, ''), '', null)}${b.slice(end)}`;
     if (/planting-calendar/.test(p.url)) b = b.replace(/(<div class="hgl-post__body" id="hgl-post-body">[\s\S]*?<\/p>)/, `$1\n${reminderForm()}`);
   }
-  return shell({ url: p.url, title, description: p.description, body: b, bodyClass: `hgl-body ${isTool || p.sidebar === 'true' ? 'hgl-body--item' : 'hgl-body--page'}`, image: p.image, graph, sidebar: isTool || p.sidebar === 'true',
+  return shell({ url: p.url, title, description: p.description, body: b, bodyClass: `hgl-body ${isTool || p.sidebar === 'true' ? 'hgl-body--item' : 'hgl-body--page'}`, image: p.image, graph, sidebar: isTool || p.sidebar === 'true', ads: !NO_ADS.test(p.url),
     extraBody: isTool ? `\n<script src="${asset('project.js')}" defer></script>` : '' });
 }
 
@@ -979,7 +993,7 @@ async function mergeTools(header, footer) {
         if (mainEnd > 0) h = `${h.slice(0, mainAt)}<div class="hgl-tlayout">${h.slice(mainAt, mainEnd)}\n${sidebarHtml()}\n</div>${h.slice(mainEnd)}`;
       }
       h = h.replace(/<head>/, `<head>\n${UNITS_BOOT}`)
-        .replace('</head>', `${ADSENSE_HEAD ? `${ADSENSE_HEAD}\n` : ''}<link rel="preconnect" href="https://blogger.googleusercontent.com">\n<style>${SHELL_CSS}\nbody{margin:0}${TOOLGUIDES_CSS}\n${UI_CSS}${UI_CSS2}</style>\n</head>`)
+        .replace('</head>', `${ADSENSE_HEAD && indexable && !/^(embed|search)\//.test(rel) ? `${ADSENSE_HEAD}\n` : ''}<link rel="preconnect" href="https://blogger.googleusercontent.com">\n<style>${SHELL_CSS}\nbody{margin:0}${TOOLGUIDES_CSS}\n${UI_CSS}${UI_CSS2}</style>\n</head>`)
         .replace('</body>', `<script src="${asset('hgl.js')}" defer></script>\n<script src="${asset('units.js')}" defer></script>\n${isTool ? `<script src="${asset('project.js')}" defer></script>\n` : ''}</body>`);
     }
     await write(dest, h);
@@ -1053,7 +1067,7 @@ async function main() {
     const list = POSTS.filter((p) => p.hub === s);
     const tools = hubTools(s);
     await write(`category/${s}/index.html`, listPage({ url: `/category/${s}/`, title: `${n} Guides | ${BRAND}`, h1: n, kicker: 'Topic', desc: d, posts: list, crumbs: true,
-      intro: tools.length >= 2 ? quickTools(tools, `${n} calculators`, 'hgl-quick hgl-hubtools') : '' }));
+      intro: `${HUB_INTRO[s] ? `<div class="hgl-hubintro">${HUB_INTRO[s]}</div>` : ''}${tools.length >= 2 ? quickTools(tools, `${n} calculators`, 'hgl-quick hgl-hubtools') : ''}` }));
   }
   // Date archives keep Blogger's /YYYY/ and /YYYY/MM/ URLs alive; noindex, like Blogger's.
   const periods = {};
@@ -1092,7 +1106,7 @@ async function main() {
 <form action="/search/" class="hgl-search" method="get" role="search"><label class="hgl-sr" for="hgl-q4">Search</label><input class="hgl-search__input" id="hgl-q4" name="q" placeholder="e.g. raised bed soil" type="search"><button aria-label="Search" class="hgl-search__btn" type="submit">Go</button></form>
 <p><a href="/">← Back to homepage</a> · <a href="/tools/">Free tools</a></p></div>` }));
 
-  await write('project-list/index.html', shell({ url: '/project-list/', title: `My Project List & Shopping List | ${BRAND}`, description: 'Your saved calculator results in one place: review materials, add notes, print a shopping list or download it as a CSV. Stored only in your browser.', noindex: true,
+  await write('project-list/index.html', shell({ ads: false, url: '/project-list/', title: `My Project List & Shopping List | ${BRAND}`, description: 'Your saved calculator results in one place: review materials, add notes, print a shopping list or download it as a CSV. Stored only in your browser.', noindex: true,
     body: `<section class="hgl-post" data-project-page>
   <nav aria-label="Breadcrumb" class="hgl-crumbs"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Tools</a></li><li aria-current="page">My Project List</li></ol></nav>
   <h1 class="hgl-post__title">My Project List</h1>

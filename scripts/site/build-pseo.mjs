@@ -70,6 +70,12 @@ ${ld({ '@context': 'https://schema.org', '@graph': [
 ${sizes.map((s) => `<tr><td><a href="${ds.base}${s.slug}/">${s.name}</a></td><td>${f1(vol(s.l, s.w, 6))} cu ft</td><td>${f1(vol(s.l, s.w, 12))} cu ft (${f1(vol(s.l, s.w, 12) / 27, 2)} cu yd)</td><td>${f1(vol(s.l, s.w, 18))} cu ft</td><td>${Math.ceil(vol(s.l, s.w, D) / 1.5)}</td></tr>`).join('\n')}
 </tbody></table></div>
 <p>Buy about 10% more than the table shows: fresh soil settles. Top up each spring with ½–1 in of compost (<a href="/compost-calculator/">compost calculator</a>).</p>
+<h2>How deep should a raised bed be?</h2>
+<p>Most vegetables root well in 12 in of loose soil, which is why the bag column uses ${D} in. Lettuce, radishes, herbs and other shallow-rooted crops manage in 6–8 in. Tomatoes, squash, carrots and parsnips do better with 18 in or more, especially if the bed sits on hard clay or paving. If the bed is on open ground, loosen the soil underneath with a fork instead of filling the full depth: the roots will grow down into it, and you buy less soil.</p>
+<h2>What to fill it with</h2>
+<p>A common mix is about 60% topsoil and 40% compost by volume, or a bagged raised-bed blend. Avoid filling with bagged potting mix alone; it is costly at this volume and shrinks as it breaks down. Very tall beds (24 in and up) can take logs, branches or coarse wood at the bottom to cut the volume of soil needed, with at least 12 in of real soil mix on top.</p>
+<h2>Bags or bulk?</h2>
+<p>One cubic yard is 27 cu ft, or 18 bags of 1.5 cu ft. Once you need a cubic yard or more (a single 4×8 bed 12 in deep is 1.19 cu yd), a bulk delivery from a landscape yard is usually cheaper than bags; compare prices per cubic foot.</p>
 ${ld({ '@context': 'https://schema.org', '@graph': [
   { '@type': 'CollectionPage', '@id': `${SITE}${ds.base}#webpage`, url: `${SITE}${ds.base}`, name: hubTitle, description: hubDesc, isPartOf: { '@id': `${SITE}/#website` }, dateModified: STAMP,
     mainEntity: { '@type': 'ItemList', itemListElement: sizes.map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}${ds.base}${s.slug}/` })) } },
