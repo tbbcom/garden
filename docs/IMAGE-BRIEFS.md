@@ -7,7 +7,7 @@ then on GitHub open the folder shown, **Add file → Upload files**, keep the ex
 automatically on the next deploy (about a minute). A featured photo replaces the illustration. AI images: keep them clearly illustrative,
 never presented as your own results (our Disclaimer promises this).
 
-**Status:** 190 uploaded · 0 to do
+**Status:** 188 uploaded · 0 to do
 
 ## Bagged vs Bulk Mulch: Cost, Quality and When Each Wins
 
@@ -248,36 +248,6 @@ never presented as your own results (our Disclaimer promises this).
 - **Title:** Timer, filter and regulator at the spigot
 - **Size:** 1200×800 (3:2
 - **Prompt:** Eye-level close-up photo of an outdoor hose spigot with a battery-powered timer, a mesh filter and a small pressure regulator threaded together in a line, half-inch black tubing leading away, garden bed in the soft-focus background, overcast even light, realistic, educational photo, no people --ar 3:2
-
-## Fall Garden Cleanup Checklist: What to Cut, Leave and Mulch
-
-**Page:** https://www.homegardenlot.com/fall-garden-cleanup-checklist/ · **Upload to:** `site/images/fall-garden-cleanup-checklist/`
-
-### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
-
-- **Filename:** `fall-garden-cleanup-checklist.webp`
-- **Alt text:** Autumn perennial border partly cut back with a rake, wheelbarrow of leaves and seed heads left standing
-- **Title:** Fall garden cleanup checklist
-- **Size:** 1200×675 (16:9
-- **Prompt A (photorealistic):** A suburban American backyard perennial border on a crisp October afternoon, half the bed cut back to neat stubble and half still holding golden coneflower and sedum seed heads, a rake and a wheelbarrow of fallen maple leaves on a mowed lawn, low warm sun, long soft shadows, 35mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
-- **Prompt B (editorial overhead / lifestyle):** Overhead flat-lay of fall garden cleanup tools on a bed of fallen leaves, bypass pruners, a pair of canvas gloves, a bundle of cut stems, a small bag of tulip bulbs and a folded checklist notepad, warm amber and rust tones, crisp detail, negative space on the left --ar 16:9
-- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a garden bed in autumn, some perennial stems cut short, some left standing with seed heads, a layer of leaf mulch, a rake, a wheelbarrow and a falling-leaf motif, muted orange, green and brown palette, white background, no text, no labels --ar 16:9
-- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
-
-### Pinterest pin (upload to Pinterest, not the site) · 
-
-- **Filename:** `fall-garden-cleanup-checklist-pin.webp`
-- **Overlay text:** "Fall Garden Cleanup: Cut, Leave or Mulch?" + subline "Printable-style checklist"
-- **Size:** 1000×1500 (2:3
-- **Prompt:** Vertical photo of a tidy autumn vegetable and flower garden with a raised bed covered in shredded leaves, a wooden-handled rake leaning on the bed edge, orange and yellow foliage in the background, soft daylight, the top third a calm blurred tree line with empty space for text --ar 2:3
-
-### Inline image · ✅ uploaded
-
-- **Filename:** `shredded-leaves-mulch-around-perennials.webp`
-- **Alt text:** Shredded fall leaves spread as mulch around perennials with a gap left at the plant crowns
-- **Title:** Shredded leaves as mulch around perennials
-- **Size:** 1200×800 (3:2
-- **Prompt:** Eye-level photo of a perennial bed in late fall with a loose layer of shredded brown oak and maple leaves spread between plants, small gaps left bare around the crowns of hostas and sedum, a leaf mulcher bin of shredded leaves at the edge, overcast even light, realistic educational gardening photo, no people --ar 3:2
 
 ## What Do Fertilizer Numbers Mean? NPK Explained Simply
 
@@ -2372,36 +2342,6 @@ never presented as your own results (our Disclaimer promises this).
 - **Title:** Taking a soil sample for a pH test
 - **Size:** 1200×800 (3:2
 - **Prompt:** Eye-level photo of a trowel lifting a slice of garden soil about six inches deep from a vegetable bed, a clean plastic bucket beside it, a few green seedlings and mulch in the background, overcast even light, realistic educational gardening photo, no people --ar 3:2
-
-## How to Winterize Raised Garden Beds: A Simple Fall Routine
-
-**Page:** https://www.homegardenlot.com/how-to-winterize-raised-beds/ · **Upload to:** `site/images/how-to-winterize-raised-beds/`
-
-### Featured (top of post, social, Pinterest) · 🖼 illustration in place (upload a photo with the same name to replace it)
-
-- **Filename:** `how-to-winterize-raised-beds.webp`
-- **Alt text:** Cedar raised garden bed topped with compost and a layer of straw mulch in late fall
-- **Title:** How to winterize raised beds
-- **Size:** 1200×675 (16:9
-- **Prompt A (photorealistic):** A cedar raised vegetable bed in a suburban American backyard in late fall, the soil surface covered with a thick layer of golden straw mulch over dark compost, a few kale plants still green at one end, a gloved hand holding a garden fork resting on the edge, bare maple tree and a wooden fence behind, soft overcast light, 35mm lens, natural colors, editorial home-and-garden magazine style --ar 16:9 --style raw
-- **Prompt B (editorial overhead / lifestyle):** Overhead view of a 4x8 raised bed being prepared for winter, a wheelbarrow of dark compost beside it, a bag of shredded leaves, a hand trowel, a folded tarp and a bundle of garlic cloves ready to plant, cool autumn palette of browns and muted greens, crisp detail, negative space on the left --ar 16:9
-- **Prompt C (clean flat illustration, no text):** Minimal flat vector illustration of a raised bed in cross-section showing layers of soil, compost and mulch with a small snowflake motif above, a cover crop sprouting in one bed and garlic in another, muted green, brown and blue palette, white background, no text, no labels --ar 16:9
-- **Negative (SD):** text, watermark, logo, blurry, distorted hands, extra fingers, oversaturated, plastic look
-
-### Pinterest pin (upload to Pinterest, not the site) · 
-
-- **Filename:** `how-to-winterize-raised-beds-pin.webp`
-- **Overlay text:** "Winterize Raised Beds in 5 Steps" + subline "Fall routine for better spring soil"
-- **Size:** 1000×1500 (2:3
-- **Prompt:** Vertical photo of two raised garden beds in late autumn, one covered with straw and the other with a green cover crop, a wheelbarrow of compost between them, soft golden light, the top third a calm blurred tree line with empty space for text --ar 2:3
-
-### Inline image · ✅ uploaded
-
-- **Filename:** `topping-up-raised-bed-with-compost.webp`
-- **Alt text:** Spreading a 2-inch layer of compost over a raised bed in fall
-- **Title:** Topping up a raised bed with compost
-- **Size:** 1200×800 (3:2
-- **Prompt:** Eye-level photo of a gloved hand using a rake to spread a two-inch layer of dark compost over the surface of a raised bed in fall, a wheelbarrow of compost beside the bed, fallen leaves on the lawn in the background, overcast even light, realistic educational gardening photo, no people's faces --ar 3:2
 
 ## Laminate vs Vinyl Plank Flooring: Which Is Better for You?
 
