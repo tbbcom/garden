@@ -10,6 +10,8 @@ export const MOVED = {
   '/2022/10/how-to-grow-broccoli-from-seeds.html': '/2025/10/how-to-grow-broccoli.html',
   '/2022/09/how-to-plant-cabbage.html': '/2025/10/how-to-grow-cabbage.html',
   '/2022/11/best-tips-on-gardening-for-beginners.html': '/2025/10/gardening-for-beginners.html',
+  // Merged: two strawberry guides competed for the same query.
+  '/2022/10/how-to-grow-strawberries.html': '/2025/10/how-to-grow-strawberry.html',
   '/2025/11/how-to-make-raised-garden-bed.html': '/2022/09/how-to-build-raised-bed-garden.html',
 };
 // Links to guides that were never published: keep the text, drop the link.
