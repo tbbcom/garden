@@ -210,7 +210,8 @@ html[data-units=metric] .hgl-u__live{display:block;font-size:.85rem;font-weight:
 // Brand icons (site/root, from the Home Garden Lot logo) for every page, blog and tools.
 const ICON_LINKS = '<link rel="icon" href="/favicon.ico" sizes="48x48">\n<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n<link rel="manifest" href="/manifest.webmanifest">';
 // Static pages are safe to prerender: Chrome loads the next page on hover/press, so clicks feel instant.
-const SPECULATION = '<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/search/*","/*.xml","/*.json"]}}]},"eagerness":"moderate"}]}</script>';
+// No href_matches patterns here: Googlebot reads "/*" or "/search/*" in inline JSON as links and logs them as 404s.
+const SPECULATION = `<script type="speculationrules">{"prerender":[{"where":{"selector_matches":"a[href^='/']:not([href*=search],[href$=xml],[href$=json])"},"eagerness":"moderate"}]}</script>`;
 // Author photo: site/images/author.webp when you add one, otherwise the site logo.
 const AUTHOR_PHOTO = existsSync('site/images/author.webp') ? '/images/author.webp' : '/icon-192.png';
 const SPRITE = themeXml.match(/<svg aria-hidden='true' height='0'[\s\S]*?<\/svg>/)[0];
@@ -1081,15 +1082,16 @@ async function main() {
     const label = m ? new Date(Date.UTC(+y, +m - 1, 1)).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }) : y;
     await write(`${u.slice(1)}index.html`, listPage({ url: u, title: `Guides from ${label} | ${BRAND}`, h1: label, kicker: 'Archive', desc: `Guides published in ${label}.`, posts: list, noindex: true }));
   }
-  // Old Blogger label pages: meta-refresh fallback (Cloudflare serves the real 301 once live).
+  // Old Blogger label pages: instant meta refresh, which Google treats as a permanent redirect.
+  // Never add noindex to these stubs: it tells Google to drop the page instead of passing signals to the target.
   const labels = new Set(items.flatMap((i) => (i.labels || '').split(',').map((s) => s.trim()).filter(Boolean)));
   for (const l of labels) {
     const to = LABEL_HUB[l.toLowerCase()] || '/';
-    await write(`search/label/${l}/index.html`, `<!doctype html><meta charset="utf-8"><title>${esc(l)}</title><meta name="robots" content="noindex"><link rel="canonical" href="${SITE}${to}"><meta http-equiv="refresh" content="0;url=${to}"><a href="${to}">${esc(l)}</a>\n`);
+    await write(`search/label/${l}/index.html`, `<!doctype html><meta charset="utf-8"><title>${esc(l)}</title><link rel="canonical" href="${SITE}${to}"><meta http-equiv="refresh" content="0;url=${to}"><a href="${to}">${esc(l)}</a>\n`);
   }
   // tools.* 301s keep the path, so the tool site's old legal pages land here: forward them to the blog versions.
   for (const [from, to] of Object.entries({ ...MOVED, ...TOOL_MERGE })) {
-    await write(from.slice(1), `<!doctype html><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex"><link rel="canonical" href="${SITE}${to}"><meta http-equiv="refresh" content="0;url=${to}"><a href="${to}">This page has moved</a>\n`);
+    await write(from.slice(1), `<!doctype html><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="${SITE}${to}"><meta http-equiv="refresh" content="0;url=${to}"><a href="${to}">This page has moved</a>\n`);
   }
 
   // Search: a small JSON index searched in the browser.

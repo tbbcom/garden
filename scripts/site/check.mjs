@@ -36,6 +36,9 @@ for (const f of files.filter((x) => x.endsWith('.html'))) {
     if (!/\swidth=/.test(m[0])) noDims++;
     if (!/\salt=/.test(m[0])) problems.push(`${rel}: <img> without alt`);
   }
+  // Search Console guards: redirect stubs must not be noindex, and inline JSON must not hold wildcard paths Googlebot crawls as links.
+  if (/http-equiv="refresh"/.test(h) && /content="noindex/.test(h)) problems.push(`${rel}: redirect stub is noindex (drops its signals)`);
+  if (/"href_matches"/.test(h)) problems.push(`${rel}: href_matches in speculation rules (Googlebot crawls the pattern as a URL)`);
   if (/<meta name="robots" content="noindex, follow">|<meta name="robots" content="noindex">/.test(h) || /http-equiv="refresh"/.test(h) || rel.startsWith('/embed/')) continue;
   const t = (h.match(/<title>([^<]*)<\/title>/) || [])[1];
   const d = (h.match(/<meta name="description" content="([^"]*)"/) || [])[1];
